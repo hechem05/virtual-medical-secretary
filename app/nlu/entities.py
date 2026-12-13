@@ -52,8 +52,9 @@ class Entities:
 
 
 # --------------------------------------------------------------------------- vocabularies
+# No bare "mon": in French "mon rendez-vous" = "my appointment".
 WEEKDAYS: list[list[str]] = [
-    ["monday", "mon", "lundi", "الاثنين", "اثنين", "الثنين", "tnin", "thnin", "ethnin", "lethnin", "el ethnin", "letnin", "etnin", "nhar el thnin"],
+    ["monday", "lundi", "الاثنين", "اثنين", "الثنين", "tnin", "thnin", "ethnin", "lethnin", "el ethnin", "letnin", "etnin", "nhar el thnin"],
     ["tuesday", "tue", "tues", "mardi", "الثلاثاء", "الثلاث", "ثلاثاء", "tleta", "thleth", "ethleth", "ethlatha", "thletha", "tlath", "ethlath", "talat"],
     ["wednesday", "wed", "mercredi", "الاربعاء", "الاربعا", "الاربع", "اربعاء", "erb3a", "larb3a", "lerb3a", "arb3a", "el erb3a", "larbaa"],
     ["thursday", "thu", "thurs", "jeudi", "الخميس", "خميس", "khmis", "lekhmis", "el khmis", "5mis", "l5mis", "le5mis"],
@@ -339,5 +340,17 @@ def extract(text: str, now: datetime | None = None) -> Entities:
 
 def bare_ordinal(text: str) -> int | None:
     """A message that is just '1', '2' or '3' (answer to a numbered list)."""
-    s = text.strip().strip(".!)").strip()
-    return int(s) if s in ("1", "2", "3") else None
+    # "2", "le 2", "numéro 2", "option 2 svp", "رقم 2", "n°2", "#2" — answers to a numbered list
+    s = re.sub(r"[.!)?,#°]", " ", text.lower())
+    words = [w for w in s.split() if w not in _CHOICE_FILLER]
+    if len(words) == 1 and words[0].isdigit() and 1 <= int(words[0]) <= 9:
+        return int(words[0])
+    if len(words) == 1 and words[0] in _ARABIC_DIGITS:
+        return _ARABIC_DIGITS[words[0]]
+    return None
+
+
+_CHOICE_FILLER = frozenset("le la l the number num numero numéro no n nr option choix choice رقم نومرو ok okay "
+                           "svp stp please pls brabi من فضلك بربي je prends i take i ll take n5ou nekhou "
+                           "يعطيك merci thanks".split())
+_ARABIC_DIGITS = {d: i for i, d in enumerate("٠١٢٣٤٥٦٧٨٩") if i}
