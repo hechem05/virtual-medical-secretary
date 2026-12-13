@@ -416,8 +416,9 @@ def _pick_existing(state: dict, nlu: NLUResult, ctx: Ctx, op: str) -> Reply:
     if target is None:
         # narrow down by what the patient said (day, doctor, child, specialty)
         cands = appts
-        if e.day:
-            cands = [a for a in cands if a.start.date() == e.day] or cands
+        which_day = e.from_day or e.day  # no match on that day -> keep every candidate
+        if which_day:
+            cands = [a for a in cands if a.start.date() == which_day] or cands
         if e.provider_key:
             cands = [a for a in cands if a.provider_key == e.provider_key] or cands
         elif e.specialty:

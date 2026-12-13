@@ -57,6 +57,15 @@ def test_dates_and_times(text, expected):
         assert getattr(e, k) == v, (k, e.as_dict())
 
 
+@pytest.mark.parametrize("text", [
+    "déplacer mon rendez-vous de demain à jeudi après-midi", "move my appointment from tomorrow to Thursday",
+    "n7eb nbadel rdv mel ghodwa lel khmis", "نحب نبدل الموعد من غدوة للخميس",
+])
+def test_move_from_one_day_to_another(text):
+    e = extract(text)
+    assert (e.from_day, e.day) == (date(2027, 1, 12), date(2027, 1, 14)), e.as_dict()
+
+
 def test_tbib_3am_is_not_3_am():
     assert extract("tbib 3am ghodwa").at_time is None
 

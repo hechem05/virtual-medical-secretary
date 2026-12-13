@@ -1,6 +1,6 @@
 # Virtual Medical Office Secretary — Product Specification
 
-Doctoline × Academic AI PEP — Project 06. Status: **draft for approval**.
+Doctoline × Academic AI PEP — Project 06. Status: **approved and implemented** (differences from this draft are noted inline).
 Every screen shows: **"Prototype — not for medical use" / « Prototype — usage médical interdit »**.
 
 ---
@@ -141,7 +141,7 @@ Emergency escalations appear in red at the top of every staff screen until ackno
    3 slots, shows a **summary and waits for an explicit "yes"** before any change. The summary always
    spells out the interpreted date in full ("Thursday 17 December 2026, 10:20, Dr Ben Salah,
    consultation"); an ambiguous or out-of-window date triggers a question, never a guess. The patient can
-   change their mind at any step ("no, Thursday instead"). Sessions expire after 15 min of inactivity.
+   change their mind at any step ("no, Thursday instead"). Sessions expire after 30 min of inactivity (15 min in the draft; 30 proved friendlier when a parent checks a calendar mid-conversation).
 7. **Reply** from reviewed templates (EN / FR / Darija script / Arabizi). No generated text.
 
 ### Staff handoff (medical questions, human requests, repeated misunderstanding)
@@ -205,7 +205,7 @@ Emergency escalations appear in red at the top of every staff screen until ackno
   and rules are frozen and committed; the first score is the reported one. Fixes made afterwards are
   re-measured and reported separately, so the numbers stay honest.
 
-All Darija / Arabizi text is reviewed by you (native speaker) before it is frozen.
+All Darija / Arabizi text was to be reviewed by a native speaker before freezing. *Not done in the time available — stated as a limit in the reports.*
 `python -m evaluation.run` regenerates the metrics report (Markdown + charts) used in the report.
 
 ---

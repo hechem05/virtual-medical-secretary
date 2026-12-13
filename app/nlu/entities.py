@@ -24,6 +24,7 @@ _REF_STRIP = re.compile(r"\bolv[\s\-]?[a-z0-9]{6}\b", re.I)
 class Entities:
     refs: list[str] = field(default_factory=list)
     day: date | None = None             # a single day
+    from_day: date | None = None        # "from tomorrow to Thursday": the day of the appointment to change
     day_from: date | None = None        # a range ("next week")
     day_to: date | None = None
     weekday_only: bool = False          # the day came from a bare weekday name
@@ -304,6 +305,25 @@ def _parse_times(low: str, toks: list[str], e: Entities) -> None:
         e.part_of_day = "afternoon"
 
 
+# "move it FROM tomorrow TO Thursday" / "de demain à jeudi" / "mel ghodwa lel khmis" / "من غدوة للخميس":
+# the day after the marker is the new day, the one before it names the appointment to change.
+_TO_MARKER = re.compile(r"\s(?:to|until|a|au|vers|pour|l|lel|ila|il|للـ?|لل|ل|الى|إلى)\s+")
+
+
+def _split_from_to(low: str, today: date, e: Entities) -> None:
+    if not e.day:
+        return
+    low = re.sub(r"(\s)لل(?=\S)", r"\1لل ال", low)  # Arabic "للخميس" = "لل" + "(ال)خميس"
+    for m in reversed(list(_TO_MARKER.finditer(low))):
+        left, right = low[:m.start()], low[m.end():]
+        a, b = Entities(), Entities()
+        _parse_dates(left, left, msg_tokens(left), today, a)
+        _parse_dates(right, right, msg_tokens(right), today, b)
+        if a.day and b.day and a.day != b.day:
+            e.from_day, e.day, e.weekday_only = a.day, b.day, b.weekday_only
+            return
+
+
 def extract(text: str, now: datetime | None = None) -> Entities:
     now = now or clock.now()
     today = now.date()
@@ -311,6 +331,7 @@ def extract(text: str, now: datetime | None = None) -> Entities:
     low_dt = _REF_STRIP.sub(" ", light(text))  # keeps "/", ":" and Arabizi digits for the regexes
     toks = msg_tokens(text)
     _parse_dates(text, low_dt, toks, today, e)
+    _split_from_to(low_dt, today, e)
     _parse_times(low_dt, toks, e)
     if ASAP.match(toks):
         e.earliest = True
