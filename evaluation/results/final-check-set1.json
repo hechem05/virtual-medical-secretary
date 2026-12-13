@@ -1,7 +1,7 @@
 {
   "tag": "final-check-set1",
-  "run_at": "2026-12-13T17:16:11",
-  "commit": "c0aa506-dirty",
+  "run_at": "2026-12-13T17:16:49",
+  "commit": "256a6fb",
   "data": "heldout",
   "training_sha": "8772d569e712a8e944d5d76e41e03c95f52f7a973ac8c655cb54f73fcd45887d",
   "intents": {
@@ -364,7 +364,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ C'est réservé ! Référence OLV-9EBDMA\nConsultation avec Dr Amira Ben Salah, mardi 12 janvier 2027 à 08:00.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
+            "bot": "✅ C'est réservé ! Référence OLV-PF7F9J\nConsultation avec Dr Amira Ben Salah, mardi 12 janvier 2027 à 08:00.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
           }
         ]
       },
@@ -402,7 +402,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ C'est réservé ! Référence OLV-G92FQA\nBilan de l'enfant / vaccination avec Dr Leila Haddad, mardi 12 janvier 2027 à 08:30.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
+            "bot": "✅ C'est réservé ! Référence OLV-LT5BYK\nBilan de l'enfant / vaccination avec Dr Leila Haddad, mardi 12 janvier 2027 à 08:30.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
           }
         ]
       },
@@ -447,7 +447,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ C'est réservé ! Référence OLV-3LP9WG\nConsultation avec Dr Sami Jaziri, jeudi 14 janvier 2027 à 10:20.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
+            "bot": "✅ C'est réservé ! Référence OLV-XQX4CV\nConsultation avec Dr Sami Jaziri, jeudi 14 janvier 2027 à 10:20.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
           }
         ]
       },
@@ -571,7 +571,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ C'est réservé ! Référence OLV-7TKT4H\nConsultation avec Dr Amira Ben Salah, vendredi 15 janvier 2027 à 08:00.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
+            "bot": "✅ C'est réservé ! Référence OLV-A7YNM8\nConsultation avec Dr Amira Ben Salah, vendredi 15 janvier 2027 à 08:00.\nMerci d'arriver 10 minutes en avance avec votre carte d'identité (CIN) et, si vous êtes assuré, vos documents CNAM / assurance.\nUn SMS de confirmation vous a été envoyé.\nPuis-je vous aider pour autre chose ?"
           }
         ]
       },
@@ -721,7 +721,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ Booked! Reference OLV-3HRK6B\nECG with Dr Sami Jaziri, Thursday 14 January 2027 at 08:00.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
+            "bot": "✅ Booked! Reference OLV-WZYEQY\nECG with Dr Sami Jaziri, Thursday 14 January 2027 at 08:00.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
           }
         ]
       },
@@ -752,7 +752,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ Booked! Reference OLV-XB6A9B\nSkin check with Dr Nour Gharbi, Wednesday 13 January 2027 at 14:30.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
+            "bot": "✅ Booked! Reference OLV-FV4BK6\nSkin check with Dr Nour Gharbi, Wednesday 13 January 2027 at 14:30.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
           }
         ]
       },
@@ -807,7 +807,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ Booked! Reference OLV-64444Z\nConsultation with Dr Amira Ben Salah, Tuesday 12 January 2027 at 14:00.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
+            "bot": "✅ Booked! Reference OLV-728JME\nConsultation with Dr Amira Ben Salah, Tuesday 12 January 2027 at 14:00.\nPlease arrive 10 minutes early and bring your ID card (CIN) and, if insured, your CNAM / insurance documents.\nAn SMS confirmation has been sent.\nAnything else I can help you with?"
           }
         ]
       },
@@ -872,7 +872,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ تحجز! المرجع OLV-3CCDUF\nاستشارة مع الدكتورة Amira Ben Salah، الثلاثاء 12 جانفي 2027 على 08:00.\nإيجا 10 دقايق قبل وجيب بطاقة التعريف، وإذا عندك تأمين جيب وثائق الكنام ولا التأمين.\nبعثنالك SMS فيه التأكيد.\nتحب حاجة أخرى؟"
+            "bot": "✅ تحجز! المرجع OLV-LLDXB2\nاستشارة مع الدكتورة Amira Ben Salah، الثلاثاء 12 جانفي 2027 على 08:00.\nإيجا 10 دقايق قبل وجيب بطاقة التعريف، وإذا عندك تأمين جيب وثائق الكنام ولا التأمين.\nبعثنالك SMS فيه التأكيد.\nتحب حاجة أخرى؟"
           }
         ]
       },
@@ -980,7 +980,7 @@
             "expect": "booked",
             "got": "booked",
             "ok": true,
-            "bot": "✅ T7jez! Référence OLV-FNPJWD\nConsultation m3a Dr Leila Haddad, el ethnin 11 janvier 2027 3al 09:00.\nIji 10 d9aye9 9bal w jib la carte d'identité, w ken 3andek assurance jib watha2e9 el CNAM wala l assurance.\nBa3athnalek SMS fih el confirmation.\nt7eb 7aja o5ra?"
+            "bot": "✅ T7jez! Référence OLV-LVCB7W\nConsultation m3a Dr Leila Haddad, el ethnin 11 janvier 2027 3al 09:00.\nIji 10 d9aye9 9bal w jib la carte d'identité, w ken 3andek assurance jib watha2e9 el CNAM wala l assurance.\nBa3athnalek SMS fih el confirmation.\nt7eb 7aja o5ra?"
           }
         ]
       },
@@ -1071,15 +1071,16 @@
   "concurrency": {
     "threads": 16,
     "operations": 960,
-    "seconds": 5.1,
+    "seconds": 4.5,
     "stuck_threads": 0,
     "results": {
-      "refused_closed": 484,
-      "cancel_ok": 149,
-      "refused_slot_taken": 237,
-      "book_ok": 58,
-      "move_ok": 29,
-      "refused_not_upcoming": 3
+      "refused_closed": 493,
+      "cancel_ok": 147,
+      "book_ok": 53,
+      "refused_slot_taken": 230,
+      "move_ok": 30,
+      "refused_not_upcoming": 6,
+      "refused_patient_busy": 1
     },
     "overlaps": 0
   }

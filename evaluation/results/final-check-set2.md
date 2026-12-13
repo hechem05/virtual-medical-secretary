@@ -1,6 +1,6 @@
 # Evaluation — final-check-set2 (data/heldout2)
 
-Run 2026-12-13T17:16:04 · code `c0aa506-dirty` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
+Run 2026-12-13T17:16:42 · code `256a6fb` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
 
 | Measure | Result | Target |
 |---|---|---|
