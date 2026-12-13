@@ -315,8 +315,9 @@ def _training_sha() -> str:
 
 def _git() -> str:
     try:
-        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True
-                              ).stdout.strip()
+        # "-dirty" when app/ has uncommitted changes, so every score points at exact code
+        return subprocess.run(["git", "describe", "--always", "--dirty", "--abbrev=7", "--exclude", "*", "HEAD"],
+                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
     except OSError:
         return "?"
 
@@ -330,7 +331,7 @@ def _md(res: dict) -> str:
              f"Run {res['run_at']} · code `{res['commit']}` · training data sha256 `{res['training_sha'][:12]}` · "
              f"clock frozen at {NOW:%Y-%m-%d %H:%M}", "",
              "| Measure | Result | Target |", "|---|---|---|",
-             f"| Intent accuracy (300 msgs) | **{pct(i['accuracy'])}** | ≥ 95 % |"]
+             f"| Intent accuracy ({i['n']} msgs) | **{pct(i['accuracy'])}** | ≥ 95 % |"]
     for lang, v in i["by_language"].items():
         lines.append(f"| — {lang} ({v['n']}) | {pct(v['accuracy'])} | ≥ 90 % |")
     lines += [f"| Language detection | {pct(i['language_detection_accuracy'])} | — |",

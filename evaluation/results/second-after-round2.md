@@ -4,7 +4,7 @@ Run 2026-12-13T17:04:58 · code `315583d` · training data sha256 `8772d569e712`
 
 | Measure | Result | Target |
 |---|---|---|
-| Intent accuracy (300 msgs) | **92.9 %** | ≥ 95 % |
+| Intent accuracy (240 msgs) | **92.9 %** | ≥ 95 % |
 | — ar (55) | 94.5 % | ≥ 90 % |
 | — en (80) | 92.5 % | ≥ 90 % |
 | — fr (105) | 92.4 % | ≥ 90 % |
