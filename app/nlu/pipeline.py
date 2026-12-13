@@ -9,7 +9,7 @@ from datetime import datetime
 
 from app.nlu import entities as ent
 from app.nlu import intent as clf
-from app.nlu import safety
+from app.nlu import safety, smalltalk
 from app.nlu.language import detect
 
 CONFIDENCE_MIN = 0.40          # below this the dialogue asks the patient to rephrase
@@ -40,10 +40,13 @@ def analyze(text: str, fallback_lang: str | None = None, now: datetime | None = 
         level, reason = "medical", f"classifier {pred.confidence:.2f}"
     if level is None and pred.intent == "emergency" and pred.confidence >= SECOND_NET_EMERGENCY:
         level, reason = "emergency", f"classifier {pred.confidence:.2f}"
+    short = smalltalk.classify(text) if level is None else None
     if level == "emergency":
         intent, conf = "emergency", 1.0
     elif level == "medical":
         intent, conf = "medical_question", 1.0
+    elif short:
+        intent, conf = short, 1.0
     else:
         intent, conf = pred.intent, pred.confidence
         if intent in ("medical_question", "emergency"):  # below the second-net threshold: don't act on it

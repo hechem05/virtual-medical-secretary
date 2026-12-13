@@ -46,7 +46,9 @@ def detect(text: str, fallback: str | None = None) -> str:
     toks = norm(text).split()
     en = sum(1 for t in toks if t in EN)
     fr = sum(1 for t in toks if t in FR)
-    az = sum(1 for t in toks if t in ARABIZI) + 1.5 * digit_words
+    # Darija words carry the grammar of a code-switched message ("nheb rdv demain svp"), French words
+    # are often just borrowed nouns — so they weigh double.
+    az = 2 * sum(1 for t in toks if t in ARABIZI) + 1.5 * digit_words
     best = max(en, fr, az)
     if best == 0:
         return fallback
