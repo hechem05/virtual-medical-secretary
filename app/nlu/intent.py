@@ -19,7 +19,11 @@ from sklearn.pipeline import FeatureUnion, Pipeline
 from app.core.config import DATA_DIR, MODELS_DIR
 from app.nlu.normalize import norm
 
-TRAIN_FILE = DATA_DIR / "training" / "intents.jsonl"
+TRAIN_DIR = DATA_DIR / "training"
+TRAIN_FILE = TRAIN_DIR / "intents.jsonl"          # generated from templates (tools/build_training.py)
+# Hand-written-style messages by a second author (Codex), more realistic than templates: weighted x2.
+EXTRA_FILES = ("codex_en_fr.jsonl", "codex_ar_arabizi.jsonl")
+EXTRA_WEIGHT = 2.0
 MODEL_FILE = MODELS_DIR / "intent.joblib"
 
 
@@ -30,13 +34,24 @@ class IntentPrediction:
     ranking: tuple[tuple[str, float], ...]
 
 
+def _files() -> list:
+    return [TRAIN_FILE] + [TRAIN_DIR / n for n in EXTRA_FILES if (TRAIN_DIR / n).exists()]
+
+
 def _load_rows() -> list[dict]:
-    with TRAIN_FILE.open(encoding="utf-8") as f:
-        return [json.loads(line) for line in f if line.strip()]
+    rows = []
+    for path in _files():
+        weight = 1.0 if path == TRAIN_FILE else EXTRA_WEIGHT
+        with path.open(encoding="utf-8") as f:
+            rows += [{**json.loads(line), "_w": weight} for line in f if line.strip()]
+    return rows
 
 
 def _data_hash() -> str:
-    return hashlib.sha256(TRAIN_FILE.read_bytes()).hexdigest()[:16]
+    h = hashlib.sha256()
+    for path in _files():
+        h.update(path.read_bytes())
+    return h.hexdigest()[:16]
 
 
 def build_pipeline() -> Pipeline:
@@ -52,7 +67,8 @@ def build_pipeline() -> Pipeline:
 def train(save: bool = True) -> Pipeline:
     rows = _load_rows()
     pipe = build_pipeline()
-    pipe.fit([norm(r["text"]) for r in rows], [r["intent"] for r in rows])
+    pipe.fit([norm(r["text"]) for r in rows], [r["intent"] for r in rows],
+             clf__sample_weight=np.array([r["_w"] for r in rows]))
     if save:
         MODELS_DIR.mkdir(exist_ok=True)
         joblib.dump({"pipeline": pipe, "data_hash": _data_hash()}, MODEL_FILE)

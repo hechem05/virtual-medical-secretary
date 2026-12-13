@@ -30,12 +30,15 @@ def squash(tok: str) -> str:
 
 @lru_cache(maxsize=200_000)
 def _close(a: str, b: str) -> bool:
+    """One typo allowed in words of 6+ letters (two from 10+), and the first letter must match.
+    Short words are never fuzzy: "place"≠"plaie", "move"≠"mole", "veux"≠"peux", "centre"≠"ventre"
+    (evaluation #1 showed that loose matching on short words escalated ordinary clinic questions)."""
     if a == b:
         return True
     la, lb = len(a), len(b)
-    if min(la, lb) < 4 or abs(la - lb) > 2:
+    if min(la, lb) < 6 or abs(la - lb) > 2 or a[0] != b[0]:
         return False
-    limit = 1 if min(la, lb) < 8 else 2
+    limit = 1 if min(la, lb) < 10 else 2
     # banded Levenshtein
     prev = list(range(lb + 1))
     for i in range(1, la + 1):

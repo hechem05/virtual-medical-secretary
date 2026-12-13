@@ -328,6 +328,10 @@ def extract(text: str, now: datetime | None = None) -> Entities:
     if e.service == "blood_sample":
         e.specialty = "nursing"
     e.for_child = bool(CHILD.match(toks))
+    # "contrôle / checkup / bilan" for a child is a child check-up, not an adult follow-up visit
+    if e.service == "follow_up" and (e.for_child or e.specialty == "paediatrics") and \
+            any(w in toks for w in ("controle", "control", "kontrol", "checkup", "check", "bilan", "كونترول")):
+        e.service = "child_checkup"
     if e.service == "child_checkup":
         e.for_child = True
         e.specialty = e.specialty or "paediatrics"

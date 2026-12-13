@@ -1,0 +1,520 @@
+{"text":"Hi there, just checking in","lang":"en","intent":"greeting"}
+{"text":"Hello!","lang":"en","intent":"greeting"}
+{"text":"Good morning, is anyone there?","lang":"en","intent":"greeting"}
+{"text":"Hey, I wanted to ask something","lang":"en","intent":"greeting"}
+{"text":"Hi, quick question for you","lang":"en","intent":"greeting"}
+{"text":"Good evening","lang":"en","intent":"greeting"}
+{"text":"Hello clinic team","lang":"en","intent":"greeting"}
+{"text":"Hi, hope your day is going well","lang":"en","intent":"greeting"}
+{"text":"Hey there","lang":"en","intent":"greeting"}
+{"text":"Hello, I have a question","lang":"en","intent":"greeting"}
+{"text":"What time do you open on weekdays?","lang":"en","intent":"hours"}
+{"text":"Are you open this Saturday morning?","lang":"en","intent":"hours"}
+{"text":"What are your hours during Ramadan?","lang":"en","intent":"hours"}
+{"text":"Do you close for lunch, and if so when?","lang":"en","intent":"hours"}
+{"text":"Can I come by after 6 pm or are you closed?","lang":"en","intent":"hours"}
+{"text":"Are you open on public holidays?","lang":"en","intent":"hours"}
+{"text":"What time does the clinic start seeing patients tomorrow?","lang":"en","intent":"hours"}
+{"text":"opening hours pls","lang":"en","intent":"hours"}
+{"text":"Do you work on Sundays?","lang":"en","intent":"hours"}
+{"text":"How late are you open on Thursdays?","lang":"en","intent":"hours"}
+{"text":"Where exactly is Centre Medical Les Oliviers?","lang":"en","intent":"address"}
+{"text":"Can you send me the street address please","lang":"en","intent":"address"}
+{"text":"Is there parking near the clinic?","lang":"en","intent":"address"}
+{"text":"How do I get to you from downtown Tunis?","lang":"en","intent":"address"}
+{"text":"Which neighbourhood are you in? I keep getting a different pin","lang":"en","intent":"address"}
+{"text":"Address pls, I need to put it in maps","lang":"en","intent":"address"}
+{"text":"Is the entrance on the main road or around the back?","lang":"en","intent":"address"}
+{"text":"Can I park inside the building?","lang":"en","intent":"address"}
+{"text":"What bus stop is closest to your office?","lang":"en","intent":"address"}
+{"text":"I need directions to Les Oliviers clinic","lang":"en","intent":"address"}
+{"text":"What kind of tests can I get done at your centre?","lang":"en","intent":"services"}
+{"text":"Do you offer ECGs there?","lang":"en","intent":"services"}
+{"text":"Can I have a blood sample taken at the clinic?","lang":"en","intent":"services"}
+{"text":"Is skin checking one of your services?","lang":"en","intent":"services"}
+{"text":"Do you vaccinate children?","lang":"en","intent":"services"}
+{"text":"What specialties are available at Les Oliviers?","lang":"en","intent":"services"}
+{"text":"Do you do follow-up visits after a consultation?","lang":"en","intent":"services"}
+{"text":"I need to know if you provide pediatric checkups","lang":"en","intent":"services"}
+{"text":"Do you have a nurse for blood tests?","lang":"en","intent":"services"}
+{"text":"What medical services do you provide?","lang":"en","intent":"services"}
+{"text":"Which doctors are at the clinic this week?","lang":"en","intent":"doctors"}
+{"text":"Does Dr Jaziri see patients on Mondays?","lang":"en","intent":"doctors"}
+{"text":"Is Dr Haddad your paediatrician?","lang":"en","intent":"doctors"}
+{"text":"Who handles skin appointments, Dr Gharbi?","lang":"en","intent":"doctors"}
+{"text":"Do you have a general doctor called Trabelsi?","lang":"en","intent":"doctors"}
+{"text":"What days does Dr Ben Salah work there?","lang":"en","intent":"doctors"}
+{"text":"Is the cardiologist available on Friday?","lang":"en","intent":"doctors"}
+{"text":"Can you tell me which doctor does ECGs?","lang":"en","intent":"doctors"}
+{"text":"I was told to ask for Dr Gharbi, does she consult at Les Oliviers?","lang":"en","intent":"doctors"}
+{"text":"Who is seeing patients tomorrow afternoon?","lang":"en","intent":"doctors"}
+{"text":"How much is a regular consultation?","lang":"en","intent":"prices"}
+{"text":"Could you tell me the price of an ECG?","lang":"en","intent":"prices"}
+{"text":"What do you charge for a skin check?","lang":"en","intent":"prices"}
+{"text":"Price for a blood sample pls","lang":"en","intent":"prices"}
+{"text":"Is a child's checkup more expensive than an adult visit?","lang":"en","intent":"prices"}
+{"text":"How much should I bring for the first appointment?","lang":"en","intent":"prices"}
+{"text":"Do you have a fee list I can see?","lang":"en","intent":"prices"}
+{"text":"Does the follow-up cost less than the first consultation?","lang":"en","intent":"prices"}
+{"text":"What is the cost of a vaccine visit?","lang":"en","intent":"prices"}
+{"text":"Can you give me an estimate for the ECG and consultation together?","lang":"en","intent":"prices"}
+{"text":"Do you accept CNAM?","lang":"en","intent":"insurance"}
+{"text":"Can I use my mutuelle at your clinic?","lang":"en","intent":"insurance"}
+{"text":"Does CNAM reimburse a cardiology appointment?","lang":"en","intent":"insurance"}
+{"text":"Can I pay by card or is it cash only?","lang":"en","intent":"insurance"}
+{"text":"Do you provide an invoice for my insurance?","lang":"en","intent":"insurance"}
+{"text":"My mutuelle asked for a stamped receipt, can you give one?","lang":"en","intent":"insurance"}
+{"text":"Do you accept bank cards?","lang":"en","intent":"insurance"}
+{"text":"Can I pay with a cheque?","lang":"en","intent":"insurance"}
+{"text":"Which insurance plans do you work with?","lang":"en","intent":"insurance"}
+{"text":"Is the appointment covered by CNAM or do I pay the full fee?","lang":"en","intent":"insurance"}
+{"text":"What should I bring for my first visit?","lang":"en","intent":"documents"}
+{"text":"Do I need to bring my ID card?","lang":"en","intent":"documents"}
+{"text":"Should I bring the old test results with me?","lang":"en","intent":"documents"}
+{"text":"What papers does my son need for his appointment?","lang":"en","intent":"documents"}
+{"text":"For the ECG, should I bring a referral?","lang":"en","intent":"documents"}
+{"text":"Do you need my insurance card and prescription?","lang":"en","intent":"documents"}
+{"text":"Tell me what documents to take along pls","lang":"en","intent":"documents"}
+{"text":"I have previous blood work, should I bring it?","lang":"en","intent":"documents"}
+{"text":"What do I need to bring for a skin check?","lang":"en","intent":"documents"}
+{"text":"Is there a form I should fill in before coming?","lang":"en","intent":"documents"}
+{"text":"I'd like to book a checkup with Dr Ben Salah next week","lang":"en","intent":"book"}
+{"text":"Can I get an appointment for a blood sample on Thursday?","lang":"en","intent":"book"}
+{"text":"Need a slot for my son with Dr Haddad, pls","lang":"en","intent":"book"}
+{"text":"Please book me an ECG with the cardiologist","lang":"en","intent":"book"}
+{"text":"I have headaches and want an appointment with a doctor","lang":"en","intent":"book"}
+{"text":"Any availability Saturday for a skin check?","lang":"en","intent":"book"}
+{"text":"Could you make me a follow-up appointment sometime in the afternoon?","lang":"en","intent":"book"}
+{"text":"rdv with Dr Trabelsi tomorrow if possible","lang":"en","intent":"book"}
+{"text":"I need a visit for my daughter’s vaccine, is there a time on Tuesday?","lang":"en","intent":"book"}
+{"text":"Book me in for a consultation, morning is best","lang":"en","intent":"book"}
+{"text":"Please move my appointment from Wednesday to Friday","lang":"en","intent":"reschedule"}
+{"text":"I can't come tomorrow, can we do Thursday instead?","lang":"en","intent":"reschedule"}
+{"text":"Can you shift my ECG later in the day?","lang":"en","intent":"reschedule"}
+{"text":"I prefer Monday after all, change my slot please","lang":"en","intent":"reschedule"}
+{"text":"OLV-4KD92A, could I move this visit to next week?","lang":"en","intent":"reschedule"}
+{"text":"My daughter has a school event, can we move her appointment?","lang":"en","intent":"reschedule"}
+{"text":"Is a later time possible for my skin check?","lang":"en","intent":"reschedule"}
+{"text":"Change the blood test appointment to Friday morning if you can","lang":"en","intent":"reschedule"}
+{"text":"I won't make it at 10, any chance to come at 2 instead?","lang":"en","intent":"reschedule"}
+{"text":"Can we move my appointment with Dr Jaziri to Tuesday?","lang":"en","intent":"reschedule"}
+{"text":"Cancel my appointment for tomorrow, please","lang":"en","intent":"cancel"}
+{"text":"Please remove my follow-up visit from the calendar","lang":"en","intent":"cancel"}
+{"text":"I'm not going to make it, just delete the appointment","lang":"en","intent":"cancel"}
+{"text":"Cancel OLV-4KD92A","lang":"en","intent":"cancel"}
+{"text":"I won't be coming in on Friday, please take me off the list","lang":"en","intent":"cancel"}
+{"text":"Can you call off my daughter's appointment with Dr Haddad?","lang":"en","intent":"cancel"}
+{"text":"No longer need the ECG, cancel that booking","lang":"en","intent":"cancel"}
+{"text":"Please erase my skin check appointment for next week","lang":"en","intent":"cancel"}
+{"text":"I need to cancel my blood test slot, sorry","lang":"en","intent":"cancel"}
+{"text":"Delete the visit I booked for Thursday afternoon","lang":"en","intent":"cancel"}
+{"text":"Do I have any appointments this week?","lang":"en","intent":"my_appointments"}
+{"text":"Can you check what's booked under my name?","lang":"en","intent":"my_appointments"}
+{"text":"What time is my ECG again?","lang":"en","intent":"my_appointments"}
+{"text":"I forgot when my son is seeing Dr Haddad, can you look it up?","lang":"en","intent":"my_appointments"}
+{"text":"Show me my upcoming visits please","lang":"en","intent":"my_appointments"}
+{"text":"Is my skin check still on the 18th?","lang":"en","intent":"my_appointments"}
+{"text":"I have ref OLV-4KD92A, when am I due?","lang":"en","intent":"my_appointments"}
+{"text":"Anything booked for me next Tuesday?","lang":"en","intent":"my_appointments"}
+{"text":"Can you remind me of the time for my appointment with Dr Trabelsi?","lang":"en","intent":"my_appointments"}
+{"text":"Please list my appointments for this month","lang":"en","intent":"my_appointments"}
+{"text":"Can stress cause my hands to shake every night?","lang":"en","intent":"medical_question"}
+{"text":"My throat has been sore for days, should I be worried?","lang":"en","intent":"medical_question"}
+{"text":"What does a high cholesterol result mean?","lang":"en","intent":"medical_question"}
+{"text":"Can I take ibuprofen with my blood pressure tablets?","lang":"en","intent":"medical_question"}
+{"text":"Is this rash on my arm something serious?","lang":"en","intent":"medical_question"}
+{"text":"How many paracetamol tablets can an adult take in one day?","lang":"en","intent":"medical_question"}
+{"text":"My knee clicks when I walk, what could it be?","lang":"en","intent":"medical_question"}
+{"text":"Could my new medicine be making me dizzy?","lang":"en","intent":"medical_question"}
+{"text":"My stomach burns after meals, what should I do?","lang":"en","intent":"medical_question"}
+{"text":"My test says low iron, can you explain what that means?","lang":"en","intent":"medical_question"}
+{"text":"One side of my face is drooping and my arm won't lift properly","lang":"en","intent":"emergency"}
+{"text":"My partner can't breathe and their lips are turning blue","lang":"en","intent":"emergency"}
+{"text":"He has crushing chest pain and is sweating badly right now","lang":"en","intent":"emergency"}
+{"text":"My dad passed out and I can't wake him","lang":"en","intent":"emergency"}
+{"text":"She's having a seizure and shaking on the floor","lang":"en","intent":"emergency"}
+{"text":"The cut keeps pouring blood and it won't stop","lang":"en","intent":"emergency"}
+{"text":"I took a whole handful of pills by mistake","lang":"en","intent":"emergency"}
+{"text":"My child swallowed cleaning liquid, what do I do right now","lang":"en","intent":"emergency"}
+{"text":"Bad allergic reaction, tongue swollen and throat closing","lang":"en","intent":"emergency"}
+{"text":"I fell from a ladder and my leg looks broken","lang":"en","intent":"emergency"}
+{"text":"Can someone from reception speak with me?","lang":"en","intent":"human"}
+{"text":"I need a real person please, not messages","lang":"en","intent":"human"}
+{"text":"Put me through to the secretary","lang":"en","intent":"human"}
+{"text":"Could the front desk call me back?","lang":"en","intent":"human"}
+{"text":"I want to talk to a human about my file","lang":"en","intent":"human"}
+{"text":"Please connect me with reception","lang":"en","intent":"human"}
+{"text":"Is there a person I can speak to now?","lang":"en","intent":"human"}
+{"text":"Can the secretary help me sort this out?","lang":"en","intent":"human"}
+{"text":"I need to speak directly with clinic staff","lang":"en","intent":"human"}
+{"text":"Have someone from the office ring me, thanks","lang":"en","intent":"human"}
+{"text":"Thanks, that's all I needed","lang":"en","intent":"goodbye"}
+{"text":"Okay great, bye","lang":"en","intent":"goodbye"}
+{"text":"Thank you for the info, have a nice day","lang":"en","intent":"goodbye"}
+{"text":"Perfect, thanks a lot","lang":"en","intent":"goodbye"}
+{"text":"That's clear now, goodbye","lang":"en","intent":"goodbye"}
+{"text":"Thanks!","lang":"en","intent":"goodbye"}
+{"text":"All right, take care","lang":"en","intent":"goodbye"}
+{"text":"Much appreciated, bye for now","lang":"en","intent":"goodbye"}
+{"text":"Okay thank you, have a good evening","lang":"en","intent":"goodbye"}
+{"text":"Got it, thanks and bye","lang":"en","intent":"goodbye"}
+{"text":"What's the weather like in Tunis today?","lang":"en","intent":"out_of_scope"}
+{"text":"Who won the football match last night?","lang":"en","intent":"out_of_scope"}
+{"text":"Can you recommend a good seafood restaurant?","lang":"en","intent":"out_of_scope"}
+{"text":"My phone screen is cracked, where can I repair it?","lang":"en","intent":"out_of_scope"}
+{"text":"Tell me a joke about doctors","lang":"en","intent":"out_of_scope"}
+{"text":"Help me with my algebra homework","lang":"en","intent":"out_of_scope"}
+{"text":"Is there a shoe shop open near me?","lang":"en","intent":"out_of_scope"}
+{"text":"What time is the national team playing?","lang":"en","intent":"out_of_scope"}
+{"text":"Can you book a table at a restaurant for tonight?","lang":"en","intent":"out_of_scope"}
+{"text":"How do I reset my wifi router?","lang":"en","intent":"out_of_scope"}
+{"text":"Hi, I need an appointment for next week","lang":"en","intent":"book"}
+{"text":"Can I schedule a visit with Dr Gharbi for a mole check?","lang":"en","intent":"book"}
+{"text":"Any chance of an ECG slot tomorrow morning?","lang":"en","intent":"book"}
+{"text":"Could you book a consultation for my back pain?","lang":"en","intent":"book"}
+{"text":"Need a blood draw for Monday, do I need to fast? just book me a slot","lang":"en","intent":"book"}
+{"text":"Can my daughter get her vaccine on Wednesday after school?","lang":"en","intent":"book"}
+{"text":"Please reserve a follow-up with Dr Ben Salah","lang":"en","intent":"book"}
+{"text":"I want to see a cardiologist, is anyone free this week?","lang":"en","intent":"book"}
+{"text":"Book a checkup for my son, he's due for one","lang":"en","intent":"book"}
+{"text":"Do you have anything available at 4 for a consultation?","lang":"en","intent":"book"}
+{"text":"I can't make Tuesday anymore, would Thursday work instead?","lang":"en","intent":"reschedule"}
+{"text":"Move my appointment with Dr Gharbi to a later date","lang":"en","intent":"reschedule"}
+{"text":"Could I come Friday instead of Wednesday for the blood draw?","lang":"en","intent":"reschedule"}
+{"text":"I've got a work meeting, please switch my appointment to afternoon","lang":"en","intent":"reschedule"}
+{"text":"OLV-4KD92A needs moving to next Monday","lang":"en","intent":"reschedule"}
+{"text":"Can my boy's checkup be changed to Saturday?","lang":"en","intent":"reschedule"}
+{"text":"Thursday is better for me in the end, can you move it?","lang":"en","intent":"reschedule"}
+{"text":"Would it be possible to push my ECG back by an hour?","lang":"en","intent":"reschedule"}
+{"text":"I need a different day for my visit, any openings next week?","lang":"en","intent":"reschedule"}
+{"text":"Switch my slot with Dr Trabelsi from morning to afternoon please","lang":"en","intent":"reschedule"}
+{"text":"I changed my mind about the visit, please take it off","lang":"en","intent":"cancel"}
+{"text":"Could you cancel the appointment I made for my daughter?","lang":"en","intent":"cancel"}
+{"text":"Don't keep my Friday slot, I can't come","lang":"en","intent":"cancel"}
+{"text":"Remove my follow-up with Dr Ben Salah, please","lang":"en","intent":"cancel"}
+{"text":"Cancel ref OLV-4KD92A, plans changed","lang":"en","intent":"cancel"}
+{"text":"Please drop my appointment for the ECG","lang":"en","intent":"cancel"}
+{"text":"I won't be attending tomorrow, delete the booking","lang":"en","intent":"cancel"}
+{"text":"Can you free up my slot next week?","lang":"en","intent":"cancel"}
+{"text":"No need for that skin appointment anymore, cancel it","lang":"en","intent":"cancel"}
+{"text":"Take my name off Dr Jaziri's list for Tuesday","lang":"en","intent":"cancel"}
+{"text":"Am I due to come in this month?","lang":"en","intent":"my_appointments"}
+{"text":"Can you tell me when my daughter's appointment is?","lang":"en","intent":"my_appointments"}
+{"text":"Is there a visit under OLV-4KD92A, and when is it?","lang":"en","intent":"my_appointments"}
+{"text":"What day did you book me with Dr Haddad?","lang":"en","intent":"my_appointments"}
+{"text":"Could you check if I have a blood test scheduled?","lang":"en","intent":"my_appointments"}
+{"text":"Do I have anything on Thursday afternoon?","lang":"en","intent":"my_appointments"}
+{"text":"I lost the reminder text, what time is my consultation?","lang":"en","intent":"my_appointments"}
+{"text":"Show what's on my calendar at the clinic","lang":"en","intent":"my_appointments"}
+{"text":"When is the appointment I made for my son?","lang":"en","intent":"my_appointments"}
+{"text":"Please confirm the date of my next visit","lang":"en","intent":"my_appointments"}
+{"text":"My fingers go numb when I wake up; could that be a circulation problem?","lang":"en","intent":"medical_question"}
+{"text":"What can cause a dry cough that lasts three weeks?","lang":"en","intent":"medical_question"}
+{"text":"My daughter has stomach pain after eating, should I give her anything?","lang":"en","intent":"medical_question"}
+{"text":"Can I use this eye drop with my allergy pills?","lang":"en","intent":"medical_question"}
+{"text":"I have a strange mark on my shoulder, could it be dangerous?","lang":"en","intent":"medical_question"}
+{"text":"What does protein in a urine test usually mean?","lang":"en","intent":"medical_question"}
+{"text":"My ears keep ringing, is that a side effect of aspirin?","lang":"en","intent":"medical_question"}
+{"text":"How much cough syrup is safe for a 7 year old?","lang":"en","intent":"medical_question"}
+{"text":"I've had a headache since yesterday, what should I do?","lang":"en","intent":"medical_question"}
+{"text":"Could a low thyroid result explain feeling cold all the time?","lang":"en","intent":"medical_question"}
+{"text":"He suddenly can't speak clearly and one arm is weak","lang":"en","intent":"emergency"}
+{"text":"My friend is choking and can't make a sound","lang":"en","intent":"emergency"}
+{"text":"Someone has severe chest pressure and is struggling to breathe","lang":"en","intent":"emergency"}
+{"text":"My mother collapsed and isn't responding to me","lang":"en","intent":"emergency"}
+{"text":"A baby is blue and not reacting when I call","lang":"en","intent":"emergency"}
+{"text":"My pregnant sister is bleeding heavily right now","lang":"en","intent":"emergency"}
+{"text":"The fever is very high and my child is convulsing","lang":"en","intent":"emergency"}
+{"text":"I have taken too many of my sleeping tablets","lang":"en","intent":"emergency"}
+{"text":"He got burned badly over a large part of his body","lang":"en","intent":"emergency"}
+{"text":"I might hurt myself tonight and I don't feel safe","lang":"en","intent":"emergency"}
+{"text":"Could I speak with the receptionist about a payment issue?","lang":"en","intent":"human"}
+{"text":"A real secretary please, I need to explain something","lang":"en","intent":"human"}
+{"text":"Transfer me to someone at the front desk","lang":"en","intent":"human"}
+{"text":"Can I get a person on the phone?","lang":"en","intent":"human"}
+{"text":"Please have a staff member call me about my appointment","lang":"en","intent":"human"}
+{"text":"I need to talk with a member of the clinic team","lang":"en","intent":"human"}
+{"text":"Let me speak to reception when they're free","lang":"en","intent":"human"}
+{"text":"Can you connect me to the secretary, thanks","lang":"en","intent":"human"}
+{"text":"I'd rather discuss this with a person, please","lang":"en","intent":"human"}
+{"text":"Have someone call me back, I need help with my file","lang":"en","intent":"human"}
+{"text":"Thank you, that answers everything","lang":"en","intent":"goodbye"}
+{"text":"Okay, bye for now","lang":"en","intent":"goodbye"}
+{"text":"Thanks for your time, have a good day","lang":"en","intent":"goodbye"}
+{"text":"Lovely, thank you","lang":"en","intent":"goodbye"}
+{"text":"Understood, goodbye","lang":"en","intent":"goodbye"}
+{"text":"All set, thanks bye","lang":"en","intent":"goodbye"}
+{"text":"Thanks a bunch, talk later","lang":"en","intent":"goodbye"}
+{"text":"That's everything, take care","lang":"en","intent":"goodbye"}
+{"text":"Many thanks, bye","lang":"en","intent":"goodbye"}
+{"text":"Great, thank you and good night","lang":"en","intent":"goodbye"}
+{"text":"Will it rain in Tunis tomorrow?","lang":"en","intent":"out_of_scope"}
+{"text":"What's the score in the Esperance game?","lang":"en","intent":"out_of_scope"}
+{"text":"Any nice pizza places in La Marsa?","lang":"en","intent":"out_of_scope"}
+{"text":"My laptop won't turn on, can you fix it?","lang":"en","intent":"out_of_scope"}
+{"text":"Tell me something funny, I'm bored","lang":"en","intent":"out_of_scope"}
+{"text":"Can you explain this physics homework question?","lang":"en","intent":"out_of_scope"}
+{"text":"Does the flower shop deliver to my area?","lang":"en","intent":"out_of_scope"}
+{"text":"Who is playing in the Champions League tonight?","lang":"en","intent":"out_of_scope"}
+{"text":"Find me a hairdresser open now","lang":"en","intent":"out_of_scope"}
+{"text":"How do I change my phone battery?","lang":"en","intent":"out_of_scope"}
+{"text":"Bonjour, je voulais juste vous saluer","lang":"fr","intent":"greeting"}
+{"text":"Salut !","lang":"fr","intent":"greeting"}
+{"text":"Bonsoir, vous êtes là ?","lang":"fr","intent":"greeting"}
+{"text":"Coucou, petite question","lang":"fr","intent":"greeting"}
+{"text":"Bjr","lang":"fr","intent":"greeting"}
+{"text":"Bonjour l'équipe","lang":"fr","intent":"greeting"}
+{"text":"Salut, j'espère que vous allez bien","lang":"fr","intent":"greeting"}
+{"text":"Aslema, bonjour","lang":"fr","intent":"greeting"}
+{"text":"Bonsoir à tous","lang":"fr","intent":"greeting"}
+{"text":"Bonjour, j'ai une question","lang":"fr","intent":"greeting"}
+{"text":"Vous ouvrez à quelle heure en semaine ?","lang":"fr","intent":"hours"}
+{"text":"C'est ouvert samedi matin ?","lang":"fr","intent":"hours"}
+{"text":"Quels sont vos horaires pendant le Ramadan ?","lang":"fr","intent":"hours"}
+{"text":"Vous fermez à midi pour la pause déjeuner ?","lang":"fr","intent":"hours"}
+{"text":"Je peux passer après 18h ou vous serez fermés ?","lang":"fr","intent":"hours"}
+{"text":"Vous êtes ouverts les jours fériés ?","lang":"fr","intent":"hours"}
+{"text":"Vous commencez à recevoir à quelle heure demain ?","lang":"fr","intent":"hours"}
+{"text":"horaires svp","lang":"fr","intent":"hours"}
+{"text":"Vous travaillez le dimanche ?","lang":"fr","intent":"hours"}
+{"text":"Vous fermez à quelle heure le jeudi ?","lang":"fr","intent":"hours"}
+{"text":"C'est où exactement le Centre Médical Les Oliviers ?","lang":"fr","intent":"address"}
+{"text":"Vous pouvez m'envoyer l'adresse svp","lang":"fr","intent":"address"}
+{"text":"Il y a un parking près du centre ?","lang":"fr","intent":"address"}
+{"text":"Comment venir chez vous depuis le centre de Tunis ?","lang":"fr","intent":"address"}
+{"text":"Vous êtes dans quel quartier ? Maps me donne deux endroits","lang":"fr","intent":"address"}
+{"text":"adresse svp je dois mettre ça dans le GPS","lang":"fr","intent":"address"}
+{"text":"L'entrée donne sur l'avenue ou sur la rue derrière ?","lang":"fr","intent":"address"}
+{"text":"On peut se garer dans l'immeuble ?","lang":"fr","intent":"address"}
+{"text":"Quel arrêt de bus est le plus proche ?","lang":"fr","intent":"address"}
+{"text":"J'ai besoin de l'itinéraire pour venir aux Oliviers","lang":"fr","intent":"address"}
+{"text":"Quels examens peut-on faire dans votre centre ?","lang":"fr","intent":"services"}
+{"text":"Vous faites des ECG ?","lang":"fr","intent":"services"}
+{"text":"Est-ce qu'on peut faire une prise de sang chez vous ?","lang":"fr","intent":"services"}
+{"text":"Vous proposez le contrôle de peau ?","lang":"fr","intent":"services"}
+{"text":"Vous faites les vaccins pour enfants ?","lang":"fr","intent":"services"}
+{"text":"Quelles spécialités sont disponibles aux Oliviers ?","lang":"fr","intent":"services"}
+{"text":"Vous assurez le suivi après une consultation ?","lang":"fr","intent":"services"}
+{"text":"Je cherche à savoir si vous faites les bilans pédiatriques","lang":"fr","intent":"services"}
+{"text":"Il y a une infirmière pour les prises de sang ?","lang":"fr","intent":"services"}
+{"text":"Quels soins propose votre centre médical ?","lang":"fr","intent":"services"}
+{"text":"Quels médecins consultent cette semaine chez vous ?","lang":"fr","intent":"doctors"}
+{"text":"Dr Jaziri reçoit le lundi ?","lang":"fr","intent":"doctors"}
+{"text":"Le Dr Haddad est bien votre pédiatre ?","lang":"fr","intent":"doctors"}
+{"text":"Pour les problèmes de peau c'est le Dr Gharbi ?","lang":"fr","intent":"doctors"}
+{"text":"Vous avez un généraliste qui s'appelle Trabelsi ?","lang":"fr","intent":"doctors"}
+{"text":"Le Dr Ben Salah travaille quels jours ?","lang":"fr","intent":"doctors"}
+{"text":"Le cardiologue est disponible vendredi ?","lang":"fr","intent":"doctors"}
+{"text":"Quel médecin fait les ECG chez vous ?","lang":"fr","intent":"doctors"}
+{"text":"On m'a conseillé le Dr Gharbi, elle consulte aux Oliviers ?","lang":"fr","intent":"doctors"}
+{"text":"Qui reçoit demain après-midi ?","lang":"fr","intent":"doctors"}
+{"text":"Combien coûte une consultation classique ?","lang":"fr","intent":"prices"}
+{"text":"Vous pouvez me donner le tarif d'un ECG ?","lang":"fr","intent":"prices"}
+{"text":"Quel est le prix d'un contrôle de peau ?","lang":"fr","intent":"prices"}
+{"text":"Tarif prise de sang svp","lang":"fr","intent":"prices"}
+{"text":"Le bilan d'un enfant coûte plus cher qu'une visite adulte ?","lang":"fr","intent":"prices"}
+{"text":"Je dois prévoir combien pour la première consultation ?","lang":"fr","intent":"prices"}
+{"text":"Vous avez une grille des tarifs à consulter ?","lang":"fr","intent":"prices"}
+{"text":"Le suivi est moins cher que le premier rendez-vous ?","lang":"fr","intent":"prices"}
+{"text":"Combien pour une consultation vaccin ?","lang":"fr","intent":"prices"}
+{"text":"Vous pouvez estimer le prix de la consultation et de l'ECG ?","lang":"fr","intent":"prices"}
+{"text":"Vous acceptez la CNAM ?","lang":"fr","intent":"insurance"}
+{"text":"Je peux utiliser ma mutuelle chez vous ?","lang":"fr","intent":"insurance"}
+{"text":"La CNAM rembourse une visite chez le cardiologue ?","lang":"fr","intent":"insurance"}
+{"text":"On peut payer par carte ou seulement en espèces ?","lang":"fr","intent":"insurance"}
+{"text":"Vous donnez une facture pour la mutuelle ?","lang":"fr","intent":"insurance"}
+{"text":"Ma mutuelle veut un reçu tamponné, c'est possible ?","lang":"fr","intent":"insurance"}
+{"text":"Vous prenez les cartes bancaires ?","lang":"fr","intent":"insurance"}
+{"text":"Le paiement par chèque est accepté ?","lang":"fr","intent":"insurance"}
+{"text":"Avec quelles assurances travaillez-vous ?","lang":"fr","intent":"insurance"}
+{"text":"La consultation passe à la CNAM ou je règle tout ?","lang":"fr","intent":"insurance"}
+{"text":"Je dois apporter quoi pour la première visite ?","lang":"fr","intent":"documents"}
+{"text":"Ma carte d'identité est nécessaire ?","lang":"fr","intent":"documents"}
+{"text":"Je peux ramener mes anciens résultats d'analyse ?","lang":"fr","intent":"documents"}
+{"text":"Quels papiers faut-il pour le rendez-vous de mon fils ?","lang":"fr","intent":"documents"}
+{"text":"Pour l'ECG, il faut une ordonnance ?","lang":"fr","intent":"documents"}
+{"text":"Vous avez besoin de la carte CNAM et de la prescription ?","lang":"fr","intent":"documents"}
+{"text":"Dites moi quoi prendre avec moi svp","lang":"fr","intent":"documents"}
+{"text":"J'ai des anciennes analyses, je les apporte ?","lang":"fr","intent":"documents"}
+{"text":"Il faut amener quelque chose pour le contrôle de peau ?","lang":"fr","intent":"documents"}
+{"text":"Il y a un formulaire à remplir avant de venir ?","lang":"fr","intent":"documents"}
+{"text":"Je voudrais prendre rdv avec le Dr Ben Salah la semaine prochaine","lang":"fr","intent":"book"}
+{"text":"Un créneau jeudi pour une prise de sang, c'est possible ?","lang":"fr","intent":"book"}
+{"text":"Il me faut un rdv pour mon fils avec le Dr Haddad svp","lang":"fr","intent":"book"}
+{"text":"Réservez-moi un ECG avec le cardiologue","lang":"fr","intent":"book"}
+{"text":"J'ai mal à la tête et je voudrais consulter un médecin","lang":"fr","intent":"book"}
+{"text":"Dispo samedi pour un contrôle de peau ?","lang":"fr","intent":"book"}
+{"text":"Je peux avoir un suivi plutôt dans l'après-midi ?","lang":"fr","intent":"book"}
+{"text":"rdv avec Dr Trabelsi demain si possible","lang":"fr","intent":"book"}
+{"text":"Je cherche un créneau mardi pour le vaccin de ma fille","lang":"fr","intent":"book"}
+{"text":"Réservez une consultation, le matin m'arrange","lang":"fr","intent":"book"}
+{"text":"Déplacez mon rendez-vous de mercredi à vendredi svp","lang":"fr","intent":"reschedule"}
+{"text":"Je ne peux pas venir demain, on peut faire jeudi à la place ?","lang":"fr","intent":"reschedule"}
+{"text":"Vous pouvez décaler mon ECG plus tard dans la journée ?","lang":"fr","intent":"reschedule"}
+{"text":"Finalement je préfère lundi, changez mon créneau svp","lang":"fr","intent":"reschedule"}
+{"text":"OLV-4KD92A, possible de déplacer cette visite à la semaine prochaine ?","lang":"fr","intent":"reschedule"}
+{"text":"Ma fille a une sortie scolaire, on peut bouger son rendez-vous ?","lang":"fr","intent":"reschedule"}
+{"text":"Un horaire plus tard est possible pour le contrôle de peau ?","lang":"fr","intent":"reschedule"}
+{"text":"Changez ma prise de sang pour vendredi matin si possible","lang":"fr","intent":"reschedule"}
+{"text":"Je ne serai pas là à 10h, je peux venir à 14h ?","lang":"fr","intent":"reschedule"}
+{"text":"On peut déplacer mon rdv avec le Dr Jaziri à mardi ?","lang":"fr","intent":"reschedule"}
+{"text":"Annulez mon rendez-vous de demain, merci","lang":"fr","intent":"cancel"}
+{"text":"Supprimez mon suivi de l'agenda svp","lang":"fr","intent":"cancel"}
+{"text":"Je ne viendrai pas, enlevez le rendez-vous","lang":"fr","intent":"cancel"}
+{"text":"Annuler OLV-4KD92A","lang":"fr","intent":"cancel"}
+{"text":"Je ne pourrai pas venir vendredi, retirez-moi de la liste","lang":"fr","intent":"cancel"}
+{"text":"Vous pouvez annuler le rdv de ma fille chez le Dr Haddad ?","lang":"fr","intent":"cancel"}
+{"text":"Je n'ai plus besoin de l'ECG, annulez la réservation","lang":"fr","intent":"cancel"}
+{"text":"Merci de supprimer mon contrôle de peau de la semaine prochaine","lang":"fr","intent":"cancel"}
+{"text":"Je dois annuler ma prise de sang, désolée","lang":"fr","intent":"cancel"}
+{"text":"Enlevez la visite de jeudi après-midi que j'avais réservée","lang":"fr","intent":"cancel"}
+{"text":"J'ai des rendez-vous cette semaine ?","lang":"fr","intent":"my_appointments"}
+{"text":"Vous pouvez vérifier ce qui est réservé à mon nom ?","lang":"fr","intent":"my_appointments"}
+{"text":"Mon ECG c'est à quelle heure déjà ?","lang":"fr","intent":"my_appointments"}
+{"text":"J'ai oublié quand mon fils voit le Dr Haddad, vous pouvez vérifier ?","lang":"fr","intent":"my_appointments"}
+{"text":"Montrez-moi mes prochains rendez-vous svp","lang":"fr","intent":"my_appointments"}
+{"text":"Mon contrôle de peau est toujours prévu le 18 ?","lang":"fr","intent":"my_appointments"}
+{"text":"J'ai la référence OLV-4KD92A, c'est pour quand ?","lang":"fr","intent":"my_appointments"}
+{"text":"J'ai quelque chose mardi prochain ?","lang":"fr","intent":"my_appointments"}
+{"text":"Vous pouvez me rappeler l'heure avec le Dr Trabelsi ?","lang":"fr","intent":"my_appointments"}
+{"text":"Listez mes rendez-vous de ce mois svp","lang":"fr","intent":"my_appointments"}
+{"text":"Le stress peut faire trembler les mains chaque soir ?","lang":"fr","intent":"medical_question"}
+{"text":"J'ai mal à la gorge depuis plusieurs jours, c'est inquiétant ?","lang":"fr","intent":"medical_question"}
+{"text":"Que signifie un résultat de cholestérol élevé ?","lang":"fr","intent":"medical_question"}
+{"text":"Je peux prendre de l'ibuprofène avec mes comprimés pour la tension ?","lang":"fr","intent":"medical_question"}
+{"text":"Cette éruption sur mon bras peut être grave ?","lang":"fr","intent":"medical_question"}
+{"text":"Combien de comprimés de paracétamol un adulte peut prendre par jour ?","lang":"fr","intent":"medical_question"}
+{"text":"Mon genou craque quand je marche, ça pourrait être quoi ?","lang":"fr","intent":"medical_question"}
+{"text":"Mon nouveau médicament peut me donner des vertiges ?","lang":"fr","intent":"medical_question"}
+{"text":"J'ai une brûlure d'estomac après les repas, je fais quoi ?","lang":"fr","intent":"medical_question"}
+{"text":"Mon analyse indique un manque de fer, ça veut dire quoi ?","lang":"fr","intent":"medical_question"}
+{"text":"Un côté de son visage tombe et son bras ne bouge plus","lang":"fr","intent":"emergency"}
+{"text":"Ma femme n'arrive plus à respirer et ses lèvres deviennent bleues","lang":"fr","intent":"emergency"}
+{"text":"Il a une forte douleur dans la poitrine et transpire beaucoup maintenant","lang":"fr","intent":"emergency"}
+{"text":"Mon père s'est évanoui et je n'arrive pas à le réveiller","lang":"fr","intent":"emergency"}
+{"text":"Elle fait une crise, elle tremble par terre","lang":"fr","intent":"emergency"}
+{"text":"La coupure saigne beaucoup et ça ne s'arrête pas","lang":"fr","intent":"emergency"}
+{"text":"J'ai avalé une poignée de médicaments par erreur","lang":"fr","intent":"emergency"}
+{"text":"Mon enfant a bu du produit ménager, que faire tout de suite","lang":"fr","intent":"emergency"}
+{"text":"Grosse réaction allergique, langue gonflée et gorge serrée","lang":"fr","intent":"emergency"}
+{"text":"Je suis tombé d'une échelle, ma jambe a l'air cassée","lang":"fr","intent":"emergency"}
+{"text":"Je peux parler à quelqu'un de l'accueil ?","lang":"fr","intent":"human"}
+{"text":"Une vraie personne svp, pas des messages","lang":"fr","intent":"human"}
+{"text":"Passez-moi la secrétaire","lang":"fr","intent":"human"}
+{"text":"La réception peut me rappeler ?","lang":"fr","intent":"human"}
+{"text":"Je veux parler à quelqu'un pour mon dossier","lang":"fr","intent":"human"}
+{"text":"Mettez-moi en contact avec l'accueil svp","lang":"fr","intent":"human"}
+{"text":"Il y a une personne à qui parler maintenant ?","lang":"fr","intent":"human"}
+{"text":"La secrétaire peut m'aider à régler ça ?","lang":"fr","intent":"human"}
+{"text":"J'aimerais parler directement à un membre de l'équipe","lang":"fr","intent":"human"}
+{"text":"Quelqu'un du bureau peut me rappeler, merci","lang":"fr","intent":"human"}
+{"text":"Merci, c'est tout ce qu'il me fallait","lang":"fr","intent":"goodbye"}
+{"text":"D'accord super, au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Merci pour l'info, bonne journée","lang":"fr","intent":"goodbye"}
+{"text":"Parfait, merci beaucoup","lang":"fr","intent":"goodbye"}
+{"text":"C'est clair maintenant, au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Merci !","lang":"fr","intent":"goodbye"}
+{"text":"Très bien, prenez soin de vous","lang":"fr","intent":"goodbye"}
+{"text":"Un grand merci, à bientôt","lang":"fr","intent":"goodbye"}
+{"text":"Ok merci, bonne soirée","lang":"fr","intent":"goodbye"}
+{"text":"Compris, merci et au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Il va faire quel temps à Tunis demain ?","lang":"fr","intent":"out_of_scope"}
+{"text":"C'est quoi le score du match d'hier ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Vous conseillez un bon restaurant de poisson ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Mon téléphone est cassé, où je peux le réparer ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Raconte-moi une blague sur les médecins","lang":"fr","intent":"out_of_scope"}
+{"text":"Aidez-moi pour mon exercice d'algèbre","lang":"fr","intent":"out_of_scope"}
+{"text":"Il y a une boutique de chaussures ouverte près d'ici ?","lang":"fr","intent":"out_of_scope"}
+{"text":"L'équipe nationale joue à quelle heure ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Tu peux réserver une table au restaurant ce soir ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Comment réinitialiser mon routeur wifi ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Bonjour, je voudrais un rendez-vous la semaine prochaine","lang":"fr","intent":"book"}
+{"text":"Je peux réserver avec le Dr Gharbi pour vérifier un grain de beauté ?","lang":"fr","intent":"book"}
+{"text":"Un créneau ECG demain matin, vous avez ?","lang":"fr","intent":"book"}
+{"text":"Je voudrais consulter pour mon mal de dos","lang":"fr","intent":"book"}
+{"text":"Il me faut une prise de sang lundi, je dois être à jeun ? réservez-moi svp","lang":"fr","intent":"book"}
+{"text":"Ma fille peut faire son vaccin mercredi après l'école ?","lang":"fr","intent":"book"}
+{"text":"Réservez un suivi avec le Dr Ben Salah svp","lang":"fr","intent":"book"}
+{"text":"Je veux voir un cardiologue, quelqu'un est libre cette semaine ?","lang":"fr","intent":"book"}
+{"text":"Prenez rendez-vous pour le contrôle de mon fils, il est dû","lang":"fr","intent":"book"}
+{"text":"Vous avez quelque chose à 16h pour une consultation ?","lang":"fr","intent":"book"}
+{"text":"Je ne peux plus mardi, jeudi ça pourrait aller à la place ?","lang":"fr","intent":"reschedule"}
+{"text":"Déplacez mon rendez-vous chez le Dr Gharbi à une date plus tardive","lang":"fr","intent":"reschedule"}
+{"text":"Je peux venir vendredi au lieu de mercredi pour la prise de sang ?","lang":"fr","intent":"reschedule"}
+{"text":"J'ai une réunion au travail, passez mon rendez-vous à l'après-midi","lang":"fr","intent":"reschedule"}
+{"text":"Il faut déplacer OLV-4KD92A à lundi prochain","lang":"fr","intent":"reschedule"}
+{"text":"On peut changer le contrôle de mon fils pour samedi ?","lang":"fr","intent":"reschedule"}
+{"text":"Jeudi m'arrange finalement, vous pouvez le déplacer ?","lang":"fr","intent":"reschedule"}
+{"text":"Possible de repousser mon ECG d'une heure ?","lang":"fr","intent":"reschedule"}
+{"text":"Je voudrais un autre jour pour ma visite, il y a des places la semaine prochaine ?","lang":"fr","intent":"reschedule"}
+{"text":"Passez mon créneau chez le Dr Trabelsi du matin à l'après-midi svp","lang":"fr","intent":"reschedule"}
+{"text":"J'ai changé d'avis, enlevez mon rendez-vous svp","lang":"fr","intent":"cancel"}
+{"text":"Vous pouvez annuler le rendez-vous de ma fille ?","lang":"fr","intent":"cancel"}
+{"text":"Ne gardez pas mon créneau de vendredi, je ne peux pas venir","lang":"fr","intent":"cancel"}
+{"text":"Supprimez mon suivi avec le Dr Ben Salah svp","lang":"fr","intent":"cancel"}
+{"text":"Annulez la référence OLV-4KD92A, j'ai un empêchement","lang":"fr","intent":"cancel"}
+{"text":"Merci d'annuler la réservation pour l'ECG","lang":"fr","intent":"cancel"}
+{"text":"Je ne viendrai pas demain, supprimez la réservation","lang":"fr","intent":"cancel"}
+{"text":"Vous pouvez libérer ma place de la semaine prochaine ?","lang":"fr","intent":"cancel"}
+{"text":"Je n'ai plus besoin du rendez-vous peau, annulez-le","lang":"fr","intent":"cancel"}
+{"text":"Retirez mon nom de la liste du Dr Jaziri mardi","lang":"fr","intent":"cancel"}
+{"text":"Je dois venir ce mois-ci ?","lang":"fr","intent":"my_appointments"}
+{"text":"Vous pouvez me dire quand est le rendez-vous de ma fille ?","lang":"fr","intent":"my_appointments"}
+{"text":"La référence OLV-4KD92A correspond à quelle date ?","lang":"fr","intent":"my_appointments"}
+{"text":"Quel jour j'ai rendez-vous avec le Dr Haddad ?","lang":"fr","intent":"my_appointments"}
+{"text":"Vous pouvez vérifier si j'ai une prise de sang prévue ?","lang":"fr","intent":"my_appointments"}
+{"text":"J'ai quelque chose jeudi après-midi ?","lang":"fr","intent":"my_appointments"}
+{"text":"J'ai perdu le SMS de rappel, c'est à quelle heure ma consultation ?","lang":"fr","intent":"my_appointments"}
+{"text":"Montrez-moi ce que j'ai au centre dans mon calendrier","lang":"fr","intent":"my_appointments"}
+{"text":"C'est quand le rendez-vous que j'ai pris pour mon fils ?","lang":"fr","intent":"my_appointments"}
+{"text":"Confirmez-moi la date de ma prochaine visite svp","lang":"fr","intent":"my_appointments"}
+{"text":"Mes doigts s'engourdissent au réveil, ça peut venir de la circulation ?","lang":"fr","intent":"medical_question"}
+{"text":"Qu'est-ce qui peut causer une toux sèche depuis trois semaines ?","lang":"fr","intent":"medical_question"}
+{"text":"Ma fille a mal au ventre après les repas, je peux lui donner quelque chose ?","lang":"fr","intent":"medical_question"}
+{"text":"Je peux utiliser ces gouttes pour les yeux avec mes comprimés contre l'allergie ?","lang":"fr","intent":"medical_question"}
+{"text":"J'ai une marque bizarre sur l'épaule, ça pourrait être dangereux ?","lang":"fr","intent":"medical_question"}
+{"text":"Ça veut dire quoi quand il y a des protéines dans les urines ?","lang":"fr","intent":"medical_question"}
+{"text":"J'ai les oreilles qui sifflent, c'est un effet secondaire de l'aspirine ?","lang":"fr","intent":"medical_question"}
+{"text":"Quelle dose de sirop contre la toux pour un enfant de 7 ans ?","lang":"fr","intent":"medical_question"}
+{"text":"J'ai mal à la tête depuis hier, qu'est-ce que je devrais faire ?","lang":"fr","intent":"medical_question"}
+{"text":"Une thyroïde basse peut expliquer que j'aie toujours froid ?","lang":"fr","intent":"medical_question"}
+{"text":"Il ne parle plus clairement et son bras est faible d'un coup","lang":"fr","intent":"emergency"}
+{"text":"Mon ami s'étouffe et n'arrive pas à faire de bruit","lang":"fr","intent":"emergency"}
+{"text":"Quelqu'un a une forte pression dans la poitrine et respire mal","lang":"fr","intent":"emergency"}
+{"text":"Ma mère s'est effondrée et ne répond plus","lang":"fr","intent":"emergency"}
+{"text":"Le bébé est bleu et ne réagit pas quand je l'appelle","lang":"fr","intent":"emergency"}
+{"text":"Ma soeur enceinte saigne beaucoup maintenant","lang":"fr","intent":"emergency"}
+{"text":"La fièvre est très haute et mon enfant convulse","lang":"fr","intent":"emergency"}
+{"text":"J'ai pris trop de somnifères","lang":"fr","intent":"emergency"}
+{"text":"Il s'est brûlé sur une grande partie du corps","lang":"fr","intent":"emergency"}
+{"text":"Je pense à me faire du mal ce soir, je ne me sens pas en sécurité","lang":"fr","intent":"emergency"}
+{"text":"Je peux parler à la réception pour une question de paiement ?","lang":"fr","intent":"human"}
+{"text":"Une secrétaire en personne svp, j'ai besoin d'expliquer","lang":"fr","intent":"human"}
+{"text":"Passez-moi quelqu'un à l'accueil","lang":"fr","intent":"human"}
+{"text":"Je peux avoir quelqu'un au téléphone ?","lang":"fr","intent":"human"}
+{"text":"Un membre de l'équipe peut m'appeler pour mon rendez-vous ?","lang":"fr","intent":"human"}
+{"text":"J'ai besoin de parler à quelqu'un du centre","lang":"fr","intent":"human"}
+{"text":"Je voudrais parler à l'accueil quand quelqu'un sera libre","lang":"fr","intent":"human"}
+{"text":"Mettez-moi en relation avec la secrétaire svp","lang":"fr","intent":"human"}
+{"text":"Je préfère en discuter avec une personne, s'il vous plaît","lang":"fr","intent":"human"}
+{"text":"Quelqu'un peut me rappeler pour mon dossier ?","lang":"fr","intent":"human"}
+{"text":"Merci, j'ai toutes les réponses","lang":"fr","intent":"goodbye"}
+{"text":"Très bien, au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Merci de votre aide, bonne journée","lang":"fr","intent":"goodbye"}
+{"text":"Parfait merci bcp","lang":"fr","intent":"goodbye"}
+{"text":"J'ai compris, au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Merci !","lang":"fr","intent":"goodbye"}
+{"text":"D'accord, prenez soin de vous","lang":"fr","intent":"goodbye"}
+{"text":"Merci beaucoup, à bientôt","lang":"fr","intent":"goodbye"}
+{"text":"Ok merci, bonne soirée","lang":"fr","intent":"goodbye"}
+{"text":"C'est noté, merci et au revoir","lang":"fr","intent":"goodbye"}
+{"text":"Il pleuvra à Tunis demain ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Quel est le résultat du match de l'Espérance ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Un bon resto de pizza à La Marsa ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Mon ordinateur ne s'allume plus, vous pouvez réparer ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Raconte une blague, je m'ennuie","lang":"fr","intent":"out_of_scope"}
+{"text":"Tu peux m'aider avec mon devoir de physique ?","lang":"fr","intent":"out_of_scope"}
+{"text":"La boutique de fleurs livre dans mon quartier ?","lang":"fr","intent":"out_of_scope"}
+{"text":"C'est à quelle heure le match de la Ligue des champions ?","lang":"fr","intent":"out_of_scope"}
+{"text":"Trouve-moi un coiffeur ouvert maintenant","lang":"fr","intent":"out_of_scope"}
+{"text":"Comment changer la batterie de mon téléphone ?","lang":"fr","intent":"out_of_scope"}

@@ -500,11 +500,30 @@ def respond(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
 
 
 def _yes(nlu: NLUResult) -> bool:
-    return nlu.intent == "yes" or smalltalk.is_yes(nlu.text)
+    """Agreement — also "Oui, annulez-le svp", "إي، أكد الموعد", "Yes, book it" (opens with yes, no "no")."""
+    return nlu.intent == "yes" or smalltalk.is_yes(nlu.text) or smalltalk.starts_yes(nlu.text)
 
 
 def _no(nlu: NLUResult) -> bool:
-    return nlu.intent == "no" or smalltalk.is_no(nlu.text)
+    return nlu.intent == "no" or smalltalk.is_no(nlu.text) or smalltalk.starts_no(nlu.text)
+
+
+_AVAILABILITY = ("available", "availability", "free time", "another time", "other time", "slot", "creneau",
+                 "dispo", "disponible", "autre heure", "autre jour", "wa9t", "وقت", "فارغ")
+
+
+def _asks_for_times(nlu: NLUResult) -> bool:
+    """"Could you show me an available time instead?" during a booking = show slots, not opening hours."""
+    low = nlu.text.lower().replace("é", "e")
+    return any(w in low for w in _AVAILABILITY)
+
+
+def _refines_booking(nlu: NLUResult) -> bool:
+    """A message that names a doctor / specialty / service, or asks for free times, while choosing a slot
+    refines the request ("Avec Dr Ben Salah, s il y a une place") — even if it reads like an FAQ."""
+    e = nlu.entities
+    return bool(e.provider_key or e.specialty or e.service or _when_slots(e) or _asks_for_times(nlu)) \
+        and nlu.intent in ("doctors", "services", "hours", "book", "unknown", "yes", "prices")
 
 
 def _ordinal(nlu: NLUResult) -> int | None:
@@ -549,6 +568,11 @@ def _handle_stage(state: dict, nlu: NLUResult, ctx: Ctx, stage: str) -> Reply | 
         if _yes(nlu) and len(props) == 1:
             p = props[0]
             return _ask_confirm(state, nlu, ctx, p["provider_key"], datetime.fromisoformat(p["start"]))
+        if _refines_booking(nlu) and not switching:
+            if state["flow"] == "book":
+                _merge_what(state["slots"], e)
+            _merge_when(state["slots"], e)
+            return _propose(state, nlu, ctx)
         if switching or nlu.intent in faq.FAQ_INTENTS and not _when_slots(e):
             return None
         if _when_slots(e) or e.provider_key or e.specialty:
@@ -684,7 +708,10 @@ def _handle_intent(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
             return _reply(state, text + "\n\n" + follow.text, "answer_faq", nlu, suggestions=follow.suggestions)
         return _reply(state, text + "\n\n" + t("anything_else", lang), "answer_faq", nlu)
 
-    if intent == "book" or (intent == "unknown" and (e.specialty or e.service or e.provider_key) and not in_flow):
+    wants = any(w in nlu.text.lower() for w in ("rdv", "rendez", "appointment", "book", "n7eb", "nheb", "نحب",
+                                                "موعد", "je veux", "voudrais", "i want", "i need", "besoin"))
+    if intent == "book" or (intent == "unknown" and (e.specialty or e.service or e.provider_key) and wants
+                            and not in_flow):
         state["misunderstood"] = 0
         return _start_booking(state, nlu, ctx)
 

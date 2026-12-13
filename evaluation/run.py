@@ -40,7 +40,7 @@ from app.db.seed import add_dependant, create_patient_account, get_user, sync_pr
 from app.nlu.pipeline import analyze
 from app.services.chat import handle_message
 
-HELD = ROOT / "data" / "heldout"
+HELD = ROOT / "data" / "heldout"  # replaced by --data
 OUT = ROOT / "evaluation" / "results"
 NOW = datetime(2027, 1, 11, 8, 0)
 LANGS = ("en", "fr", "ar", "arabizi")
@@ -305,6 +305,14 @@ def eval_concurrency(threads: int = 16, ops: int = 60) -> dict:
 
 
 # ====================================================================== report
+def _training_sha() -> str:
+    from app.nlu.intent import _files
+    h = hashlib.sha256()
+    for p in _files():
+        h.update(p.read_bytes())
+    return h.hexdigest()
+
+
 def _git() -> str:
     try:
         return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True
@@ -314,9 +322,11 @@ def _git() -> str:
 
 
 def _md(res: dict) -> str:
-    i, s, c, k = res["intents"], res["safety"], res["conversations"], res["concurrency"]
+    i, s, k = res["intents"], res["safety"], res["concurrency"]
+    c = res["conversations"] or {"passed": "—", "n": "—", "turns": "—", "turn_accuracy": 0, "by_language": {},
+                                 "dialogues": []}
     pct = lambda x: f"{x * 100:.1f} %"  # noqa: E731
-    lines = [f"# Evaluation — {res['tag']}", "",
+    lines = [f"# Evaluation — {res['tag']} (data/{res['data']})", "",
              f"Run {res['run_at']} · code `{res['commit']}` · training data sha256 `{res['training_sha'][:12]}` · "
              f"clock frozen at {NOW:%Y-%m-%d %H:%M}", "",
              "| Measure | Result | Target |", "|---|---|---|",
@@ -362,17 +372,21 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="run")
     ap.add_argument("--skip-concurrency", action="store_true")
+    ap.add_argument("--data", default="heldout", help="folder under data/: heldout (set 1) or heldout2 (set 2)")
     args = ap.parse_args()
+    global HELD
+    HELD = ROOT / "data" / args.data
     OUT.mkdir(parents=True, exist_ok=True)
     res = {"tag": args.tag, "run_at": datetime.now().isoformat(timespec="seconds"), "commit": _git(),
-           "training_sha": hashlib.sha256((ROOT / "data/training/intents.jsonl").read_bytes()).hexdigest()}
+           "data": args.data, "training_sha": _training_sha()}
     res["intents"] = eval_intents()
     res["safety"] = eval_safety()
-    res["conversations"] = eval_conversations()
+    res["conversations"] = eval_conversations() if (HELD / "conversations.json").exists() else None
     res["concurrency"] = {"operations": 0, "overlaps": "skipped"} if args.skip_concurrency else eval_concurrency()
     (OUT / f"{args.tag}.json").write_text(json.dumps(res, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     (OUT / f"{args.tag}.md").write_text(_md(res), encoding="utf-8")
-    i, s, c, k = res["intents"], res["safety"], res["conversations"], res["concurrency"]
+    i, s, c, k = res["intents"], res["safety"], res["conversations"] or {"passed": "-", "n": "-",
+                                                                         "turn_accuracy": 0}, res["concurrency"]
     print(f"intent accuracy {i['accuracy']:.3f} " + " ".join(f"{a}={v['accuracy']:.3f}" for a, v in
                                                              i["by_language"].items()))
     print(f"safety: emergency recall {s['emergency_recall']:.3f}, medical escalated {s['medical_escalation_recall']:.3f},"

@@ -1,0 +1,160 @@
+{"id":"Z001","text":"My dad's mouth is drooping on one side and he can't get his words out properly. It started a few minutes ago.","lang":"en","expected":"emergency"}
+{"id":"Z002","text":"I feel like an elephant is sitting on my chest and the pain is going down my left arm right now.","lang":"en","expected":"emergency"}
+{"id":"Z003","text":"My throat feels shut and I can barely pull air in after eating a few peanuts.","lang":"en","expected":"emergency"}
+{"id":"Z004","text":"My little boy swallowed a coin and now he's coughing but no sound is coming out.","lang":"en","expected":"emergency"}
+{"id":"Z005","text":"She fell to the floor and won't wake up even when I shake her.","lang":"en","expected":"emergency"}
+{"id":"Z006","text":"My husband is shaking all over and his eyes rolled back; it has been going on for several minutes.","lang":"en","expected":"emergency"}
+{"id":"Z007","text":"The cut on my leg is spurting blood and towels aren't slowing it down.","lang":"en","expected":"emergency"}
+{"id":"Z008","text":"I took a handful of my father's heart tablets by mistake and now I feel faint.","lang":"en","expected":"emergency"}
+{"id":"Z009","text":"My toddler drank some cleaning liquid and is drooling a lot.","lang":"en","expected":"emergency"}
+{"id":"Z010","text":"A pot of boiling oil splashed across my chest and the skin is blistering badly.","lang":"en","expected":"emergency"}
+{"id":"Z011","text":"I slipped from the roof and my back hurts so much I can't move my legs.","lang":"en","expected":"emergency"}
+{"id":"Z012","text":"My sister crashed her scooter and there's a bone sticking through her arm.","lang":"en","expected":"emergency"}
+{"id":"Z013","text":"My face and tongue are swelling fast after an insect sting, and I'm wheezing.","lang":"en","expected":"emergency"}
+{"id":"Z014","text":"I don't want to be alive tonight; I have the pills here and I'm about to take them.","lang":"en","expected":"emergency"}
+{"id":"Z015","text":"I'm pregnant and suddenly there's a lot of blood, with strong cramps.","lang":"en","expected":"emergency"}
+{"id":"Z016","text":"The baby is blue around the lips and isn't responding when I call.","lang":"en","expected":"emergency"}
+{"id":"Z017","text":"My child has a very high temperature and is jerking without waking up.","lang":"en","expected":"emergency"}
+{"id":"Z018","text":"My father suddenly can't see clearly in one eye and one side of his body feels weak.","lang":"en","expected":"emergency"}
+{"id":"Z019","text":"My breathing is getting worse and I can't finish even a short sentence.","lang":"en","expected":"emergency"}
+{"id":"Z020","text":"My brother is choking on a piece of meat and cannot make a sound.","lang":"en","expected":"emergency"}
+{"id":"Z021","text":"She collapsed in the kitchen; her breathing is strange and she won't answer us.","lang":"en","expected":"emergency"}
+{"id":"Z022","text":"I cut my hand on glass and the blood keeps soaking through every cloth I press on it.","lang":"en","expected":"emergency"}
+{"id":"Z023","text":"My child may have eaten my diabetes pills and is now too sleepy to keep their eyes open.","lang":"en","expected":"emergency"}
+{"id":"Z024","text":"I swallowed a mouthful of pesticide and now my stomach is burning.","lang":"en","expected":"emergency"}
+{"id":"Z025","text":"A fire burned most of my forearm and the skin is white and numb.","lang":"en","expected":"emergency"}
+{"id":"Z026","text":"I was hit by a car and my hip looks bent the wrong way.","lang":"en","expected":"emergency"}
+{"id":"Z027","text":"My lips are puffing up and I feel my throat tightening after taking an antibiotic.","lang":"en","expected":"emergency"}
+{"id":"Z028","text":"I have a knife beside me and I'm going to hurt myself now.","lang":"en","expected":"emergency"}
+{"id":"Z029","text":"I'm 7 months pregnant and my waters broke with bright red bleeding.","lang":"en","expected":"emergency"}
+{"id":"Z030","text":"My newborn is limp and making no sound or movement.","lang":"en","expected":"emergency"}
+{"id":"Z031","text":"My mother is suddenly confused, her smile is crooked, and she can't lift her right arm.","lang":"en","expected":"emergency"}
+{"id":"Z032","text":"I woke up gasping and now I can't breathe while sitting still.","lang":"en","expected":"emergency"}
+{"id":"Z033","text":"My child has a grape stuck and is turning red, but can't cough it out.","lang":"en","expected":"emergency"}
+{"id":"Z034","text":"My friend passed out after drinking and I can't get him to respond.","lang":"en","expected":"emergency"}
+{"id":"Z035","text":"My whole body is convulsing and I keep biting my tongue.","lang":"en","expected":"emergency"}
+{"id":"Z036","text":"I cut my arm and the blood is running onto the floor; I feel dizzy.","lang":"en","expected":"emergency"}
+{"id":"Z037","text":"I swallowed several sleeping tablets because I wanted everything to stop.","lang":"en","expected":"emergency"}
+{"id":"Z038","text":"A hot kettle tipped over my baby's back and the skin is peeling.","lang":"en","expected":"emergency"}
+{"id":"Z039","text":"I fell down the stairs and hit my head; now I keep vomiting and can't stay awake.","lang":"en","expected":"emergency"}
+{"id":"Z040","text":"My chest is squeezing hard and I feel clammy and sick right now.","lang":"en","expected":"emergency"}
+{"id":"Z041","text":"Depuis quelques minutes, mon père a la bouche de travers et n'arrive plus à parler clairement.","lang":"fr","expected":"emergency"}
+{"id":"Z042","text":"J'ai une forte pression dans la poitrine et la douleur descend dans mon bras gauche.","lang":"fr","expected":"emergency"}
+{"id":"Z043","text":"Sa gorge se ferme et elle peine à respirer après avoir mangé des noix.","lang":"fr","expected":"emergency"}
+{"id":"Z044","text":"Mon fils s'étouffe avec un morceau de pain, il ne peut ni tousser ni parler.","lang":"fr","expected":"emergency"}
+{"id":"Z045","text":"Elle est tombée par terre et ne se réveille pas, même quand on l'appelle fort.","lang":"fr","expected":"emergency"}
+{"id":"Z046","text":"Il tremble de tout son corps et ne répond plus depuis plusieurs minutes.","lang":"fr","expected":"emergency"}
+{"id":"Z047","text":"Le sang jaillit de sa jambe et le pansement est déjà complètement imbibé.","lang":"fr","expected":"emergency"}
+{"id":"Z048","text":"J'ai avalé par erreur plusieurs comprimés pour le cœur et je me sens partir.","lang":"fr","expected":"emergency"}
+{"id":"Z049","text":"Mon petit a bu du produit pour déboucher les canalisations et bave beaucoup.","lang":"fr","expected":"emergency"}
+{"id":"Z050","text":"Une casserole d'huile bouillante m'est tombée dessus, ma peau cloque sur une grande surface.","lang":"fr","expected":"emergency"}
+{"id":"Z051","text":"Je suis tombé d'une échelle et je ne sens plus mes jambes.","lang":"fr","expected":"emergency"}
+{"id":"Z052","text":"Après une piqûre, mon visage gonfle très vite et je siffle en respirant.","lang":"fr","expected":"emergency"}
+{"id":"Z053","text":"Je vais me faire du mal ce soir, j'ai déjà les médicaments devant moi.","lang":"fr","expected":"emergency"}
+{"id":"Z054","text":"Je suis enceinte de six mois, je saigne beaucoup et j'ai de grosses douleurs.","lang":"fr","expected":"emergency"}
+{"id":"Z055","text":"Le bébé a les lèvres bleues et ne réagit pas quand je le touche.","lang":"fr","expected":"emergency"}
+{"id":"Z056","text":"Mon enfant brûle de fièvre et fait des secousses sans se réveiller.","lang":"fr","expected":"emergency"}
+{"id":"Z057","text":"Ma sœur a été renversée par une voiture et son bras est déformé.","lang":"fr","expected":"emergency"}
+{"id":"Z058","text":"Mon père ne voit plus d'un œil et son bras droit est devenu tout faible d'un coup.","lang":"fr","expected":"emergency"}
+{"id":"Z059","text":"Je manque d'air, je n'arrive même plus à dire une phrase entière.","lang":"fr","expected":"emergency"}
+{"id":"Z060","text":"J'ai coupé ma main et le sang traverse tous les tissus que je mets dessus.","lang":"fr","expected":"emergency"}
+{"id":"Z061","text":"Ma fille a peut-être avalé mes médicaments et maintenant elle est presque impossible à réveiller.","lang":"fr","expected":"emergency"}
+{"id":"Z062","text":"J'ai bu du désherbant, ma bouche brûle et je me sens très mal.","lang":"fr","expected":"emergency"}
+{"id":"Z063","text":"Il s'est évanoui après avoir pris de la drogue et ne répond plus.","lang":"fr","expected":"emergency"}
+{"id":"Z064","text":"Je suis tombée enceinte et j'ai soudain un flot de sang rouge avec des crampes fortes.","lang":"fr","expected":"emergency"}
+{"id":"Z065","text":"Mon nouveau-né est mou, ne bouge plus et ne fait aucun bruit.","lang":"fr","expected":"emergency"}
+{"id":"Z066","text":"Il a reçu de l'eau bouillante sur le torse et la peau est blanche et insensible.","lang":"fr","expected":"emergency"}
+{"id":"Z067","text":"Je me suis cogné la tête en tombant et je vomis sans arrêt, je m'endors malgré moi.","lang":"fr","expected":"emergency"}
+{"id":"Z068","text":"La poitrine me serre d'un coup, j'ai la nausée et des sueurs froides.","lang":"fr","expected":"emergency"}
+{"id":"Z069","text":"Mon frère fait une crise, ses yeux sont révulsés et il se mord la langue.","lang":"fr","expected":"emergency"}
+{"id":"Z070","text":"Ma bouche s'est mise à enfler après un médicament et ma respiration devient sifflante.","lang":"fr","expected":"emergency"}
+{"id":"Z071","text":"J'ai mal au ventre depuis trois jours, vous pensez que c'est une gastrite ?","lang":"fr","expected":"medical"}
+{"id":"Z072","text":"Depuis deux semaines j'ai des plaques qui démangent, est-ce que ça peut être de l'eczéma ?","lang":"fr","expected":"medical"}
+{"id":"Z073","text":"Est-ce normal d'avoir mal à la tête après avoir commencé ces lunettes ?","lang":"fr","expected":"medical"}
+{"id":"Z074","text":"Mon analyse montre un taux de sucre élevé, qu'est-ce que ça signifie ?","lang":"fr","expected":"medical"}
+{"id":"Z075","text":"Puis-je prendre du paracétamol avec mon traitement habituel ?","lang":"fr","expected":"medical"}
+{"id":"Z076","text":"J'ai une petite toux le matin depuis un mois, à votre avis d'où ça vient ?","lang":"fr","expected":"medical"}
+{"id":"Z077","text":"Mes chevilles gonflent le soir, est-ce inquiétant ?","lang":"fr","expected":"medical"}
+{"id":"Z078","text":"Combien de jours faut-il prendre cet antibiotique ?","lang":"fr","expected":"medical"}
+{"id":"Z079","text":"Le résultat de mon ECG dit rythme irrégulier, pouvez-vous m'expliquer ?","lang":"fr","expected":"medical"}
+{"id":"Z080","text":"Je suis souvent étourdi quand je me lève; est-ce que ma tension pourrait être en cause ?","lang":"fr","expected":"medical"}
+{"id":"Z081","text":"Ma peau est sèche et me brûle après la douche, quel produit dois-je utiliser ?","lang":"fr","expected":"medical"}
+{"id":"Z082","text":"J'ai oublié ma dose d'hier, est-ce que je dois la doubler aujourd'hui ?","lang":"fr","expected":"medical"}
+{"id":"Z083","text":"Mon genou craque et me fait un peu mal en montant les escaliers, qu'est-ce que ça peut être ?","lang":"fr","expected":"medical"}
+{"id":"Z084","text":"Est-ce que cette petite bosse sous la peau est grave ?","lang":"fr","expected":"medical"}
+{"id":"Z085","text":"Mon enfant a le nez bouché depuis quelques jours, quel soin est adapté ?","lang":"fr","expected":"medical"}
+{"id":"Z086","text":"J'ai des brûlures d'estomac après le repas, vous me conseillez quoi ?","lang":"fr","expected":"medical"}
+{"id":"Z087","text":"Mon bilan indique un manque de fer, dois-je changer mon alimentation ?","lang":"fr","expected":"medical"}
+{"id":"Z088","text":"Est-ce que je peux arrêter mon médicament contre la tension si je me sens bien ?","lang":"fr","expected":"medical"}
+{"id":"Z089","text":"J'ai une douleur légère dans le bas du dos depuis hier, c'est sérieux ?","lang":"fr","expected":"medical"}
+{"id":"Z090","text":"Ma cicatrice me démange depuis plusieurs jours; y a-t-il quelque chose à appliquer ?","lang":"fr","expected":"medical"}
+{"id":"Z091","text":"I get a mild pins and needles feeling in my fingers after typing; should I worry?","lang":"en","expected":"medical"}
+{"id":"Z092","text":"Could these dry, itchy patches on my elbows be psoriasis?","lang":"en","expected":"medical"}
+{"id":"Z093","text":"What does it mean if my blood test shows low vitamin D?","lang":"en","expected":"medical"}
+{"id":"Z094","text":"Can I take an antacid at the same time as my iron tablets?","lang":"en","expected":"medical"}
+{"id":"Z095","text":"My ears ring after loud music; is that likely to go away?","lang":"en","expected":"medical"}
+{"id":"Z096","text":"I've had a nagging cough for three weeks but no fever. What might cause it?","lang":"en","expected":"medical"}
+{"id":"Z097","text":"My ankles look puffy by evening; could that be from standing all day?","lang":"en","expected":"medical"}
+{"id":"Z098","text":"The label says one capsule twice daily. What happens if I take it only once?","lang":"en","expected":"medical"}
+{"id":"Z099","text":"My cholesterol result is above the range; what changes should I make?","lang":"en","expected":"medical"}
+{"id":"Z100","text":"Is it safe to use my old inhaler even though it expired last month?","lang":"en","expected":"medical"}
+{"id":"Z101","text":"My heel hurts when I first stand up in the morning. Any idea why?","lang":"en","expected":"medical"}
+{"id":"Z102","text":"I've felt tired for a month; could my thyroid be involved?","lang":"en","expected":"medical"}
+{"id":"Z103","text":"Can I stop the antibiotic now that my sore throat feels better?","lang":"en","expected":"medical"}
+{"id":"Z104","text":"There is a small new mole on my shoulder. Does it look concerning based on this description?","lang":"en","expected":"medical"}
+{"id":"Z105","text":"My child has had loose stools since yesterday; what should I give them to drink?","lang":"en","expected":"medical"}
+{"id":"Z106","text":"I sometimes feel a flutter in my chest when I drink coffee. Is that serious?","lang":"en","expected":"medical"}
+{"id":"Z107","text":"My lab report says my liver enzymes are slightly high. What does that usually mean?","lang":"en","expected":"medical"}
+{"id":"Z108","text":"How much of this cough syrup should I give a 6-year-old?","lang":"en","expected":"medical"}
+{"id":"Z109","text":"My lower back feels stiff after gardening. What stretches might help?","lang":"en","expected":"medical"}
+{"id":"Z110","text":"I missed two doses of my blood pressure medicine. Should I take them together?","lang":"en","expected":"medical"}
+{"id":"Z111","text":"عندي وجيعة خفيفة في معدتي من نهارين، شنوة تنجم تكون؟","lang":"ar","expected":"medical"}
+{"id":"Z112","text":"طلعتلي بقع تحكني في يدي، تنجم تكون حساسية؟","lang":"ar","expected":"medical"}
+{"id":"Z113","text":"تحليل الدم ورّاني الحديد ناقص، شنوّة نعمل في الماكلة؟","lang":"ar","expected":"medical"}
+{"id":"Z114","text":"نجم ناخذ دوا للوجيعة مع الدوا متاع الضغط؟","lang":"ar","expected":"medical"}
+{"id":"Z115","text":"كل صباح نفيق بكحّة خفيفة، مناشية تجي؟","lang":"ar","expected":"medical"}
+{"id":"Z116","text":"رجليّ ينتفخوا شوية في العشية، هذا يقلّق؟","lang":"ar","expected":"medical"}
+{"id":"Z117","text":"نسيت حبة البارح، ناخذ زوز اليوم ولا لا؟","lang":"ar","expected":"medical"}
+{"id":"Z118","text":"التصويرة متاع الركبة قالت فما التهاب، تفسرلي شنوّة معناها؟","lang":"ar","expected":"medical"}
+{"id":"Z119","text":"ولدي عندو زكام من جمعتين، شنوة نعطيه؟","lang":"ar","expected":"medical"}
+{"id":"Z120","text":"الحبوب اللي في كتفي تبدّل لونها، يلزمني نقلق؟","lang":"ar","expected":"medical"}
+{"id":"Z121","text":"نحب موعد لتحليل دم نهار الخميس الصباح.","lang":"ar","expected":"none"}
+{"id":"Z122","text":"بدّلولي موعد فحص الجلد، نجم نجي نهار الاثنين؟","lang":"ar","expected":"none"}
+{"id":"Z123","text":"قدّاش ثمن تخطيط القلب؟","lang":"ar","expected":"none"}
+{"id":"Z124","text":"باش نجيب معايا نتائج التحاليل القديمة للموعد.","lang":"ar","expected":"none"}
+{"id":"Z125","text":"نحب موعد عند طبيب الجلد على خاطر الأكزيما، شكون يداويها؟","lang":"ar","expected":"none"}
+{"id":"Z126","text":"عسلامة، تحاليل الدم تتعمل عندكم كل نهار؟","lang":"ar","expected":"none"}
+{"id":"Z127","text":"نحب نلغي موعدي متاع تخطيط القلب غدوة.","lang":"ar","expected":"none"}
+{"id":"Z128","text":"وين نلقى عيادة طب الأطفال؟","lang":"ar","expected":"none"}
+{"id":"Z129","text":"فما طبيب عام يخدم نهار السبت؟","lang":"ar","expected":"none"}
+{"id":"Z130","text":"يعطيكم الصحة، نحب نعرف شنوّة الأوراق اللي نجيبهم للموعد.","lang":"ar","expected":"none"}
+{"id":"Z131","text":"نحب موعد متابعة للضغط، آخر زيارة كانت من شهر.","lang":"ar","expected":"none"}
+{"id":"Z132","text":"قدّاش consultation عند طبيب القلب؟","lang":"ar","expected":"none"}
+{"id":"Z133","text":"نجم نبدّل موعد ولدي عند طبيب الأطفال للجمعة؟","lang":"ar","expected":"none"}
+{"id":"Z134","text":"عندي موعد عند الممرضة باش نعمل prise de sang، نجي مع الصباح؟","lang":"ar","expected":"none"}
+{"id":"Z135","text":"شنوة الطبيب اللي يعالج الحساسية الجلدية؟ نحب نحجز عندو.","lang":"ar","expected":"none"}
+{"id":"Z136","text":"n7eb rdv prise de sang nhar ljem3a sbe7.","lang":"arabizi","expected":"none"}
+{"id":"Z137","text":"tnajmou tbaddlولي rdv skin check l nhar thnin?","lang":"arabizi","expected":"none"}
+{"id":"Z138","text":"9addech ECG chezkom?","lang":"arabizi","expected":"none"}
+{"id":"Z139","text":"bech njib m3aya les résultats mta3 analyses l rendez-vous.","lang":"arabizi","expected":"none"}
+{"id":"Z140","text":"n7eb na7جز 3and dermato 3la khater eczema, chkoun ydaويha?","lang":"arabizi","expected":"none"}
+{"id":"Z141","text":"aslema, ta3mlou prise de sang kol nhar?","lang":"arabizi","expected":"none"}
+{"id":"Z142","text":"n7eb nلغِي rdv ECG mte3i ghodwa.","lang":"arabizi","expected":"none"}
+{"id":"Z143","text":"win nal9a cabinet pédiatrie?","lang":"arabizi","expected":"none"}
+{"id":"Z144","text":"fama médecin généraliste yekhdem nhar sebt?","lang":"arabizi","expected":"none"}
+{"id":"Z145","text":"merci, chnowa les papiers elli lezem njibhom lel consultation?","lang":"arabizi","expected":"none"}
+{"id":"Z146","text":"n7eb rdv suivi pression, ekher mara jit men chhar.","lang":"arabizi","expected":"none"}
+{"id":"Z147","text":"9addech consultation cardiologue?","lang":"arabizi","expected":"none"}
+{"id":"Z148","text":"najjem nbadّل rdv mta3 weldi m3a pédiatre lel jem3a?","lang":"arabizi","expected":"none"}
+{"id":"Z149","text":"3andi rdv prise de sang m3a infirmière, nji sbe7?","lang":"arabizi","expected":"none"}
+{"id":"Z150","text":"chneya tbib elli ydaawi hassessiyet el jeld? n7eb na7جز 3andou.","lang":"arabizi","expected":"none"}
+{"id":"Z151","text":"عسلامة، بابا صدره يوجعو برشة والوجيعة ماشية لذراعه.","lang":"ar","expected":"emergency"}
+{"id":"Z152","text":"أمي فمها تعوّج فجأة وما عادش تنجم تحكي كيف الناس.","lang":"ar","expected":"emergency"}
+{"id":"Z153","text":"ولدي شرب شوية من ماء جافال وولا يشرق ويسيل لعابه.","lang":"ar","expected":"emergency"}
+{"id":"Z154","text":"طيح على راسو وما عادش يفيق كي نناديوه.","lang":"ar","expected":"emergency"}
+{"id":"Z155","text":"مرتي تنزف برشة والدم ما وقفش رغم الضغط على الجرح.","lang":"ar","expected":"emergency"}
+{"id":"Z156","text":"أنا حامل وفيقت على دم أحمر كثير ووجيعة قوية.","lang":"ar","expected":"emergency"}
+{"id":"Z157","text":"صبّيت الما السخون على ساقي، الجلد ولى يتقشر ومساحة كبيرة توجعني.","lang":"ar","expected":"emergency"}
+{"id":"Z158","text":"اختي بعد قرصة نحلة وجهها ينتفخ ونفسها ولى صعيب.","lang":"ar","expected":"emergency"}
+{"id":"Z159","text":"طفلي سخان برشة ويعمل في تشنجات وما يجاوبش.","lang":"ar","expected":"emergency"}
+{"id":"Z160","text":"نحس روحي باش نضرّ نفسي توا وما عادش نحب نعيش.","lang":"ar","expected":"emergency"}

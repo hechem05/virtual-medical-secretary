@@ -1,0 +1,516 @@
+{"text":"عسلامة","lang":"ar","intent":"greeting"}
+{"text":"السلام عليكم","lang":"ar","intent":"greeting"}
+{"text":"عسلامة بيكم","lang":"ar","intent":"greeting"}
+{"text":"صباح الخير","lang":"ar","intent":"greeting"}
+{"text":"مساء الخير","lang":"ar","intent":"greeting"}
+{"text":"سلام، لاباس؟","lang":"ar","intent":"greeting"}
+{"text":"أهلا وسهلا","lang":"ar","intent":"greeting"}
+{"text":"عسلامة، عندي سؤال","lang":"ar","intent":"greeting"}
+{"text":"نهاركم زين","lang":"ar","intent":"greeting"}
+{"text":"سلام عليكم، شنية أحوالكم","lang":"ar","intent":"greeting"}
+{"text":"شنوة أوقات الخدمة متاعكم؟","lang":"ar","intent":"hours"}
+{"text":"المركز محلول اليوم؟","lang":"ar","intent":"hours"}
+{"text":"نهار السبت تخدمو؟","lang":"ar","intent":"hours"}
+{"text":"وقتاش تسكرو العشية؟","lang":"ar","intent":"hours"}
+{"text":"تفتحو نهار الأحد ولا لا؟","lang":"ar","intent":"hours"}
+{"text":"في رمضان شنية توقيتكم؟","lang":"ar","intent":"hours"}
+{"text":"غدوة الصباح نلقاكم محلولين؟","lang":"ar","intent":"hours"}
+{"text":"نهار العيد عندكم خدمة؟","lang":"ar","intent":"hours"}
+{"text":"من قداش لقداش تخدمو؟","lang":"ar","intent":"hours"}
+{"text":"تخدمو توّا ولا سكرتو؟","lang":"ar","intent":"hours"}
+{"text":"الاثنين تفتحو مع الثمانية؟","lang":"ar","intent":"hours"}
+{"text":"وقتاش يوفى الدوام نهار الجمعة؟","lang":"ar","intent":"hours"}
+{"text":"وين موجود مركزكم؟","lang":"ar","intent":"address"}
+{"text":"اعطيني العنوان بالله","lang":"ar","intent":"address"}
+{"text":"كيفاش نوصل لمركز les Oliviers؟","lang":"ar","intent":"address"}
+{"text":"المركز في أنهي نهج؟","lang":"ar","intent":"address"}
+{"text":"فما parking قريب؟","lang":"ar","intent":"address"}
+{"text":"نجي بالمترو، وين نهبط؟","lang":"ar","intent":"address"}
+{"text":"ابعثولي localisation متاعكم","lang":"ar","intent":"address"}
+{"text":"المركز قريب من وسط تونس؟","lang":"ar","intent":"address"}
+{"text":"ندخل من أنهي باب؟","lang":"ar","intent":"address"}
+{"text":"فما بلاصة نركن فيها الكرهبة؟","lang":"ar","intent":"address"}
+{"text":"كيفاش نمشي من محطة الباس للمركز؟","lang":"ar","intent":"address"}
+{"text":"عنوانكم في تونس العاصمة وين بالضبط؟","lang":"ar","intent":"address"}
+{"text":"شنية الاختصاصات اللي عندكم؟","lang":"ar","intent":"services"}
+{"text":"تعملو تخطيط قلب ECG؟","lang":"ar","intent":"services"}
+{"text":"فما طبيب جلدية في المركز؟","lang":"ar","intent":"services"}
+{"text":"تعملو prise de sang غادي؟","lang":"ar","intent":"services"}
+{"text":"عندكم طب أطفال؟","lang":"ar","intent":"services"}
+{"text":"نحب نعرف التحاليل اللي تعملوهم","lang":"ar","intent":"services"}
+{"text":"تعملو متابعة بعد الاستشارة؟","lang":"ar","intent":"services"}
+{"text":"فما خدمة قياس الضغط؟","lang":"ar","intent":"services"}
+{"text":"تنجموا تعملولي فحص للجلد؟","lang":"ar","intent":"services"}
+{"text":"عندكم consultation médecine générale؟","lang":"ar","intent":"services"}
+{"text":"الممرضة تعمل prélèvement دم؟","lang":"ar","intent":"services"}
+{"text":"شنوة الفحوصات المتوفرة عندكم؟","lang":"ar","intent":"services"}
+{"text":"شنوة الأطباء اللي يخدمو في المركز؟","lang":"ar","intent":"doctors"}
+{"text":"الدكتور بن صالح موجود نهار الثلاثاء؟","lang":"ar","intent":"doctors"}
+{"text":"شكون طبيب القلب عندكم؟","lang":"ar","intent":"doctors"}
+{"text":"الدكتورة حداد تخدم للصغار؟","lang":"ar","intent":"doctors"}
+{"text":"نهاراش يجي الدكتور الجازيري؟","lang":"ar","intent":"doctors"}
+{"text":"فما طبيبة جلدية اسمها الغربي؟","lang":"ar","intent":"doctors"}
+{"text":"شكون يعمل consultation عامة؟","lang":"ar","intent":"doctors"}
+{"text":"نجم ناخذ موعد مع بن صالح؟","lang":"ar","intent":"doctors"}
+{"text":"الممرضة متاع التحاليل موجودة الصباح؟","lang":"ar","intent":"doctors"}
+{"text":"الدكتور الطرابلسي يخدم نهار الخميس؟","lang":"ar","intent":"doctors"}
+{"text":"عندكم أكثر من طبيب عام؟","lang":"ar","intent":"doctors"}
+{"text":"شنوة أيام حضور طبيبة الأطفال؟","lang":"ar","intent":"doctors"}
+{"text":"قداش consultation عند الطبيب العام؟","lang":"ar","intent":"prices"}
+{"text":"بقداش يعمل ECG؟","lang":"ar","intent":"prices"}
+{"text":"سوم فحص الجلد قداش؟","lang":"ar","intent":"prices"}
+{"text":"التحاليل متاع الدم تكلف قداش؟","lang":"ar","intent":"prices"}
+{"text":"سعر زيارة طبيب الأطفال شنية؟","lang":"ar","intent":"prices"}
+{"text":"قداش نخلص على suivi؟","lang":"ar","intent":"prices"}
+{"text":"الاستشارة الأولى أغلى من العادية؟","lang":"ar","intent":"prices"}
+{"text":"اعطيني tarif متاع prise de sang","lang":"ar","intent":"prices"}
+{"text":"بقداش الكشف عند طبيب القلب؟","lang":"ar","intent":"prices"}
+{"text":"شنوة ثمن consultation قصيرة؟","lang":"ar","intent":"prices"}
+{"text":"نعرفش قداش consultation dermato","lang":"ar","intent":"prices"}
+{"text":"السوم يتبدل كان عندي ordonnance؟","lang":"ar","intent":"prices"}
+{"text":"تقبلو CNAM؟","lang":"ar","intent":"insurance"}
+{"text":"نجم نخلص بالكارطة؟","lang":"ar","intent":"insurance"}
+{"text":"عندي mutuelle، تنجم تتكفل بالفاتورة؟","lang":"ar","intent":"insurance"}
+{"text":"تعملو prise en charge مع الكنام؟","lang":"ar","intent":"insurance"}
+{"text":"الخلاص كاش برك ولا فما carte bancaire؟","lang":"ar","intent":"insurance"}
+{"text":"كيفاش نعمل remboursement متاع الاستشارة؟","lang":"ar","intent":"insurance"}
+{"text":"الكناش متاع CNAM يلزمني نجيبو؟","lang":"ar","intent":"insurance"}
+{"text":"تقبلو mutuelle متاع القطاع الخاص؟","lang":"ar","intent":"insurance"}
+{"text":"نجم نخلص بشيك؟","lang":"ar","intent":"insurance"}
+{"text":"فاتورة التحليل تتعوض من الكنام؟","lang":"ar","intent":"insurance"}
+{"text":"عندكم paiement par carte؟","lang":"ar","intent":"insurance"}
+{"text":"يلزم نخلص قبل ما نشوف الطبيب؟","lang":"ar","intent":"insurance"}
+{"text":"شنوة لازم نجيب معايا للموعد؟","lang":"ar","intent":"documents"}
+{"text":"نجيب بطاقة التعريف برك؟","lang":"ar","intent":"documents"}
+{"text":"للصغير يلزم carnet de santé؟","lang":"ar","intent":"documents"}
+{"text":"نجيب التحاليل القديمة للطبيب؟","lang":"ar","intent":"documents"}
+{"text":"شنوة الأوراق المطلوبة باش نعمل consultation؟","lang":"ar","intent":"documents"}
+{"text":"لازم ordonnance باش نعمل prise de sang؟","lang":"ar","intent":"documents"}
+{"text":"نحضر carte CNAM معايا؟","lang":"ar","intent":"documents"}
+{"text":"نجيب الدواوات اللي ناخذ فيهم؟","lang":"ar","intent":"documents"}
+{"text":"للـ ECG نجيب نتيجة قديمة؟","lang":"ar","intent":"documents"}
+{"text":"شنية الوثائق اللي ناخذهم لفحص الجلد؟","lang":"ar","intent":"documents"}
+{"text":"فما حاجة أخرى غير بطاقة التعريف؟","lang":"ar","intent":"documents"}
+{"text":"يلزم دفتر التلاقيح للصغير؟","lang":"ar","intent":"documents"}
+{"text":"نحب ناخذ موعد مع طبيب عام غدوة","lang":"ar","intent":"book"}
+{"text":"احجزولي consultation نهار الخميس","lang":"ar","intent":"book"}
+{"text":"نحب موعد لوجيعة ظهري","lang":"ar","intent":"book"}
+{"text":"عندي وجيعة في ظهري ونحب rdv، موش نصيحة","lang":"ar","intent":"book"}
+{"text":"نحب نحجز فحص جلد الأسبوع الجاي","lang":"ar","intent":"book"}
+{"text":"اعملولي موعد prise de sang للصباح","lang":"ar","intent":"book"}
+{"text":"نحب موعد ECG مع طبيب القلب","lang":"ar","intent":"book"}
+{"text":"موعد للصغيرة عند طبيبة الأطفال بالله","lang":"ar","intent":"book"}
+{"text":"فما بلاصة اليوم بعد الظهر؟","lang":"ar","intent":"book"}
+{"text":"نحب أول consultation عند الدكتور بن صالح","lang":"ar","intent":"book"}
+{"text":"احجزلي متابعة نهار الاثنين","lang":"ar","intent":"book"}
+{"text":"نحب نجي نوري الطبيب ركبتي، موعد جديد لو سمحت","lang":"ar","intent":"book"}
+{"text":"تسجلوني عند طبيب الجلد نهار السبت؟","lang":"ar","intent":"book"}
+{"text":"نحب موعد للتحاليل متاع الدم وما عنديش سؤال طبي","lang":"ar","intent":"book"}
+{"text":"حطولي rdv مع طبيب عام وقت اللي تلقاو","lang":"ar","intent":"book"}
+{"text":"نحب موعد لولدي باش يعمل contrôle","lang":"ar","intent":"book"}
+{"text":"بالله نجم نعمل ECG غدوة؟ نحجز وقت","lang":"ar","intent":"book"}
+{"text":"سجلولي موعد مع الدكتورة الغربي لفحص شامة","lang":"ar","intent":"book"}
+{"text":"نحب نعدي عند الطبيب على وجيعة الكتف، اعطوني créneau","lang":"ar","intent":"book"}
+{"text":"احجزلي prise de sang نهار الجمعة","lang":"ar","intent":"book"}
+{"text":"نحب موعد جديد مع الدكتور الطرابلسي","lang":"ar","intent":"book"}
+{"text":"نجم ناخذ rendez-vous للصباح بكري؟","lang":"ar","intent":"book"}
+{"text":"عندي rdv غدوة وما نجمش نجي، نبدلوه للجمعة؟","lang":"ar","intent":"reschedule"}
+{"text":"بدلولي الموعد من الثلاثاء للخميس بالله","lang":"ar","intent":"reschedule"}
+{"text":"ما نجمش نجي في الوقت هذاكا، نأجل الموعد","lang":"ar","intent":"reschedule"}
+{"text":"نحب ننقل موعد ECG لنهار آخر","lang":"ar","intent":"reschedule"}
+{"text":"موعد صغيرتي يتبدل للصباح؟","lang":"ar","intent":"reschedule"}
+{"text":"خلّي rdv الجلدية الأسبوع الجاي عوض اليوم","lang":"ar","intent":"reschedule"}
+{"text":"نأجل موعد الدم لنهار الاثنين","lang":"ar","intent":"reschedule"}
+{"text":"غدوة ما يناسبنيش، تنجمو تحطوه نهار السبت؟","lang":"ar","intent":"reschedule"}
+{"text":"حوّلولي consultation من العشية للصباح","lang":"ar","intent":"reschedule"}
+{"text":"نبدل الساعة متاع موعدي لثلاثة؟","lang":"ar","intent":"reschedule"}
+{"text":"تأخرت في السفر، انقلولي الموعد للأسبوع القادم","lang":"ar","intent":"reschedule"}
+{"text":"ما نجمش نحضر الجمعة، نعملوه نهار آخر؟","lang":"ar","intent":"reschedule"}
+{"text":"بدلولي موعد الطبيب من 10 للـ 11","lang":"ar","intent":"reschedule"}
+{"text":"نحب نأخر موعد المتابعة يومين","lang":"ar","intent":"reschedule"}
+{"text":"الوقت هذا موش باهي، نبدلوا الموعد؟","lang":"ar","intent":"reschedule"}
+{"text":"تنجموا تأجلولي فحص الجلد للخميس؟","lang":"ar","intent":"reschedule"}
+{"text":"نقل موعدي للصباح عوض بعد الظهر","lang":"ar","intent":"reschedule"}
+{"text":"صارلي ظرف، نحب نغيّر تاريخ الموعد","lang":"ar","intent":"reschedule"}
+{"text":"فسخوا لي الموعد متاعي من فضلكم","lang":"ar","intent":"cancel"}
+{"text":"ما عادش جاي، نحيو rdv اليوم","lang":"ar","intent":"cancel"}
+{"text":"نحب نلغي موعد الطبيب متاعي","lang":"ar","intent":"cancel"}
+{"text":"فسخولي موعد بنتي نهار الجمعة","lang":"ar","intent":"cancel"}
+{"text":"ما عادش نحتاج prise de sang، ألغيوها","lang":"ar","intent":"cancel"}
+{"text":"نحيولي الموعد اللي عندي مع الجلدية","lang":"ar","intent":"cancel"}
+{"text":"ما نحبش نجي، annulé الموعد بالله","lang":"ar","intent":"cancel"}
+{"text":"ألغيو ECG متاعي متاع غدوة","lang":"ar","intent":"cancel"}
+{"text":"صارلي تغيير، ما عادش باش نحضر","lang":"ar","intent":"cancel"}
+{"text":"تنجموا تبطلولي الحجز؟","lang":"ar","intent":"cancel"}
+{"text":"فسخولي المتابعة، ما عادش لازمتني","lang":"ar","intent":"cancel"}
+{"text":"نحيو موعد ولدي من البرنامج","lang":"ar","intent":"cancel"}
+{"text":"ما عادش باش نجي للموعد متاع الطبيب","lang":"ar","intent":"cancel"}
+{"text":"لو سمحت الغيولي rendez-vous متاعي","lang":"ar","intent":"cancel"}
+{"text":"نحب نلغي الحجز اللي عملتو البارح","lang":"ar","intent":"cancel"}
+{"text":"ما عادش نجم نحضر، فسخوليه","lang":"ar","intent":"cancel"}
+{"text":"عندي شي موعد نهار الجمعة؟","lang":"ar","intent":"my_appointments"}
+{"text":"نحب نعرف مواعيدي الجاية","lang":"ar","intent":"my_appointments"}
+{"text":"موعد بنتي على قداش؟","lang":"ar","intent":"my_appointments"}
+{"text":"أنا مسجل عندكم غدوة ولا لا؟","lang":"ar","intent":"my_appointments"}
+{"text":"ذكّروني بوقت consultation متاعي","lang":"ar","intent":"my_appointments"}
+{"text":"فما rdv باسمي نهار الاثنين؟","lang":"ar","intent":"my_appointments"}
+{"text":"وقتاش موعدي مع الدكتور الجازيري؟","lang":"ar","intent":"my_appointments"}
+{"text":"نحب نشوف الحجز متاعي وين وصل","lang":"ar","intent":"my_appointments"}
+{"text":"شنوة تاريخ الموعد اللي عملتو للصغير؟","lang":"ar","intent":"my_appointments"}
+{"text":"عندي موعد اليوم في العشية؟","lang":"ar","intent":"my_appointments"}
+{"text":"ثبتولي وقت فحص الجلد متاعي","lang":"ar","intent":"my_appointments"}
+{"text":"هل أنا عندي réservation نهار الخميس؟","lang":"ar","intent":"my_appointments"}
+{"text":"موعد التحاليل متاعي نهار قداش؟","lang":"ar","intent":"my_appointments"}
+{"text":"قلي وقتاش نجي للطبيب العام","lang":"ar","intent":"my_appointments"}
+{"text":"نحب نتأكد اللي rdv متاعي مازال موجود","lang":"ar","intent":"my_appointments"}
+{"text":"فما موعد باسم أمي الأسبوع الجاي؟","lang":"ar","intent":"my_appointments"}
+{"text":"إي، ثبّتولي الوقت هذا","lang":"ar","intent":"yes"}
+{"text":"إي موافق","lang":"ar","intent":"yes"}
+{"text":"إي اعملوهولي بالله","lang":"ar","intent":"yes"}
+{"text":"نعم، الموعد هذا مناسب","lang":"ar","intent":"yes"}
+{"text":"باهي، أكد الحجز","lang":"ar","intent":"yes"}
+{"text":"إي نختار الساعة هاذي","lang":"ar","intent":"yes"}
+{"text":"موافقين، كمّلوا","lang":"ar","intent":"yes"}
+{"text":"إي صحيح هو هذا","lang":"ar","intent":"yes"}
+{"text":"تمام، سجلني","lang":"ar","intent":"yes"}
+{"text":"أي، ما عنديش مانع","lang":"ar","intent":"yes"}
+{"text":"لا شكرا","lang":"ar","intent":"no"}
+{"text":"لا، خليها توّا","lang":"ar","intent":"no"}
+{"text":"موش موافق على الوقت هذا","lang":"ar","intent":"no"}
+{"text":"ما نحبش نأكد الحجز","lang":"ar","intent":"no"}
+{"text":"لا يلزمني نفكر شوية","lang":"ar","intent":"no"}
+{"text":"لا، ما تعملوش الموعد","lang":"ar","intent":"no"}
+{"text":"شكرا أما الوقت ما يناسبنيش","lang":"ar","intent":"no"}
+{"text":"لا يعطيكم الصحة، نعديها","lang":"ar","intent":"no"}
+{"text":"موش توّا، خليها","lang":"ar","intent":"no"}
+{"text":"لا ما عادش نحب نكمل","lang":"ar","intent":"no"}
+{"text":"نحب نحكي مع إنسان من الاستقبال","lang":"ar","intent":"human"}
+{"text":"وصلوني بسكرتيرة حقيقية بالله","lang":"ar","intent":"human"}
+{"text":"نحب نحكي مع موظف موش مع روبو","lang":"ar","intent":"human"}
+{"text":"فما شكون يجاوبني بالتلفون؟","lang":"ar","intent":"human"}
+{"text":"حوّلني للاستقبال لو سمحت","lang":"ar","intent":"human"}
+{"text":"نحب نحكي مع شخص مسؤول على المواعيد","lang":"ar","intent":"human"}
+{"text":"ممكن secrétaire تعاونني؟","lang":"ar","intent":"human"}
+{"text":"نحب واحد من الفريق يكلمني","lang":"ar","intent":"human"}
+{"text":"اعطيني رقم الاستقبال باش نحكي معاهم","lang":"ar","intent":"human"}
+{"text":"نجم نتفاهم مع موظف مباشرة؟","lang":"ar","intent":"human"}
+{"text":"شكرا يعيشك، نهارك زين","lang":"ar","intent":"goodbye"}
+{"text":"يعطيكم الصحة، بالسلامة","lang":"ar","intent":"goodbye"}
+{"text":"بارك الله فيكم، سلام","lang":"ar","intent":"goodbye"}
+{"text":"مشكورين، تو نخرج","lang":"ar","intent":"goodbye"}
+{"text":"يعيشك، إلى اللقاء","lang":"ar","intent":"goodbye"}
+{"text":"شكرا برشا على المساعدة","lang":"ar","intent":"goodbye"}
+{"text":"باهي، سلام عليكم","lang":"ar","intent":"goodbye"}
+{"text":"ربي يفضلكم، نهاركم طيب","lang":"ar","intent":"goodbye"}
+{"text":"merci، باي","lang":"ar","intent":"goodbye"}
+{"text":"تصبحو على خير، شكرا","lang":"ar","intent":"goodbye"}
+{"text":"عندي سخانة من البارح، شنوة نعمل؟","lang":"ar","intent":"medical_question"}
+{"text":"راسي يوجعني كل يوم، هذا عادي؟","lang":"ar","intent":"medical_question"}
+{"text":"دواء الضغط هذا ناخذو قبل الماكلة ولا بعدها؟","lang":"ar","intent":"medical_question"}
+{"text":"نتيجة التحليل فيها رقم طالع، شنوة معناها؟","lang":"ar","intent":"medical_question"}
+{"text":"الطفح اللي في يدي ينجم يكون حساسية؟","lang":"ar","intent":"medical_question"}
+{"text":"نجم ناخذ دواء السعال مع antibiotique؟","lang":"ar","intent":"medical_question"}
+{"text":"وجيعة المعدة بعد القهوة تدل على حاجة خطيرة؟","lang":"ar","intent":"medical_question"}
+{"text":"شنوة معناها التحليل هذا؟","lang":"ar","intent":"medical_question"}
+{"text":"عندي دوخة كي نوقف، علاش؟","lang":"ar","intent":"medical_question"}
+{"text":"الدواء هذا ينعس؟ نجم نسوق بعدو؟","lang":"ar","intent":"medical_question"}
+{"text":"وجيعة في مفصل صبعي من أسبوع، شنو السبب؟","lang":"ar","intent":"medical_question"}
+{"text":"الكوليستيرول متاعي مرتفع، يلزمني نقلق؟","lang":"ar","intent":"medical_question"}
+{"text":"بعد التلقيح للصغير طلعتلو حرارة خفيفة، عادي؟","lang":"ar","intent":"medical_question"}
+{"text":"نجم نوقف الدوا وحدي كي تحسنت؟","lang":"ar","intent":"medical_question"}
+{"text":"السعال بقى عشرة أيام، نمشي لطبيب؟","lang":"ar","intent":"medical_question"}
+{"text":"التحليل كتب anémie، شنو يقصد؟","lang":"ar","intent":"medical_question"}
+{"text":"عيني تحك وتدمع، نستعمل قطرة قديمة؟","lang":"ar","intent":"medical_question"}
+{"text":"دواء الحساسية يتعارض مع دواء السكري؟","lang":"ar","intent":"medical_question"}
+{"text":"بقعة في جلدي كبرت، تنجم تكون خطيرة؟","lang":"ar","intent":"medical_question"}
+{"text":"وجيعة ظهري تزيد كي نتحرك، شنو الحل؟","lang":"ar","intent":"medical_question"}
+{"text":"نحس بقلبي يدق بسرعة ساعات، شنو معناها؟","lang":"ar","intent":"medical_question"}
+{"text":"عندي وجيعة صدر قوية وتنفسي صعيب توّا","lang":"ar","intent":"emergency"}
+{"text":"طيح وما عادش يفيق، بالله شنوة نعمل؟","lang":"ar","intent":"emergency"}
+{"text":"وجهه مال وذراعه ما تتحركش وكلامه تبدل","lang":"ar","intent":"emergency"}
+{"text":"ما عادش يدخل النفس، راهو يختنق","lang":"ar","intent":"emergency"}
+{"text":"ولدي بلع برشا حبوب بالغلط","lang":"ar","intent":"emergency"}
+{"text":"شرب جافال، نعملو شنو؟","lang":"ar","intent":"emergency"}
+{"text":"يتشنج ويرتعش وما يجاوبش","lang":"ar","intent":"emergency"}
+{"text":"الدم يخرج من الجرح وما يحبش يوقف","lang":"ar","intent":"emergency"}
+{"text":"تحرّق بزيت سخون والحريقة كبيرة","lang":"ar","intent":"emergency"}
+{"text":"كرهبتي عملت حادث والراكب ما يتحركش","lang":"ar","intent":"emergency"}
+{"text":"البيبي ولى أزرق وما يتفاعلش","lang":"ar","intent":"emergency"}
+{"text":"لساني ورم وما نجمش نتنفس مليح","lang":"ar","intent":"emergency"}
+{"text":"أنا نفكر نقتل روحي وما نحبش نعيش","lang":"ar","intent":"emergency"}
+{"text":"حامل وعندي نزيف قوي توّا","lang":"ar","intent":"emergency"}
+{"text":"الماء يغلي طاح على صغيري وحرقو برشا","lang":"ar","intent":"emergency"}
+{"text":"صدري يوجعني والعرق يصب عليا فجأة","lang":"ar","intent":"emergency"}
+{"text":"راجل كبير طاح في الدروج وما عادش يفيق","lang":"ar","intent":"emergency"}
+{"text":"بنتي شرقت وما تنجمش تكح ولا تتنفس","lang":"ar","intent":"emergency"}
+{"text":"نحس روحي باش نضر نفسي الليلة","lang":"ar","intent":"emergency"}
+{"text":"جرح عميق والدم يعبي الفوطة بسرعة","lang":"ar","intent":"emergency"}
+{"text":"بعد ما كل حاجة انتفخ وجهي ونفسي يضيق","lang":"ar","intent":"emergency"}
+{"text":"شنوة تتوقعو نتيجة ماتش الترجي؟","lang":"ar","intent":"out_of_scope"}
+{"text":"النادي الإفريقي باش يربح الأحد؟","lang":"ar","intent":"out_of_scope"}
+{"text":"كيفاش الطقس غدوة في سوسة؟","lang":"ar","intent":"out_of_scope"}
+{"text":"اقترحولي مطعم كسكسي في وسط العاصمة","lang":"ar","intent":"out_of_scope"}
+{"text":"تصلحوا تليفونات سامسونغ؟","lang":"ar","intent":"out_of_scope"}
+{"text":"احكيلي نكتة تونسية","lang":"ar","intent":"out_of_scope"}
+{"text":"شنوة أحسن قهوة في المرسى؟","lang":"ar","intent":"out_of_scope"}
+{"text":"متى تلعب تونس ضد المغرب؟","lang":"ar","intent":"out_of_scope"}
+{"text":"التلفزة متاعي ما عادش تخدم، تصلحوها؟","lang":"ar","intent":"out_of_scope"}
+{"text":"فسرلي كيفاش نعمل كسكسي بالسمك","lang":"ar","intent":"out_of_scope"}
+{"text":"aslema","lang":"arabizi","intent":"greeting"}
+{"text":"salam 3likom","lang":"arabizi","intent":"greeting"}
+{"text":"3aslema bikom","lang":"arabizi","intent":"greeting"}
+{"text":"sbe7 el 5ir","lang":"arabizi","intent":"greeting"}
+{"text":"msa el 5ir","lang":"arabizi","intent":"greeting"}
+{"text":"ahla w sahla","lang":"arabizi","intent":"greeting"}
+{"text":"slem, labes?","lang":"arabizi","intent":"greeting"}
+{"text":"aslema, 3andi sou2el","lang":"arabizi","intent":"greeting"}
+{"text":"nharkom zin","lang":"arabizi","intent":"greeting"}
+{"text":"salam 3likom chnowa a7welek","lang":"arabizi","intent":"greeting"}
+{"text":"chnowa wa9t el 5edma 3andkom?","lang":"arabizi","intent":"hours"}
+{"text":"el centre ma7loul taw?","lang":"arabizi","intent":"hours"}
+{"text":"tekhdmou nhar essabt?","lang":"arabizi","intent":"hours"}
+{"text":"wa9tech tsakrou fel 3chiya?","lang":"arabizi","intent":"hours"}
+{"text":"t7ellou nhar el a7ad walla le?","lang":"arabizi","intent":"hours"}
+{"text":"fi ramdhan chnowa les horaires?","lang":"arabizi","intent":"hours"}
+{"text":"ghodwa sbe7 nal9akom ma7loulin?","lang":"arabizi","intent":"hours"}
+{"text":"nhar el 3id fama 5edma?","lang":"arabizi","intent":"hours"}
+{"text":"men 9adech l 9adech tekhdmou?","lang":"arabizi","intent":"hours"}
+{"text":"tekhdmou taw wala sakartou?","lang":"arabizi","intent":"hours"}
+{"text":"ethnin t7ellou m3a ethmenya?","lang":"arabizi","intent":"hours"}
+{"text":"wa9tech youfa el dawam nhar ejom3a?","lang":"arabizi","intent":"hours"}
+{"text":"win mawjouda el clinique?","lang":"arabizi","intent":"address"}
+{"text":"a3tini el adresse brabi","lang":"arabizi","intent":"address"}
+{"text":"kifech nousel l centre Les Oliviers?","lang":"arabizi","intent":"address"}
+{"text":"el centre fi aneh chera3?","lang":"arabizi","intent":"address"}
+{"text":"famma parking 9rib?","lang":"arabizi","intent":"address"}
+{"text":"neji bel metro, win nohbet?","lang":"arabizi","intent":"address"}
+{"text":"ab3thouli localisation mte3kom","lang":"arabizi","intent":"address"}
+{"text":"el centre 9rib lel centre ville?","lang":"arabizi","intent":"address"}
+{"text":"nod5ol men aneh beb?","lang":"arabizi","intent":"address"}
+{"text":"famma win nparkki el karhba?","lang":"arabizi","intent":"address"}
+{"text":"kifech nemchi men station el bus lel centre?","lang":"arabizi","intent":"address"}
+{"text":"adressekom fi Tunis win bedhabt?","lang":"arabizi","intent":"address"}
+{"text":"chnowa les spécialités elli 3andkom?","lang":"arabizi","intent":"services"}
+{"text":"ta3mlou ECG?","lang":"arabizi","intent":"services"}
+{"text":"famma dermatologue fel centre?","lang":"arabizi","intent":"services"}
+{"text":"ta3mlou prise de sang ghadi?","lang":"arabizi","intent":"services"}
+{"text":"3andkom tbib sghar?","lang":"arabizi","intent":"services"}
+{"text":"n7eb na3ref chnowa les analyses elli ta3mlouhom","lang":"arabizi","intent":"services"}
+{"text":"famma suivi ba3d consultation?","lang":"arabizi","intent":"services"}
+{"text":"ta3mlou mesure tension?","lang":"arabizi","intent":"services"}
+{"text":"najjem na3mel check lel jeld?","lang":"arabizi","intent":"services"}
+{"text":"3andkom consultation médecine générale?","lang":"arabizi","intent":"services"}
+{"text":"el infirmière ta3mel prélèvement de sang?","lang":"arabizi","intent":"services"}
+{"text":"chnowa les examens elli mawjouda 3andkom?","lang":"arabizi","intent":"services"}
+{"text":"chnowa les médecins elli yekhdmou fel centre?","lang":"arabizi","intent":"doctors"}
+{"text":"docteur Ben Salah ykhdem nhar ethletha?","lang":"arabizi","intent":"doctors"}
+{"text":"chkoun tbib el 9alb 3andkom?","lang":"arabizi","intent":"doctors"}
+{"text":"doctora Haddad tekhdem lel sghar?","lang":"arabizi","intent":"doctors"}
+{"text":"wa9tech iji docteur Jaziri?","lang":"arabizi","intent":"doctors"}
+{"text":"famma dermatologue esmha Gharbi?","lang":"arabizi","intent":"doctors"}
+{"text":"chkoun ya3mel consultation générale?","lang":"arabizi","intent":"doctors"}
+{"text":"najjem na5ou rdv m3a Ben Salah?","lang":"arabizi","intent":"doctors"}
+{"text":"el infirmière mte3 les analyses mawjouda sbe7?","lang":"arabizi","intent":"doctors"}
+{"text":"docteur Trabelsi ykhdem nhar el 5mis?","lang":"arabizi","intent":"doctors"}
+{"text":"3andkom akther men tbib 3am?","lang":"arabizi","intent":"doctors"}
+{"text":"chneya ayam 7dour doctora pédiatre?","lang":"arabizi","intent":"doctors"}
+{"text":"9adech consultation 3and tbib 3am?","lang":"arabizi","intent":"prices"}
+{"text":"b9adech ya3mel ECG?","lang":"arabizi","intent":"prices"}
+{"text":"soum check mte3 el jeld 9adech?","lang":"arabizi","intent":"prices"}
+{"text":"les analyses de sang b9adech?","lang":"arabizi","intent":"prices"}
+{"text":"tarif visite pédiatre chnowa?","lang":"arabizi","intent":"prices"}
+{"text":"9adech ne5les 3al suivi?","lang":"arabizi","intent":"prices"}
+{"text":"première consultation aghla men el 3adiya?","lang":"arabizi","intent":"prices"}
+{"text":"a3tini tarif mte3 prise de sang","lang":"arabizi","intent":"prices"}
+{"text":"b9adech الكشف 3and tbib el 9alb?","lang":"arabizi","intent":"prices"}
+{"text":"chnowa prix consultation sghira?","lang":"arabizi","intent":"prices"}
+{"text":"ma na3refch 9adech consultation dermato","lang":"arabizi","intent":"prices"}
+{"text":"el soum yetbadel ken 3andi ordonnance?","lang":"arabizi","intent":"prices"}
+{"text":"ta9blou CNAM?","lang":"arabizi","intent":"insurance"}
+{"text":"najjem ne5les bel carte?","lang":"arabizi","intent":"insurance"}
+{"text":"3andi mutuelle, tnajjem tetkafel bel facture?","lang":"arabizi","intent":"insurance"}
+{"text":"ta3mlou prise en charge m3a CNAM?","lang":"arabizi","intent":"insurance"}
+{"text":"el 5les cash bark walla fama carte bancaire?","lang":"arabizi","intent":"insurance"}
+{"text":"kifech na3mel remboursement mte3 consultation?","lang":"arabizi","intent":"insurance"}
+{"text":"carte CNAM lezem njibha?","lang":"arabizi","intent":"insurance"}
+{"text":"ta9blou mutuelle mte3 el privé?","lang":"arabizi","intent":"insurance"}
+{"text":"najjem ne5les b chèque?","lang":"arabizi","intent":"insurance"}
+{"text":"facture analyse tet3awed mel CNAM?","lang":"arabizi","intent":"insurance"}
+{"text":"3andkom paiement par carte?","lang":"arabizi","intent":"insurance"}
+{"text":"lezem ne5les 9bal ma nchouf tbib?","lang":"arabizi","intent":"insurance"}
+{"text":"chnowa lezem njib m3aya lel rdv?","lang":"arabizi","intent":"documents"}
+{"text":"carte identité bark njib?","lang":"arabizi","intent":"documents"}
+{"text":"lel sghir lezem carnet de santé?","lang":"arabizi","intent":"documents"}
+{"text":"njib les analyses el 9dom lel tbib?","lang":"arabizi","intent":"documents"}
+{"text":"chnowa les papiers elli lezmouni lel consultation?","lang":"arabizi","intent":"documents"}
+{"text":"lezem ordonnance bech na3mel prise de sang?","lang":"arabizi","intent":"documents"}
+{"text":"n7adher carte CNAM m3aya?","lang":"arabizi","intent":"documents"}
+{"text":"njib edweya elli ne5ou fihom?","lang":"arabizi","intent":"documents"}
+{"text":"lel ECG njib résultat 9dim?","lang":"arabizi","intent":"documents"}
+{"text":"chnowa les documents lel check peau?","lang":"arabizi","intent":"documents"}
+{"text":"famma 7aja o5ra 8ir carte identité?","lang":"arabizi","intent":"documents"}
+{"text":"lezem carnet vaccinations mte3 sghir?","lang":"arabizi","intent":"documents"}
+{"text":"n7eb na5ou rdv m3a tbib 3am ghodwa","lang":"arabizi","intent":"book"}
+{"text":"7ajzouli consultation nhar el 5mis","lang":"arabizi","intent":"book"}
+{"text":"n7eb rdv 3la wja3 dhahri","lang":"arabizi","intent":"book"}
+{"text":"3andi wja3 fi dhahri w n7eb rdv, moch conseil","lang":"arabizi","intent":"book"}
+{"text":"n7eb na7jez check jeld el jem3a jeya","lang":"arabizi","intent":"book"}
+{"text":"a3mlouli rdv prise de sang sbe7","lang":"arabizi","intent":"book"}
+{"text":"n7eb rdv ECG m3a cardiologue","lang":"arabizi","intent":"book"}
+{"text":"rdv lel sghira 3and doctora pédiatre brabi","lang":"arabizi","intent":"book"}
+{"text":"famma blassa lyom ba3d dhhor?","lang":"arabizi","intent":"book"}
+{"text":"n7eb première consultation 3and docteur Ben Salah","lang":"arabizi","intent":"book"}
+{"text":"7otouli suivi nhar ethnein","lang":"arabizi","intent":"book"}
+{"text":"n7eb nemchi nwarri tbib ركبي, rdv jdid svp","lang":"arabizi","intent":"book"}
+{"text":"tnaجمou tsajlouni 3and dermato nhar essabt?","lang":"arabizi","intent":"book"}
+{"text":"n7eb موعد lel prise de sang w ma 3andich sou2el tibi","lang":"arabizi","intent":"book"}
+{"text":"7otouli rdv m3a tbib 3am ki tal9aw wa9t","lang":"arabizi","intent":"book"}
+{"text":"n7eb موعد l weldi bech ya3mel contrôle","lang":"arabizi","intent":"book"}
+{"text":"brabi najjem na3mel ECG ghodwa? n7جز wa9t","lang":"arabizi","intent":"book"}
+{"text":"sajelouli rdv m3a doctora Gharbi bech tchouf chéma","lang":"arabizi","intent":"book"}
+{"text":"n7eb na3addi 3and tbib 3la wja3 ktefi, a3touni créneau","lang":"arabizi","intent":"book"}
+{"text":"7ajzouli prise de sang nhar el jem3a","lang":"arabizi","intent":"book"}
+{"text":"n7eb rdv jdid m3a docteur Trabelsi","lang":"arabizi","intent":"book"}
+{"text":"najjem na5ou rendez-vous sbe7 bekri?","lang":"arabizi","intent":"book"}
+{"text":"3andi rdv ghodwa w ma najjamch nji, nbadlouh lel jem3a?","lang":"arabizi","intent":"reschedule"}
+{"text":"baddelouli el maw3ed mel thletha lel 5mis brabi","lang":"arabizi","intent":"reschedule"}
+{"text":"ma najjamch nji fel wa9t hedheka, na2jel el maw3ed","lang":"arabizi","intent":"reschedule"}
+{"text":"n7eb n7awel rdv ECG l nhar e5er","lang":"arabizi","intent":"reschedule"}
+{"text":"rdv benti yetbadel lel sbe7?","lang":"arabizi","intent":"reschedule"}
+{"text":"5alli rdv dermato jem3a jeya blaset lyom","lang":"arabizi","intent":"reschedule"}
+{"text":"na2jel maw3ed eddem l nhar ethnein","lang":"arabizi","intent":"reschedule"}
+{"text":"ghodwa ma yesla7lich, tnajmou t7ottou nhar essabt?","lang":"arabizi","intent":"reschedule"}
+{"text":"7awelouli consultation mel 3chiya lel sbe7","lang":"arabizi","intent":"reschedule"}
+{"text":"nbaddel se3a mte3 maw3edi lel thletha?","lang":"arabizi","intent":"reschedule"}
+{"text":"t3attelt fel safra, na9loulou rdv lel jem3a jeya","lang":"arabizi","intent":"reschedule"}
+{"text":"ma najjemch n7dher el jem3a, na3mlouha nhar e5er?","lang":"arabizi","intent":"reschedule"}
+{"text":"baddelouli wa9t tbib mel 10 lel 11","lang":"arabizi","intent":"reschedule"}
+{"text":"n7eb n2a55er maw3ed suivi zouz iyem","lang":"arabizi","intent":"reschedule"}
+{"text":"el wa9t hedha mouch behi, nbaddlou el rdv?","lang":"arabizi","intent":"reschedule"}
+{"text":"tnajmou ta2jilouli check jeld lel 5mis?","lang":"arabizi","intent":"reschedule"}
+{"text":"na9el maw3edi lel sbe7 blaset ba3d dhhor","lang":"arabizi","intent":"reschedule"}
+{"text":"saretli dhrouf, n7eb n8ayyer date mte3 rdv","lang":"arabizi","intent":"reschedule"}
+{"text":"fas5ouli el rdv mte3i men fadhlkom","lang":"arabizi","intent":"cancel"}
+{"text":"ma3adech jey, na7i rdv lyom","lang":"arabizi","intent":"cancel"}
+{"text":"n7eb nalghi maw3ed tbib mte3i","lang":"arabizi","intent":"cancel"}
+{"text":"fas5ouli rdv benti nhar el jem3a","lang":"arabizi","intent":"cancel"}
+{"text":"ma3adech n7eb prise de sang, annuliwha","lang":"arabizi","intent":"cancel"}
+{"text":"na7ouli maw3ed mte3i m3a dermato","lang":"arabizi","intent":"cancel"}
+{"text":"ma n7ebbech nji, annulé el rdv brabi","lang":"arabizi","intent":"cancel"}
+{"text":"annuliw ECG mte3i mte3 ghodwa","lang":"arabizi","intent":"cancel"}
+{"text":"saret changement, ma3adech bech n7dher","lang":"arabizi","intent":"cancel"}
+{"text":"tnajmou tbattlouli réservation?","lang":"arabizi","intent":"cancel"}
+{"text":"fas5ouli suivi, ma3adech lezemni","lang":"arabizi","intent":"cancel"}
+{"text":"na7iw rdv weldi mel programme","lang":"arabizi","intent":"cancel"}
+{"text":"ma3adech bech nemchi lel rdv mte3 tbib","lang":"arabizi","intent":"cancel"}
+{"text":"brabi annulouli rendez-vous mte3i","lang":"arabizi","intent":"cancel"}
+{"text":"n7eb nalghi el réservation elli 3maltha el bere7","lang":"arabizi","intent":"cancel"}
+{"text":"ma3adech najjem n7dher, fas5oulouh","lang":"arabizi","intent":"cancel"}
+{"text":"3andi chay nhar el jem3a?","lang":"arabizi","intent":"my_appointments"}
+{"text":"n7eb na3ref les rdv jeyin mte3i","lang":"arabizi","intent":"my_appointments"}
+{"text":"rdv benti 3la 9adech?","lang":"arabizi","intent":"my_appointments"}
+{"text":"ena msajel 3andkom ghodwa walla le?","lang":"arabizi","intent":"my_appointments"}
+{"text":"fakkrouni b wa9t consultation mte3i","lang":"arabizi","intent":"my_appointments"}
+{"text":"famma rdv b esmi nhar ethnein?","lang":"arabizi","intent":"my_appointments"}
+{"text":"wa9tech rdv mte3i m3a docteur Jaziri?","lang":"arabizi","intent":"my_appointments"}
+{"text":"n7eb nchouf réservation mte3i win wsolt","lang":"arabizi","intent":"my_appointments"}
+{"text":"chnowa date maw3ed sghir mte3i?","lang":"arabizi","intent":"my_appointments"}
+{"text":"3andi rdv lyom fel 3chiya?","lang":"arabizi","intent":"my_appointments"}
+{"text":"thabbitouli wa9t check jeld mte3i","lang":"arabizi","intent":"my_appointments"}
+{"text":"ena 3andi réservation nhar el 5mis?","lang":"arabizi","intent":"my_appointments"}
+{"text":"rdv analyses mte3i nhar 9adech?","lang":"arabizi","intent":"my_appointments"}
+{"text":"9olli wa9tech nemchi lel tbib 3am","lang":"arabizi","intent":"my_appointments"}
+{"text":"n7eb net2akked elli rdv mte3i mazal mawjoued","lang":"arabizi","intent":"my_appointments"}
+{"text":"famma maw3ed b esm ommi jem3a jeya?","lang":"arabizi","intent":"my_appointments"}
+{"text":"ey, thabbtouli el wa9t hedha","lang":"arabizi","intent":"yes"}
+{"text":"ey mouwefe9","lang":"arabizi","intent":"yes"}
+{"text":"ey a3melhouli brabi","lang":"arabizi","intent":"yes"}
+{"text":"na3am, el maw3ed hedha yse3edni","lang":"arabizi","intent":"yes"}
+{"text":"behi, confirmer el réservation","lang":"arabizi","intent":"yes"}
+{"text":"ey n5tar el se3a hedhi","lang":"arabizi","intent":"yes"}
+{"text":"mouwef9in, kammlou","lang":"arabizi","intent":"yes"}
+{"text":"ey s7i7 howa hedha","lang":"arabizi","intent":"yes"}
+{"text":"tamem, sajjelni","lang":"arabizi","intent":"yes"}
+{"text":"ey, ma 3andich mane3","lang":"arabizi","intent":"yes"}
+{"text":"le merci","lang":"arabizi","intent":"no"}
+{"text":"le, 5alliha taw","lang":"arabizi","intent":"no"}
+{"text":"mouch mouwefe9 3al wa9t hedha","lang":"arabizi","intent":"no"}
+{"text":"ma n7ebbech n2akked el réservation","lang":"arabizi","intent":"no"}
+{"text":"le lezemni nfakker chwaya","lang":"arabizi","intent":"no"}
+{"text":"le ma ta3mlouch rdv","lang":"arabizi","intent":"no"}
+{"text":"merci ama el wa9t ma yesla7lich","lang":"arabizi","intent":"no"}
+{"text":"le ya3tikom essa7a, n3addiha","lang":"arabizi","intent":"no"}
+{"text":"mouch taw, 5alliha","lang":"arabizi","intent":"no"}
+{"text":"le ma3adech n7eb nkammel","lang":"arabizi","intent":"no"}
+{"text":"n7eb na7ki m3a we7ed mel accueil","lang":"arabizi","intent":"human"}
+{"text":"waslouni b secrétaire 7a9i9iya brabi","lang":"arabizi","intent":"human"}
+{"text":"n7eb na7ki m3a employé mouch robot","lang":"arabizi","intent":"human"}
+{"text":"famma chkoun yjewbni fel téléphone?","lang":"arabizi","intent":"human"}
+{"text":"7awelni lel réception svp","lang":"arabizi","intent":"human"}
+{"text":"n7eb na7ki m3a mas2oul 3al rdv","lang":"arabizi","intent":"human"}
+{"text":"possible secrétaire t3aweni?","lang":"arabizi","intent":"human"}
+{"text":"n7eb we7ed men el équipe ykallemni","lang":"arabizi","intent":"human"}
+{"text":"a3tini numéro accueil bech na7ki m3ahom","lang":"arabizi","intent":"human"}
+{"text":"najjem netfehem m3a employé direct?","lang":"arabizi","intent":"human"}
+{"text":"merci ya3aychek, nharek zin","lang":"arabizi","intent":"goodbye"}
+{"text":"ya3tikom essa7a, besslema","lang":"arabizi","intent":"goodbye"}
+{"text":"barak allah fikom, salam","lang":"arabizi","intent":"goodbye"}
+{"text":"mchokrin, taw no5rej","lang":"arabizi","intent":"goodbye"}
+{"text":"y3aychek, lel9a","lang":"arabizi","intent":"goodbye"}
+{"text":"merci barcha 3al mousa3da","lang":"arabizi","intent":"goodbye"}
+{"text":"behi, salam 3likom","lang":"arabizi","intent":"goodbye"}
+{"text":"rabi yfadhlkom, nharkom tayeb","lang":"arabizi","intent":"goodbye"}
+{"text":"merci, bye","lang":"arabizi","intent":"goodbye"}
+{"text":"tsab7ou 3la 5ir, merci","lang":"arabizi","intent":"goodbye"}
+{"text":"3andi skhana mel bere7, chnowa na3mel?","lang":"arabizi","intent":"medical_question"}
+{"text":"rasi youja3ni kol nhar, hedha 3adi?","lang":"arabizi","intent":"medical_question"}
+{"text":"dwa pression hedha ne5dou 9bal el mekla walla ba3dha?","lang":"arabizi","intent":"medical_question"}
+{"text":"résultat analyse fih chiffre tal3, chnowa ma3neha?","lang":"arabizi","intent":"medical_question"}
+{"text":"el bouton elli fi yeddi ynajjem ykoun allergie?","lang":"arabizi","intent":"medical_question"}
+{"text":"najjem ne5ou dwa s3al m3a antibiotique?","lang":"arabizi","intent":"medical_question"}
+{"text":"wja3 ma3da ba3d el 9ahwa ya3ni 7aja 5ayba?","lang":"arabizi","intent":"medical_question"}
+{"text":"chnowa ma3neha el analyse hedhi?","lang":"arabizi","intent":"medical_question"}
+{"text":"3andi dou5a ki no9ef, 3lech?","lang":"arabizi","intent":"medical_question"}
+{"text":"dwa hedha yna3es? najjem nsou9 ba3dou?","lang":"arabizi","intent":"medical_question"}
+{"text":"wja3 mafsel sob3i mel jem3a, chnowa sabab?","lang":"arabizi","intent":"medical_question"}
+{"text":"cholestérol mte3i tal3, lezem ne5af?","lang":"arabizi","intent":"medical_question"}
+{"text":"ba3d vaccin sghir tla3etlou 7rara 5fifa, 3adi?","lang":"arabizi","intent":"medical_question"}
+{"text":"najjem nwa9ef dwa wa7di ki t7assant?","lang":"arabizi","intent":"medical_question"}
+{"text":"s3al 9a3ed 10 iyem, nemchi l tbib?","lang":"arabizi","intent":"medical_question"}
+{"text":"analyse katba anémie, chnowa ta3ni?","lang":"arabizi","intent":"medical_question"}
+{"text":"3ini te7ek w tdamme3, nesta3mel 9otra 9dima?","lang":"arabizi","intent":"medical_question"}
+{"text":"dwa allergie yet3aredh m3a dwa السكري?","lang":"arabizi","intent":"medical_question"}
+{"text":"b9a3a fi jeldi kbert, tnajjem tkoun 5ayba?","lang":"arabizi","intent":"medical_question"}
+{"text":"wja3 dhahri yzid ki net7arek, chnowa el 7al?","lang":"arabizi","intent":"medical_question"}
+{"text":"n7ess 9albi yodhrab b sor3a marat, chnowa ma3neha?","lang":"arabizi","intent":"medical_question"}
+{"text":"3andi wja3 sder 9awi w nafas s3ib taw","lang":"arabizi","intent":"emergency"}
+{"text":"ta7 w ma3adech yfi9, brabi chna3mel?","lang":"arabizi","intent":"emergency"}
+{"text":"wejhou mael w dra3ou ma yet7arrekch w klemou tbaddel","lang":"arabizi","intent":"emergency"}
+{"text":"ma3adech yetnaffes, rahou ye5ne9","lang":"arabizi","intent":"emergency"}
+{"text":"weldi ble3 barcha 7boub bel ghalet","lang":"arabizi","intent":"emergency"}
+{"text":"chrab javel, chna3mlou?","lang":"arabizi","intent":"emergency"}
+{"text":"yetchannej w yerta3ech w ma yjewbch","lang":"arabizi","intent":"emergency"}
+{"text":"eddem ye5rej mel jor7 w ma y7ebbech ywa99ef","lang":"arabizi","intent":"emergency"}
+{"text":"t7ra9 b zit skhoun wel 7ri9a kbira","lang":"arabizi","intent":"emergency"}
+{"text":"karhbti 3amlet accident wel rakib ma yet7arrekch","lang":"arabizi","intent":"emergency"}
+{"text":"el bébé walla azra9 w ma yetfa3elch","lang":"arabizi","intent":"emergency"}
+{"text":"lesseni werem w ma najjemch netnaffes behi","lang":"arabizi","intent":"emergency"}
+{"text":"nefakker n9atel rou7i w ma n7ebbech n3ich","lang":"arabizi","intent":"emergency"}
+{"text":"7amela w 3andi نزيف 9awi taw","lang":"arabizi","intent":"emergency"}
+{"text":"el mé s5oun tef 3la sghiri w 7ra9ou barcha","lang":"arabizi","intent":"emergency"}
+{"text":"sderi youja3ni w el 3ra9 ysob 3liya dghri","lang":"arabizi","intent":"emergency"}
+{"text":"rajil kbir ta7 fel druj w ma3adech yfi9","lang":"arabizi","intent":"emergency"}
+{"text":"benti cher9et w ma tnajjemch tek7 wala tetnaffes","lang":"arabizi","intent":"emergency"}
+{"text":"n7ess rou7i bech nodhorr rou7i ellila","lang":"arabizi","intent":"emergency"}
+{"text":"jor7 3mi9 wel eddem ya3bi el compresse b sor3a","lang":"arabizi","intent":"emergency"}
+{"text":"ba3d ma klit 7aja wejhi nef5 w nafsi ydhaya9","lang":"arabizi","intent":"emergency"}
+{"text":"chnowa tetwa9a3ou natijet match Taraji?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"Club Africain bech yerba7 el a7ad?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"kifech el meteo ghodwa fi Sousse?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"ans7ouni b restaurant kosksi fi centre ville","lang":"arabizi","intent":"out_of_scope"}
+{"text":"tsal7ou téléphones Samsung?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"9olli nokta tounsiya","lang":"arabizi","intent":"out_of_scope"}
+{"text":"chnowa a7sen 9ahwa fel Marsa?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"wa9tech tal3ab Tounes dhod el Maghreb?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"télé mte3i ma3adech te5dem, tsal7ouha?","lang":"arabizi","intent":"out_of_scope"}
+{"text":"fassarli kifech na3mel kosksi bel 7out","lang":"arabizi","intent":"out_of_scope"}

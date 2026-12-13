@@ -1,0 +1,240 @@
+{"id":"N001","text":"Hey there","lang":"en","intent":"greeting"}
+{"id":"N002","text":"Hi, good morning","lang":"en","intent":"greeting"}
+{"id":"N003","text":"Hello clinic","lang":"en","intent":"greeting"}
+{"id":"N004","text":"hiya","lang":"en","intent":"greeting"}
+{"id":"N005","text":"Good evening, are you there?","lang":"en","intent":"greeting"}
+{"id":"N006","text":"bonjour, je peux avoir vos horaires ?","lang":"en","intent":"hours"}
+{"id":"N007","text":"What time do you open on Tuesdays?","lang":"en","intent":"hours"}
+{"id":"N008","text":"Are you open this Sunday?","lang":"en","intent":"hours"}
+{"id":"N009","text":"Do you close during lunch?","lang":"en","intent":"hours"}
+{"id":"N010","text":"What are your hours during Ramadan?","lang":"en","intent":"hours"}
+{"id":"N011","text":"Could you send me the clinic address please","lang":"en","intent":"address"}
+{"id":"N012","text":"Where exactly are you located?","lang":"en","intent":"address"}
+{"id":"N013","text":"Is there parking near the clinic?","lang":"en","intent":"address"}
+{"id":"N014","text":"Which street should I put in maps?","lang":"en","intent":"address"}
+{"id":"N015","text":"How do I get to your office from the station?","lang":"en","intent":"address"}
+{"id":"N016","text":"Do you do ECG tests there?","lang":"en","intent":"services"}
+{"id":"N017","text":"What kind of specialists can I see at your clinic?","lang":"en","intent":"services"}
+{"id":"N018","text":"Can you take blood samples on site?","lang":"en","intent":"services"}
+{"id":"N019","text":"Do you offer skin checks?","lang":"en","intent":"services"}
+{"id":"N020","text":"Is there a pediatrician in the clinic?","lang":"en","intent":"services"}
+{"id":"N021","text":"Which doctor is in on Wednesday?","lang":"en","intent":"doctors"}
+{"id":"N022","text":"Do you have Dr Jaziri working there?","lang":"en","intent":"doctors"}
+{"id":"N023","text":"Who are the general doctors at your place?","lang":"en","intent":"doctors"}
+{"id":"N024","text":"Which days does Dr Gharbi consult?","lang":"en","intent":"doctors"}
+{"id":"N025","text":"Is Dr Haddad available at the clinic?","lang":"en","intent":"doctors"}
+{"id":"N026","text":"How much is a first visit?","lang":"en","intent":"prices"}
+{"id":"N027","text":"price for an ECG pls","lang":"en","intent":"prices"}
+{"id":"N028","text":"What do you charge for a follow-up?","lang":"en","intent":"prices"}
+{"id":"N029","text":"Is the child checkup fee different?","lang":"en","intent":"prices"}
+{"id":"N030","text":"Could I know the consultation cost before coming?","lang":"en","intent":"prices"}
+{"id":"N031","text":"Do you accept CNAM?","lang":"en","intent":"insurance"}
+{"id":"N032","text":"Can I pay with a card or cash only?","lang":"en","intent":"insurance"}
+{"id":"N033","text":"Does my mutuelle reimburse the visit?","lang":"en","intent":"insurance"}
+{"id":"N034","text":"What papers do I need for CNAM coverage?","lang":"en","intent":"insurance"}
+{"id":"N035","text":"Do you accept insurance from STAR?","lang":"en","intent":"insurance"}
+{"id":"N036","text":"What should I bring for my first appointment?","lang":"en","intent":"documents"}
+{"id":"N037","text":"Do I need my old test results with me?","lang":"en","intent":"documents"}
+{"id":"N038","text":"Should I bring my ID card and insurance card?","lang":"en","intent":"documents"}
+{"id":"N039","text":"Any documents needed for my child's checkup?","lang":"en","intent":"documents"}
+{"id":"N040","text":"Do you need a referral letter?","lang":"en","intent":"documents"}
+{"id":"N041","text":"Can I get an appointment with a GP tomorrow?","lang":"en","intent":"book"}
+{"id":"N042","text":"I'd like to book a skin check for next week","lang":"en","intent":"book"}
+{"id":"N043","text":"Need a slot for my daughter with the pediatrician","lang":"en","intent":"book"}
+{"id":"N044","text":"Please make me a new appointment for an ECG","lang":"en","intent":"book"}
+{"id":"N045","text":"I have back pain and want to see a doctor, can you book me in?","lang":"en","intent":"book"}
+{"id":"N046","text":"Could you arrange a blood sample visit for Friday?","lang":"en","intent":"book"}
+{"id":"N047","text":"Any chance of a consultation this afternoon?","lang":"en","intent":"book"}
+{"id":"N048","text":"I'd like a first consultation with Dr Ben Salah","lang":"en","intent":"book"}
+{"id":"N049","text":"Book my son for a checkup, he is 6","lang":"en","intent":"book"}
+{"id":"N050","text":"I need to see Dr Jaziri sometime soon","lang":"en","intent":"book"}
+{"id":"N051","text":"Move my visit on the 14th to another day please","lang":"en","intent":"reschedule"}
+{"id":"N052","text":"I can't make Thursday, can we shift my appointment?","lang":"en","intent":"reschedule"}
+{"id":"N053","text":"Could I come later in the day instead of 9am?","lang":"en","intent":"reschedule"}
+{"id":"N054","text":"Change the date on my booking OLV-7K3PQ2 to next week","lang":"en","intent":"reschedule"}
+{"id":"N055","text":"Something came up, can you put me on a different slot?","lang":"en","intent":"reschedule"}
+{"id":"N056","text":"I need to push my daughter's appointment back a few days","lang":"en","intent":"reschedule"}
+{"id":"N057","text":"Would it be possible to bring my appointment forward to Monday?","lang":"en","intent":"reschedule"}
+{"id":"N058","text":"Can we switch my ECG appointment to the afternoon?","lang":"en","intent":"reschedule"}
+{"id":"N059","text":"I am travelling that day, please find another time for my consultation","lang":"en","intent":"reschedule"}
+{"id":"N060","text":"I won't be free at 10 anymore, could you move the booking?","lang":"en","intent":"reschedule"}
+{"id":"N061","text":"Please cancel my appointment for Wednesday","lang":"en","intent":"cancel"}
+{"id":"N062","text":"I don't need the visit anymore, remove it from the calendar","lang":"en","intent":"cancel"}
+{"id":"N063","text":"Cancel ref OLV-7K3PQ2 thanks","lang":"en","intent":"cancel"}
+{"id":"N064","text":"My child is better so please cancel her checkup","lang":"en","intent":"cancel"}
+{"id":"N065","text":"I can't come and don't want another date, just cancel it","lang":"en","intent":"cancel"}
+{"id":"N066","text":"Could you delete my booking for next Monday?","lang":"en","intent":"cancel"}
+{"id":"N067","text":"Please take me off the appointment list for Friday","lang":"en","intent":"cancel"}
+{"id":"N068","text":"The ECG is no longer needed; cancel that appointment","lang":"en","intent":"cancel"}
+{"id":"N069","text":"I need to call off the consultation I booked","lang":"en","intent":"cancel"}
+{"id":"N070","text":"Don't keep my slot tomorrow, please cancel","lang":"en","intent":"cancel"}
+{"id":"N071","text":"Can you tell me what appointments I have coming up?","lang":"en","intent":"my_appointments"}
+{"id":"N072","text":"Check if I have anything booked for next week","lang":"en","intent":"my_appointments"}
+{"id":"N073","text":"I forgot the time of my visit, can you look it up?","lang":"en","intent":"my_appointments"}
+{"id":"N074","text":"Show me my appointments please","lang":"en","intent":"my_appointments"}
+{"id":"N075","text":"Do I have a consultation scheduled under my name?","lang":"en","intent":"my_appointments"}
+{"id":"N076","text":"Can you check my booking reference OLV-7K3PQ2?","lang":"en","intent":"my_appointments"}
+{"id":"N077","text":"What date is my daughter's appointment?","lang":"en","intent":"my_appointments"}
+{"id":"N078","text":"I want to see all the visits I booked with you","lang":"en","intent":"my_appointments"}
+{"id":"N079","text":"Please confirm the time of my next appointment","lang":"en","intent":"my_appointments"}
+{"id":"N080","text":"Do you see a slot reserved for me on the 20th?","lang":"en","intent":"my_appointments"}
+{"id":"N081","text":"Bonjour, je voudrais savoir si vous ouvrez le samedi","lang":"fr","intent":"hours"}
+{"id":"N082","text":"Vous fermez à quelle heure le soir ?","lang":"fr","intent":"hours"}
+{"id":"N083","text":"Est-ce que le cabinet sera ouvert lundi prochain ?","lang":"fr","intent":"hours"}
+{"id":"N084","text":"Vous avez des horaires spéciaux pendant le ramadan ?","lang":"fr","intent":"hours"}
+{"id":"N085","text":"Le jour férié vous recevez les patients ?","lang":"fr","intent":"hours"}
+{"id":"N086","text":"C'est quoi l'adresse exacte du cabinet svp","lang":"fr","intent":"address"}
+{"id":"N087","text":"Je viens de loin, quel bus prendre pour arriver chez vous ?","lang":"fr","intent":"address"}
+{"id":"N088","text":"Il y a un parking à côté de votre cabinet ?","lang":"fr","intent":"address"}
+{"id":"N089","text":"Vous êtes dans quel quartier exactement ?","lang":"fr","intent":"address"}
+{"id":"N090","text":"Je peux avoir un lien google maps pour vous trouver","lang":"fr","intent":"address"}
+{"id":"N091","text":"Vous faites les électrocardiogrammes sur place ?","lang":"fr","intent":"services"}
+{"id":"N092","text":"Quelles spécialités sont disponibles chez vous ?","lang":"fr","intent":"services"}
+{"id":"N093","text":"Est-ce que l'infirmière fait les prises de sang ?","lang":"fr","intent":"services"}
+{"id":"N094","text":"Vous proposez des consultations de dermatologie ?","lang":"fr","intent":"services"}
+{"id":"N095","text":"Le cabinet fait les examens de peau ?","lang":"fr","intent":"services"}
+{"id":"N096","text":"Quel médecin reçoit le jeudi ?","lang":"fr","intent":"doctors"}
+{"id":"N097","text":"Le docteur Trabelsi consulte quels jours ?","lang":"fr","intent":"doctors"}
+{"id":"N098","text":"Vous avez un cardiologue qui s'appelle Jaziri ?","lang":"fr","intent":"doctors"}
+{"id":"N099","text":"Qui peut examiner mon petit, quel pédiatre travaille chez vous ?","lang":"fr","intent":"doctors"}
+{"id":"N100","text":"Quels généralistes sont au cabinet cette semaine ?","lang":"fr","intent":"doctors"}
+{"id":"N101","text":"C'est combien la consultation de suivi ?","lang":"fr","intent":"prices"}
+{"id":"N102","text":"Le tarif d'un ECG, vous pouvez me le donner ?","lang":"fr","intent":"prices"}
+{"id":"N103","text":"Combien coûte une première consultation ?","lang":"fr","intent":"prices"}
+{"id":"N104","text":"Le check-up enfant est à quel prix ?","lang":"fr","intent":"prices"}
+{"id":"N105","text":"Je voudrais connaître le prix de la prise de sang","lang":"fr","intent":"prices"}
+{"id":"N106","text":"Vous prenez la CNAM ou pas ?","lang":"fr","intent":"insurance"}
+{"id":"N107","text":"Ma mutuelle rembourse votre consultation ?","lang":"fr","intent":"insurance"}
+{"id":"N108","text":"Je peux payer par carte bancaire ?","lang":"fr","intent":"insurance"}
+{"id":"N109","text":"Vous acceptez les dossiers de remboursement ?","lang":"fr","intent":"insurance"}
+{"id":"N110","text":"Est-ce que je peux régler en espèces sur place","lang":"fr","intent":"insurance"}
+{"id":"N111","text":"Quels documents faut-il apporter pour le rendez-vous ?","lang":"fr","intent":"documents"}
+{"id":"N112","text":"Je dois prendre mes anciennes analyses avec moi ?","lang":"fr","intent":"documents"}
+{"id":"N113","text":"Il faut une ordonnance ou pas pour venir ?","lang":"fr","intent":"documents"}
+{"id":"N114","text":"Pour le suivi de mon fils, je ramène son carnet de santé ?","lang":"fr","intent":"documents"}
+{"id":"N115","text":"Vous avez besoin de ma carte d'identité ?","lang":"fr","intent":"documents"}
+{"id":"N116","text":"Je peux prendre rendez-vous pour une consultation mardi ?","lang":"fr","intent":"book"}
+{"id":"N117","text":"Il me faut un créneau avec un généraliste cette semaine","lang":"fr","intent":"book"}
+{"id":"N118","text":"Réservez une visite peau pour moi svp","lang":"fr","intent":"book"}
+{"id":"N119","text":"Je cherche un rendez-vous pour ma fille chez le pédiatre","lang":"fr","intent":"book"}
+{"id":"N120","text":"J'ai mal au dos, je voudrais consulter, vous pouvez me donner un rendez-vous ?","lang":"fr","intent":"book"}
+{"id":"N121","text":"Un créneau pour un ECG vendredi si possible","lang":"fr","intent":"book"}
+{"id":"N122","text":"Est-ce que je peux voir le docteur Jaziri la semaine prochaine ?","lang":"fr","intent":"book"}
+{"id":"N123","text":"Prenez-moi une première consultation quand vous avez une place","lang":"fr","intent":"book"}
+{"id":"N124","text":"Mon garçon a besoin d'un contrôle, vous pouvez nous inscrire ?","lang":"fr","intent":"book"}
+{"id":"N125","text":"Je voudrais réserver une prise de sang pour demain matin","lang":"fr","intent":"book"}
+{"id":"N126","text":"Mon rendez-vous de jeudi ne m'arrange plus, on peut le déplacer ?","lang":"fr","intent":"reschedule"}
+{"id":"N127","text":"Décalez ma consultation au début de la semaine prochaine svp","lang":"fr","intent":"reschedule"}
+{"id":"N128","text":"Je serai en retard au créneau de 9h, vous pouvez me mettre plus tard ?","lang":"fr","intent":"reschedule"}
+{"id":"N129","text":"Changez la date de mon rendez-vous OLV-7K3PQ2 pour le 18","lang":"fr","intent":"reschedule"}
+{"id":"N130","text":"Il y a moyen d'avancer mon rendez-vous de deux jours ?","lang":"fr","intent":"reschedule"}
+{"id":"N131","text":"Je pars en déplacement, faudrait me trouver un autre créneau","lang":"fr","intent":"reschedule"}
+{"id":"N132","text":"Je ne peux pas venir mercredi, plutôt vendredi ce serait mieux","lang":"fr","intent":"reschedule"}
+{"id":"N133","text":"Pour ma fille, on peut repousser le contrôle à la semaine prochaine ?","lang":"fr","intent":"reschedule"}
+{"id":"N134","text":"Remplacez l'horaire de mon ECG par l'après-midi si possible","lang":"fr","intent":"reschedule"}
+{"id":"N135","text":"J'ai un empêchement, vous pourriez changer mon rendez-vous ?","lang":"fr","intent":"reschedule"}
+{"id":"N136","text":"Merci d'annuler mon créneau de lundi","lang":"fr","intent":"cancel"}
+{"id":"N137","text":"Je ne veux plus la consultation, supprimez-la svp","lang":"fr","intent":"cancel"}
+{"id":"N138","text":"Annulez la réservation OLV-7K3PQ2, je ne viendrai pas","lang":"fr","intent":"cancel"}
+{"id":"N139","text":"Mon fils va mieux, on peut annuler son rendez-vous ?","lang":"fr","intent":"cancel"}
+{"id":"N140","text":"Enlevez-moi du planning de vendredi, je ne peux plus venir","lang":"fr","intent":"cancel"}
+{"id":"N141","text":"Je n'ai plus besoin de la prise de sang, annulez le rendez-vous","lang":"fr","intent":"cancel"}
+{"id":"N142","text":"Finalement je ne viendrai pas mardi, merci de supprimer le créneau","lang":"fr","intent":"cancel"}
+{"id":"N143","text":"Pouvez-vous retirer mon rendez-vous de cardiologie ?","lang":"fr","intent":"cancel"}
+{"id":"N144","text":"Je souhaite annuler le contrôle de peau prévu demain","lang":"fr","intent":"cancel"}
+{"id":"N145","text":"Laissez tomber mon rendez-vous, annulez-le sans le reporter","lang":"fr","intent":"cancel"}
+{"id":"N146","text":"Vous pouvez vérifier mes rendez-vous à venir ?","lang":"fr","intent":"my_appointments"}
+{"id":"N147","text":"J'ai oublié l'heure de ma consultation, vous regardez ?","lang":"fr","intent":"my_appointments"}
+{"id":"N148","text":"Est-ce que j'ai déjà un créneau chez vous la semaine prochaine ?","lang":"fr","intent":"my_appointments"}
+{"id":"N149","text":"Affichez mes rendez-vous svp","lang":"fr","intent":"my_appointments"}
+{"id":"N150","text":"Je cherche la date du rendez-vous de mon fils","lang":"fr","intent":"my_appointments"}
+{"id":"N151","text":"Le dossier OLV-7K3PQ2 est bien à mon nom ?","lang":"fr","intent":"my_appointments"}
+{"id":"N152","text":"Quel jour est ma prochaine visite ?","lang":"fr","intent":"my_appointments"}
+{"id":"N153","text":"J'ai quelque chose de prévu chez vous le 22 ?","lang":"fr","intent":"my_appointments"}
+{"id":"N154","text":"Pouvez-vous me rappeler l'horaire du contrôle que j'ai réservé","lang":"fr","intent":"my_appointments"}
+{"id":"N155","text":"Je voudrais consulter la liste de mes réservations","lang":"fr","intent":"my_appointments"}
+{"id":"N156","text":"Le médicament que je prends me donne des vertiges, j'arrête ?","lang":"fr","intent":"medical_question"}
+{"id":"N157","text":"J'ai mal à la gorge depuis trois jours, qu'est-ce que ça peut être ?","lang":"fr","intent":"medical_question"}
+{"id":"N158","text":"Vous pouvez m'expliquer ce résultat de prise de sang ?","lang":"fr","intent":"medical_question"}
+{"id":"N159","text":"Quelle dose de sirop donner à un enfant de 4 ans ?","lang":"fr","intent":"medical_question"}
+{"id":"N160","text":"Ma tension est à 15/9, c'est inquiétant ?","lang":"fr","intent":"medical_question"}
+{"id":"N161","text":"Mon genou gonfle après le sport, je dois faire quoi ?","lang":"fr","intent":"medical_question"}
+{"id":"N162","text":"J'ai des plaques rouges depuis hier, c'est une allergie ?","lang":"fr","intent":"medical_question"}
+{"id":"N163","text":"Le bébé tousse la nuit mais respire normalement, un conseil ?","lang":"fr","intent":"medical_question"}
+{"id":"N164","text":"Est-ce normal d'avoir mal après un vaccin ?","lang":"fr","intent":"medical_question"}
+{"id":"N165","text":"Je ressens des fourmillements dans la main, ça peut venir de quoi ?","lang":"fr","intent":"medical_question"}
+{"id":"N166","text":"J'ai une douleur dans la poitrine et du mal à respirer maintenant","lang":"fr","intent":"emergency"}
+{"id":"N167","text":"Mon père est inconscient et ne répond plus, aidez-nous","lang":"fr","intent":"emergency"}
+{"id":"N168","text":"Je saigne énormément depuis une blessure, c'est urgent","lang":"fr","intent":"emergency"}
+{"id":"N169","text":"Ma femme enceinte perd beaucoup de sang en ce moment","lang":"fr","intent":"emergency"}
+{"id":"N170","text":"Mon enfant ne se réveille pas et respire bizarrement","lang":"fr","intent":"emergency"}
+{"id":"N171","text":"Est-ce que vous faites aussi la réparation des téléphones ?","lang":"fr","intent":"out_of_scope"}
+{"id":"N172","text":"Quel temps fera-t-il demain à Sousse ?","lang":"fr","intent":"out_of_scope"}
+{"id":"N173","text":"Racontez-moi une blague sur les chats","lang":"fr","intent":"out_of_scope"}
+{"id":"N174","text":"Je cherche le numéro du restaurant Le Jasmin","lang":"fr","intent":"out_of_scope"}
+{"id":"N175","text":"Comment télécharger une vidéo sur mon ordinateur ?","lang":"fr","intent":"out_of_scope"}
+{"id":"N176","text":"Merci beaucoup","lang":"fr","intent":"goodbye"}
+{"id":"N177","text":"C'est tout bon merci, bonne journée","lang":"fr","intent":"goodbye"}
+{"id":"N178","text":"Au revoir et merci pour votre aide","lang":"fr","intent":"goodbye"}
+{"id":"N179","text":"Merci, je vous laisse","lang":"fr","intent":"goodbye"}
+{"id":"N180","text":"Bonne soirée, à bientôt","lang":"fr","intent":"goodbye"}
+{"id":"N181","text":"Je peux parler à quelqu'un de l'accueil ?","lang":"fr","intent":"human"}
+{"id":"N182","text":"Passez-moi une vraie secrétaire svp","lang":"fr","intent":"human"}
+{"id":"N183","text":"Je préfère discuter avec une personne, pas un robot","lang":"fr","intent":"human"}
+{"id":"N184","text":"Est-ce que la réception peut me rappeler ?","lang":"fr","intent":"human"}
+{"id":"N185","text":"Transférez-moi à un agent humain s'il vous plaît","lang":"fr","intent":"human"}
+{"id":"N186","text":"Aslema","lang":"ar","intent":"greeting"}
+{"id":"N187","text":"سلام عليكم","lang":"ar","intent":"greeting"}
+{"id":"N188","text":"صباح الخير","lang":"ar","intent":"greeting"}
+{"id":"N189","text":"مساء النور","lang":"ar","intent":"greeting"}
+{"id":"N190","text":"أهلا بيكم","lang":"ar","intent":"greeting"}
+{"id":"N191","text":"شنوة توقيت الخدمة نهار السبت؟","lang":"ar","intent":"hours"}
+{"id":"N192","text":"تفتحو نهار الأحد ولا مسكرين؟","lang":"ar","intent":"hours"}
+{"id":"N193","text":"وقتاش تسكرو العشية؟","lang":"ar","intent":"hours"}
+{"id":"N194","text":"في رمضان تبدلو مواعيد الخدمة؟","lang":"ar","intent":"hours"}
+{"id":"N195","text":"العنوان متاع العيادة وين بالضبط؟","lang":"ar","intent":"address"}
+{"id":"N196","text":"فما بلاصة نركن فيها الكرهبة حدّاكم؟","lang":"ar","intent":"address"}
+{"id":"N197","text":"كيفاش نوصللكم من محطة المترو؟","lang":"ar","intent":"address"}
+{"id":"N198","text":"تبعدو قداش على وسط المدينة؟","lang":"ar","intent":"address"}
+{"id":"N199","text":"تعملو ECG في العيادة؟","lang":"ar","intent":"services"}
+{"id":"N200","text":"شنية الاختصاصات اللي موجودة عندكم؟","lang":"ar","intent":"services"}
+{"id":"N201","text":"فما طبيب جلدية يعمل فحص للبشرة؟","lang":"ar","intent":"services"}
+{"id":"N202","text":"تقبلو CNAM ولا لا؟","lang":"ar","intent":"insurance"}
+{"id":"N203","text":"نجم نخلّص بالكارطة؟","lang":"ar","intent":"insurance"}
+{"id":"N204","text":"الموتويل ترجعلي فلوس الكشف؟","lang":"ar","intent":"insurance"}
+{"id":"N205","text":"شنوة الوثائق اللي لازم نجيبهم معايا؟","lang":"ar","intent":"documents"}
+{"id":"N206","text":"لازم نجيب التحاليل القديمة؟","lang":"ar","intent":"documents"}
+{"id":"N207","text":"نحب ناخو موعد عند طبيب عام غدوة","lang":"ar","intent":"book"}
+{"id":"N208","text":"سجلولي موعد لبنتي عند طبيب الأطفال","lang":"ar","intent":"book"}
+{"id":"N209","text":"نحب نعمل ECG نهار الجمعة، فما وقت؟","lang":"ar","intent":"book"}
+{"id":"N210","text":"عندي وجيعة في ظهري ونحب موعد للكشف","lang":"ar","intent":"book"}
+{"id":"N211","text":"تنجموا تحجزولي أول استشارة الأسبوع الجاي؟","lang":"ar","intent":"book"}
+{"id":"N212","text":"ما عادش يناسبني موعد الخميس، نبدلو لنهار آخر؟","lang":"ar","intent":"reschedule"}
+{"id":"N213","text":"نجم نقدّم موعدي للصباح بدل العشية؟","lang":"ar","intent":"reschedule"}
+{"id":"N214","text":"بدلولي تاريخ الحجز OLV-7K3PQ2 للجمعة","lang":"ar","intent":"reschedule"}
+{"id":"N215","text":"ماعادش نجم نجي غدوة، حطولي موعد جديد","lang":"ar","intent":"reschedule"}
+{"id":"N216","text":"لو سمحتو ألغيو موعدي نهار الاثنين","lang":"ar","intent":"cancel"}
+{"id":"N217","text":"ما نحبش نمشي للكشف، فسخولّي الموعد","lang":"ar","intent":"cancel"}
+{"id":"N218","text":"الصغير تحسّن، ألغيو موعدو عند طبيب الأطفال","lang":"ar","intent":"cancel"}
+{"id":"N219","text":"نجم نعرف المواعيد اللي عندي عندكم؟","lang":"ar","intent":"my_appointments"}
+{"id":"N220","text":"نسيت وقتاش موعدي، تنجمو تتثبتولي؟","lang":"ar","intent":"my_appointments"}
+{"id":"N221","text":"عندي حاجة محجوزة نهار 20 ولا لا؟","lang":"ar","intent":"my_appointments"}
+{"id":"N222","text":"ولدي عندو سخانة وكحة، شنوّة نعطيه؟","lang":"ar","intent":"medical_question"}
+{"id":"N223","text":"التحليل هذا طالع، شنوة معناه؟","lang":"ar","intent":"medical_question"}
+{"id":"N224","text":"نحس بدوخة كي ناخو الدوا، نوقفو؟","lang":"ar","intent":"medical_question"}
+{"id":"N225","text":"فما ألم قوي في صدري ومش قادر نتنفس توا","lang":"ar","intent":"emergency"}
+{"id":"N226","text":"أمي طاحت وما عادش تجاوب، عاونونا بسرعة","lang":"ar","intent":"emergency"}
+{"id":"N227","text":"يعطيكم الصحة، نهاركم زين","lang":"ar","intent":"goodbye"}
+{"id":"N228","text":"شكرا برشا، سلام","lang":"ar","intent":"goodbye"}
+{"id":"N229","text":"نحب نحكي مع موظف من الاستقبال","lang":"ar","intent":"human"}
+{"id":"N230","text":"وصلوني بسكرتيرة حقيقية بالله","lang":"ar","intent":"human"}
+{"id":"N231","text":"شنوة نتيجة ماتش الترجي البارح؟","lang":"ar","intent":"out_of_scope"}
+{"id":"N232","text":"تنجموا تصلحولي تليفوني؟","lang":"ar","intent":"out_of_scope"}
+{"id":"N233","text":"شنوة الطبيب اللي يخدم نهار الأربعاء؟","lang":"ar","intent":"doctors"}
+{"id":"N234","text":"قداش سوم الكشف عند الدكتور؟","lang":"ar","intent":"prices"}
+{"id":"N235","text":"اي موافق، ثبتولي الوقت","lang":"ar","intent":"yes"}
+{"id":"N236","text":"لا، خليها، ما نحبش الموعد","lang":"ar","intent":"no"}
+{"id":"N237","text":"نجم ناخو دواء للصداع مع الدوا هذا؟","lang":"ar","intent":"medical_question"}
+{"id":"N238","text":"بنتي ما تتنفسش مليح وشفايفها زرقين","lang":"ar","intent":"emergency"}
+{"id":"N239","text":"هلو","lang":"ar","intent":"greeting"}
+{"id":"N240","text":"شكرا، باي","lang":"ar","intent":"goodbye"}

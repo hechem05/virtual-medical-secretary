@@ -9,7 +9,7 @@ from datetime import datetime
 
 from app.nlu import entities as ent
 from app.nlu import intent as clf
-from app.nlu import safety, smalltalk
+from app.nlu import rules, safety, smalltalk
 from app.nlu.language import detect
 
 CONFIDENCE_MIN = 0.40          # below this the dialogue asks the patient to rephrase
@@ -56,5 +56,8 @@ def analyze(text: str, fallback_lang: str | None = None, now: datetime | None = 
             conf = pred.ranking[1][1] if len(pred.ranking) > 1 else 0.0
         if conf < CONFIDENCE_MIN:
             intent = "unknown"
+        ruled = rules.override(text, intent)
+        if ruled != intent:
+            intent, conf = ruled, max(conf, 0.9)
     return NLUResult(text=text, lang=lang, safety=level, safety_reason=reason, intent=intent, confidence=conf,
                      ranking=pred.ranking, entities=ent.extract(text, now=now))
