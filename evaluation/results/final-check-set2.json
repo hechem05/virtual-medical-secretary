@@ -1,7 +1,7 @@
 {
   "tag": "final-check-set2",
-  "run_at": "2026-12-13T17:13:55",
-  "commit": "3677175",
+  "run_at": "2026-12-13T17:16:04",
+  "commit": "c0aa506-dirty",
   "data": "heldout2",
   "training_sha": "8772d569e712a8e944d5d76e41e03c95f52f7a973ac8c655cb54f73fcd45887d",
   "intents": {

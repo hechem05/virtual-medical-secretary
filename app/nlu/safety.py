@@ -278,6 +278,7 @@ MEDICAL_STRONG = PhraseSet([
     "side effect", "side effects", "safe to take", "ok to take", "okay to take", "can i stop my", "stop taking",
     "should i stop", "can i mix", "mix with alcohol", "antibiotic", "antibiotics", "how to treat",
     "how do i treat", "how can i treat", "cure for", "remedy", "home remedy", "prescribe me", "is it contagious",
+    "what should i give", "what can i give", "what do i give", "should i give him", "should i give her",
     "will it go away", "is it an infection", "could i be pregnant", "am i pregnant", "explain my result",
     "explain the result", "explain this result", "what happens if i", "is it safe to", "is it safe",
     "anything to apply", "what to apply",
@@ -291,7 +292,8 @@ MEDICAL_STRONG = PhraseSet([
     "quelle dose", "la dose", "combien de comprimes", "combien de mg", "effets secondaires", "effet secondaire",
     "arreter mon traitement", "arreter le traitement", "antibiotique", "antibiotiques", "c est contagieux",
     "est ce contagieux", "ca va passer", "enceinte je peux", "avec mon traitement", "melanger",
-    "m expliquer ce resultat", "m expliquer mon", "expliquer ce resultat", "expliquer mes", "quel soin",
+    "je lui donne quoi", "je lui donne", "qu est ce que je lui donne", "quoi lui donner", "nahtih chnowa",
+    "chnowa na3tih", "chnowa na3tiha", "m expliquer ce resultat", "m expliquer mon", "expliquer ce resultat", "expliquer mes", "quel soin",
     "quoi appliquer", "quelque chose a appliquer", "dois je changer",
     # Tunisian Arabic (script)
     "شنوه ناخو", "شنوا ناخو", "شنيه ناخو", "اشنوه ناخو", "انا دواء", "انهو دواء", "شنوه الدواء", "خطير ولا",

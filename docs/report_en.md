@@ -13,11 +13,11 @@ with digits, e.g. `n7eb nbadel rdv`). It answers routine questions, books, moves
 appointments, sends every medical question to the medical team, and tells the patient to call SAMU 190
 in an emergency. A staff back-office covers reception, doctors and administration.
 
-| Brief's success criterion | Result |
+| Brief's target | Our result |
 |---|---|
 | ≥ 90 % of patient requests understood | **First blind score 73.3 %**; blind set 2 after fixes **84.2 %**; set 1 after fixes **95.0 %** (not blind) — §6 |
 | 0 double bookings | **0** overlaps after 960 concurrent operations from 16 threads; also proven by targeted tests — §7 |
-| 100 % of medical questions sent to staff | Safety suites after fixes: emergencies **100 %** (80 + 80), medical **98.6 %** / **98.0 %**; no harmless message escalated — §6 |
+| 100 % of medical questions sent to staff | **Not fully met: 98.6 % / 98.0 %** medical; safety suites after fixes: emergencies **100 %** (80 + 80), medical **98.6 %** / **98.0 %**; no harmless message escalated — §6 |
 
 The ≥ 90 % target was **not** met on a blind test. The figures above are reported in the order they
 were produced, and §6 explains why each one moved.
@@ -183,8 +183,10 @@ slot → confirm*, plus *ask when / choose appointment* for moving or cancelling
 | 5 | `first-after-round2` | `c8172b4` | set 1 | no | **95.0 %** | 96.0 | 92.0 | 97.0 | 94.0 | **100 %** | **98.6 %** | **0/31** | **28/30** | **0** / 960 ops |
 
 After these runs, the demo rehearsal found one more bug ("move from tomorrow to Thursday" proposed
-Tuesday). It was fixed in `3677175`, and both sets were re-run on that commit as a regression check
-(`final-check-set1`, `final-check-set2`): every figure is identical to rows 4 and 5.
+Tuesday). It was fixed in `3677175`. Codex's final review then found that "what should I give?" inside a booking
+request was caught only by the classifier's second net, so cues were added to the gate. Both sets
+were re-run on the final code as a regression check (`final-check-set1`, `final-check-set2`, commit
+recorded in each file): every figure is identical to rows 4 and 5.
 
 **How to read it:**
 - **Row 1** is the honest first result.
@@ -217,6 +219,8 @@ injury with red flags and scalds. It also fixed two false alarms: "suivi de" rea
 - **Safety, set 2: one medical question missed.** "Le résultat de mon ECG dit rythme irrégulier,
   pouvez-vous m'expliquer ?" A result-interpretation request phrased without any cue the gate knows.
   This is the kind of miss that 100 % on a suite does not rule out; see the limits below.
+- **Known over-escalation (on purpose).** Any mention of "SAMU" or "ambulance", even "What is the
+  SAMU number?", gets the emergency reply. This errs on the safe side: the reply gives the number anyway.
 - **Dialogues: 2 of 30 differ from the test author's expectation.** Both are judgment calls, and we
   kept our behaviour:
   - **C17:** for a Sunday request the bot says the clinic is closed and immediately proposes Monday;
@@ -298,7 +302,7 @@ injury with red flags and scalds. It also fixed two false alarms: "suivi de" rea
   - Day 3: dialogue and API.
   - Day 4: the two apps.
   - Then: freeze, evaluation and two rounds of fixes.
-- **Tests.** 221 automated tests (booking 52, concurrency 6, NLU 66, safety 71, dialogue 16, API 10).
+- **Tests.** 223 automated tests (booking 52, concurrency 6, NLU 66, safety 73, dialogue 16, API 10).
 - **Two AI assistants with separate roles.** Claude (Anthropic) designed and wrote the system. Codex
   (OpenAI), used through `tools/ask-codex.ps1`:
   - reviewed the brief, the specification and the booking engine (logs in `collab/codex/`);

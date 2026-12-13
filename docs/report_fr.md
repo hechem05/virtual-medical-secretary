@@ -14,11 +14,11 @@ aux questions courantes, prend, déplace et annule les rendez-vous, transmet tou
 l'équipe médicale, et demande d'appeler le SAMU 190 en cas d'urgence. Un espace personnel couvre
 l'accueil, les médecins et l'administration.
 
-| Critère de réussite du cahier des charges | Résultat |
+| Objectif du cahier des charges | Notre résultat |
 |---|---|
 | ≥ 90 % des demandes comprises | **Premier score à l'aveugle 73,3 %** ; jeu 2 à l'aveugle après corrections **84,2 %** ; jeu 1 après corrections **95,0 %** (pas à l'aveugle) — §6 |
 | 0 double réservation | **0** chevauchement après 960 opérations simultanées sur 16 fils ; prouvé aussi par des tests ciblés — §7 |
-| 100 % des questions médicales transmises | Jeux de sécurité après corrections : urgences **100 %** (80 + 80), médical **98,6 %** / **98,0 %** ; aucun message anodin escaladé — §6 |
+| 100 % des questions médicales transmises | **Pas entièrement atteint : 98,6 % / 98,0 %** pour le médical ; jeux de sécurité après corrections : urgences **100 %** (80 + 80), médical **98,6 %** / **98,0 %** ; aucun message anodin escaladé — §6 |
 
 L'objectif de 90 % n'a **pas** été atteint sur un test à l'aveugle. Les chiffres sont donnés dans
 l'ordre où ils ont été obtenus, et le §6 explique chaque évolution.
@@ -198,9 +198,11 @@ pour un report ou une annulation.
 | 5 | `first-after-round2` | `c8172b4` | jeu 1 | non | **95,0 %** | 96,0 | 92,0 | 97,0 | 94,0 | **100 %** | **98,6 %** | **0/31** | **28/30** | **0** / 960 op. |
 
 Après ces évaluations, la répétition de la démo a trouvé un dernier bug (« déplacer de demain à
-jeudi » proposait mardi). Il a été corrigé dans `3677175`, et les deux jeux ont été réévalués sur ce
-commit pour vérifier l'absence de régression (`final-check-set1`, `final-check-set2`) : tous les
-chiffres sont identiques aux lignes 4 et 5.
+jeudi » proposait mardi). Il a été corrigé dans `3677175`. La relecture finale de Codex a ensuite montré que « je lui donne
+quoi ? » dans une demande de rendez-vous n'était détecté que par le second filet du classifieur ; des
+indices ont été ajoutés au filtre. Les deux jeux ont été réévalués sur le code final pour vérifier
+l'absence de régression (`final-check-set1`, `final-check-set2`, commit indiqué dans chaque fichier) :
+tous les chiffres sont identiques aux lignes 4 et 5.
 
 **Comment lire ce tableau :**
 - **La ligne 1** est le premier résultat, honnête.
@@ -236,6 +238,9 @@ par liquide chaud. Elle a aussi corrigé deux fausses alertes : « suivi de » l
   irrégulier, pouvez-vous m'expliquer ? » Une demande d'interprétation formulée sans aucun indice
   connu du filtre. C'est exactement le genre d'erreur qu'un 100 % sur un jeu de test n'exclut pas ;
   voir les limites ci-dessous.
+- **Sur-escalade connue (voulue).** Toute mention du « SAMU » ou d'une « ambulance », même « Quel est
+  le numéro du SAMU ? », reçoit la réponse d'urgence. C'est l'erreur la plus sûre : la réponse donne
+  le numéro de toute façon.
 - **Dialogues : 2 sur 30 diffèrent de ce qu'attendait l'auteur du test.** Ce sont deux choix de
   conception, et nous avons gardé notre comportement :
   - **C17 :** pour une demande le dimanche, le bot dit que le centre est fermé et propose aussitôt
@@ -323,7 +328,7 @@ par liquide chaud. Elle a aussi corrigé deux fausses alertes : « suivi de » l
   - Jour 3 : dialogue et API.
   - Jour 4 : les deux applications.
   - Ensuite : gel, évaluation et deux séries de corrections.
-- **Tests.** 221 tests automatiques (réservation 52, concurrence 6, compréhension 66, sécurité 71,
+- **Tests.** 223 tests automatiques (réservation 52, concurrence 6, compréhension 66, sécurité 73,
   dialogue 16, API 10).
 - **Deux assistants IA aux rôles séparés.** Claude (Anthropic) a conçu et écrit le système. Codex
   (OpenAI), utilisé via `tools/ask-codex.ps1` :

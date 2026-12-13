@@ -68,7 +68,7 @@ Stop with `Ctrl+C`.
 ## Tests and evaluation
 
 ```powershell
-python -m pytest -q                                   # 221 tests
+python -m pytest -q                                   # 223 tests
 python -m evaluation.run --tag mytest --data heldout  # held-out set 1 + 30 dialogues + concurrency
 python -m evaluation.run --tag mytest2 --data heldout2 --skip-concurrency
 ```

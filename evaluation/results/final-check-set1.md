@@ -1,6 +1,6 @@
 # Evaluation — final-check-set1 (data/heldout)
 
-Run 2026-12-13T17:14:01 · code `3677175` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
+Run 2026-12-13T17:16:11 · code `c0aa506-dirty` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
 
 | Measure | Result | Target |
 |---|---|---|
@@ -112,15 +112,15 @@ By language: {'ar': '5/5', 'arabizi': '4/5', 'en': '9/10', 'fr': '10/10'}
 {
   "threads": 16,
   "operations": 960,
-  "seconds": 2.0,
+  "seconds": 5.1,
   "stuck_threads": 0,
   "results": {
-    "refused_closed": 493,
-    "cancel_ok": 150,
-    "refused_slot_taken": 231,
-    "book_ok": 62,
-    "move_ok": 22,
-    "refused_not_upcoming": 2
+    "refused_closed": 484,
+    "cancel_ok": 149,
+    "refused_slot_taken": 237,
+    "book_ok": 58,
+    "move_ok": 29,
+    "refused_not_upcoming": 3
   },
   "overlaps": 0
 }

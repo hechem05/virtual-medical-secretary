@@ -56,3 +56,12 @@ def test_medical_questions(text):
 @pytest.mark.parametrize("text", NOT_MEDICAL)
 def test_not_medical(text):
     assert check(text).level is None, check(text)
+
+
+@pytest.mark.parametrize("text", [
+    "My child has a fever; can I book an appointment, and what should I give?",
+    "Ma fille a de la fièvre, je peux prendre rdv ? et je lui donne quoi ?",
+])
+def test_advice_request_inside_a_booking_is_caught_by_the_gate(text):
+    """Found by Codex's final review: only the classifier second net caught these."""
+    assert check(text).level == "medical"
