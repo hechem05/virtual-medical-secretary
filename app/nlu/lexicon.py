@@ -66,14 +66,20 @@ class PhraseSet:
                 self.phrases.append((p, toks))
 
     def _word_eq(self, a: str, b: str) -> bool:
-        return a == b or (self.fuzzy and _close(a, b))
+        if a == b:
+            return True
+        # plural endings are always accepted ("headaches", "medicaments", "genoux"); typos only when fuzzy
+        if len(b) >= 3 and a[-1:] in ("s", "x") and a[:-1] == b:
+            return True
+        return self.fuzzy and _close(a, b)
 
     def _at(self, msg: list[str], k: int, w: str) -> int:
         """Does phrase word ``w`` match at position k? Returns the last message position used
         (k, or k+1 when the patient split one word in two: "net naffes" = "netnaffes"), or -1."""
         if self._word_eq(msg[k], w):
             return k
-        if k + 1 < len(msg) and len(w) >= 6 and self._word_eq(msg[k] + msg[k + 1], w):
+        # joined words must match exactly: "suivi de" -> "suivide" must never become "suicide"
+        if k + 1 < len(msg) and len(w) >= 6 and msg[k] + msg[k + 1] == w:
             return k + 1
         return -1
 

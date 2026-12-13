@@ -205,7 +205,7 @@ def eval_conversations() -> dict:
     convs = json.loads((HELD / "conversations.json").read_text(encoding="utf-8"))
     results, turn_ok, turn_n = [], 0, 0
     by_lang = defaultdict(lambda: [0, 0])
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         for c in convs:
             with clock.frozen(NOW):
                 db, user = _fresh_db(Path(tmp), c["id"])
@@ -237,7 +237,7 @@ def eval_conversations() -> dict:
 # ====================================================================== 4. concurrency
 def eval_concurrency(threads: int = 16, ops: int = 60) -> dict:
     from app.db.demo import build
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         db = Database(f"sqlite:///{(Path(tmp) / 'stress.db').as_posix()}")
         set_db(db)
         clock.freeze(NOW)

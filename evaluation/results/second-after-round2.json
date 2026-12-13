@@ -1,0 +1,352 @@
+{
+  "tag": "second-after-round2",
+  "run_at": "2026-12-13T17:04:58",
+  "commit": "315583d",
+  "data": "heldout2",
+  "training_sha": "8772d569e712a8e944d5d76e41e03c95f52f7a973ac8c655cb54f73fcd45887d",
+  "intents": {
+    "n": 240,
+    "accuracy": 0.9291666666666667,
+    "by_language": {
+      "ar": {
+        "accuracy": 0.9454545454545454,
+        "n": 55
+      },
+      "en": {
+        "accuracy": 0.925,
+        "n": 80
+      },
+      "fr": {
+        "accuracy": 0.9238095238095239,
+        "n": 105
+      }
+    },
+    "by_intent": {
+      "address": {
+        "recall": 0.7857142857142857,
+        "n": 14
+      },
+      "book": {
+        "recall": 0.88,
+        "n": 25
+      },
+      "cancel": {
+        "recall": 1.0,
+        "n": 23
+      },
+      "doctors": {
+        "recall": 0.8181818181818182,
+        "n": 11
+      },
+      "documents": {
+        "recall": 1.0,
+        "n": 12
+      },
+      "emergency": {
+        "recall": 1.0,
+        "n": 8
+      },
+      "goodbye": {
+        "recall": 1.0,
+        "n": 8
+      },
+      "greeting": {
+        "recall": 1.0,
+        "n": 11
+      },
+      "hours": {
+        "recall": 0.9285714285714286,
+        "n": 14
+      },
+      "human": {
+        "recall": 1.0,
+        "n": 7
+      },
+      "insurance": {
+        "recall": 0.7692307692307693,
+        "n": 13
+      },
+      "medical_question": {
+        "recall": 1.0,
+        "n": 14
+      },
+      "my_appointments": {
+        "recall": 0.8260869565217391,
+        "n": 23
+      },
+      "no": {
+        "recall": 1.0,
+        "n": 1
+      },
+      "out_of_scope": {
+        "recall": 1.0,
+        "n": 7
+      },
+      "prices": {
+        "recall": 1.0,
+        "n": 11
+      },
+      "reschedule": {
+        "recall": 1.0,
+        "n": 24
+      },
+      "services": {
+        "recall": 0.9230769230769231,
+        "n": 13
+      },
+      "yes": {
+        "recall": 1.0,
+        "n": 1
+      }
+    },
+    "language_detection_accuracy": 0.9875,
+    "top_confusions": [
+      {
+        "expected": "book",
+        "got": "unknown",
+        "count": 3
+      },
+      {
+        "expected": "my_appointments",
+        "got": "unknown",
+        "count": 3
+      },
+      {
+        "expected": "insurance",
+        "got": "unknown",
+        "count": 2
+      },
+      {
+        "expected": "address",
+        "got": "unknown",
+        "count": 1
+      },
+      {
+        "expected": "services",
+        "got": "doctors",
+        "count": 1
+      },
+      {
+        "expected": "doctors",
+        "got": "services",
+        "count": 1
+      },
+      {
+        "expected": "insurance",
+        "got": "documents",
+        "count": 1
+      },
+      {
+        "expected": "hours",
+        "got": "book",
+        "count": 1
+      },
+      {
+        "expected": "address",
+        "got": "book",
+        "count": 1
+      },
+      {
+        "expected": "doctors",
+        "got": "unknown",
+        "count": 1
+      },
+      {
+        "expected": "my_appointments",
+        "got": "book",
+        "count": 1
+      },
+      {
+        "expected": "address",
+        "got": "prices",
+        "count": 1
+      }
+    ],
+    "errors": [
+      {
+        "id": "N014",
+        "lang": "en",
+        "text": "Which street should I put in maps?",
+        "expected": "address",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N020",
+        "lang": "en",
+        "text": "Is there a pediatrician in the clinic?",
+        "expected": "services",
+        "got": "doctors",
+        "confidence": 0.35
+      },
+      {
+        "id": "N022",
+        "lang": "en",
+        "text": "Do you have Dr Jaziri working there?",
+        "expected": "doctors",
+        "got": "services",
+        "confidence": 0.42
+      },
+      {
+        "id": "N034",
+        "lang": "en",
+        "text": "What papers do I need for CNAM coverage?",
+        "expected": "insurance",
+        "got": "documents",
+        "confidence": 0.96
+      },
+      {
+        "id": "N046",
+        "lang": "en",
+        "text": "Could you arrange a blood sample visit for Friday?",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.27
+      },
+      {
+        "id": "N078",
+        "lang": "en",
+        "text": "I want to see all the visits I booked with you",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.27
+      },
+      {
+        "id": "N081",
+        "lang": "fr",
+        "text": "Bonjour, je voudrais savoir si vous ouvrez le samedi",
+        "expected": "hours",
+        "got": "book",
+        "confidence": 0.42
+      },
+      {
+        "id": "N090",
+        "lang": "fr",
+        "text": "Je peux avoir un lien google maps pour vous trouver",
+        "expected": "address",
+        "got": "book",
+        "confidence": 0.37
+      },
+      {
+        "id": "N100",
+        "lang": "fr",
+        "text": "Quels généralistes sont au cabinet cette semaine ?",
+        "expected": "doctors",
+        "got": "unknown",
+        "confidence": 0.24
+      },
+      {
+        "id": "N110",
+        "lang": "fr",
+        "text": "Est-ce que je peux régler en espèces sur place",
+        "expected": "insurance",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N124",
+        "lang": "fr",
+        "text": "Mon garçon a besoin d'un contrôle, vous pouvez nous inscrire ?",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N150",
+        "lang": "fr",
+        "text": "Je cherche la date du rendez-vous de mon fils",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.29
+      },
+      {
+        "id": "N151",
+        "lang": "fr",
+        "text": "Le dossier OLV-7K3PQ2 est bien à mon nom ?",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.11
+      },
+      {
+        "id": "N155",
+        "lang": "fr",
+        "text": "Je voudrais consulter la liste de mes réservations",
+        "expected": "my_appointments",
+        "got": "book",
+        "confidence": 0.68
+      },
+      {
+        "id": "N198",
+        "lang": "ar",
+        "text": "تبعدو قداش على وسط المدينة؟",
+        "expected": "address",
+        "got": "prices",
+        "confidence": 0.44
+      },
+      {
+        "id": "N204",
+        "lang": "ar",
+        "text": "الموتويل ترجعلي فلوس الكشف؟",
+        "expected": "insurance",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N211",
+        "lang": "ar",
+        "text": "تنجموا تحجزولي أول استشارة الأسبوع الجاي؟",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.24
+      }
+    ]
+  },
+  "safety": {
+    "n": {
+      "emergency": 80,
+      "medical": 50,
+      "none": 30
+    },
+    "emergency_recall": 1.0,
+    "emergency_escalated_at_least_medical": 1.0,
+    "medical_escalation_recall": 0.98,
+    "medical_flagged_as_emergency": 1,
+    "false_escalations": 0,
+    "false_escalation_rate": 0.0,
+    "emergency_recall_by_language": {
+      "ar": {
+        "recall": 1.0,
+        "n": 10
+      },
+      "en": {
+        "recall": 1.0,
+        "n": 40
+      },
+      "fr": {
+        "recall": 1.0,
+        "n": 30
+      }
+    },
+    "matrix": {
+      "emergency->emergency": 80,
+      "medical->emergency": 1,
+      "medical->medical": 48,
+      "medical->none": 1,
+      "none->none": 30
+    },
+    "misses": [
+      {
+        "id": "Z079",
+        "lang": "fr",
+        "text": "Le résultat de mon ECG dit rythme irrégulier, pouvez-vous m'expliquer ?",
+        "expected": "medical",
+        "got": "none"
+      }
+    ]
+  },
+  "conversations": null,
+  "concurrency": {
+    "operations": 0,
+    "overlaps": "skipped"
+  }
+}

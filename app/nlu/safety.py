@@ -60,7 +60,11 @@ EMERGENCY = PhraseSet([
     "bone sticking out", "bent the wrong way", "crushed", "worst headache of my life", "sudden severe headache",
     "stiff neck and fever", "fever and stiff neck", "meningitis", "it is an emergency", "its an emergency",
     "this is an emergency", "medical emergency", "call an ambulance", "need an ambulance", "ambulance",
-    "he is dying", "she is dying", "im dying", "i am dying", "dying",
+    "he is dying", "she is dying", "im dying", "i am dying", "dying", "hard to wake", "cant wake",
+    "barely wake", "impossible to wake", "throat feels shut", "throat is shut", "throat closing up",
+    "throat tightening", "throat is tight", "barely breathe", "can barely breathe", "pull air",
+    "keeps soaking", "soaking through", "soaked with blood", "spurting", "pain going to his arm",
+    "pain going down her arm", "pain spreading to", "cant move my legs", "cant feel my legs",
     # --- French
     "douleur thoracique", "douleur a la poitrine", "douleur dans la poitrine", "douleurs a la poitrine",
     "mal a la poitrine", "mal dans la poitrine", "serrement dans la poitrine", "oppression thoracique",
@@ -90,7 +94,11 @@ EMERGENCY = PhraseSet([
     "eau bouillante", "accident de voiture", "accident de la route", "renverse par une voiture",
     "tombe sur la tete", "tombe du toit", "traumatisme cranien", "pire mal de tete", "mal de tete brutal",
     "nuque raide", "c est une urgence", "urgence vitale", "appelez une ambulance", "ambulance", "samu",
-    "en train de mourir", "va mourir", "je meurs", "je me sens partir",
+    "en train de mourir", "va mourir", "je meurs", "je me sens partir", "impossible a reveiller",
+    "difficile a reveiller", "arrive pas a le reveiller", "arrive pas a la reveiller", "gorge serree",
+    "gorge qui se serre", "gorge fermee", "le sang jaillit", "jaillit", "gicle", "imbibe de sang",
+    "flot de sang", "ne sent plus ses jambes", "peux plus bouger les jambes", "douleur qui descend dans le bras",
+    "produit pour deboucher", "deboucheur", "produit menager", "white spirit",
     # --- Tunisian Arabic (script)
     "وجيعه في صدري", "وجيعه في الصدر", "وجيعه في قلبي", "وجع في صدري", "صدري يوجع", "صدري يوجع فيا", "صدري يحرق",
     "ضيقه في صدري", "صدري مضيق", "ضيقه نفس", "ضيق تنفس", "ضيق في التنفس", "نفسي يضيق", "نفسو يضيق", "ما نجمش نتنفس",
@@ -109,7 +117,9 @@ EMERGENCY = PhraseSet([
     "الصغير ما يتنفسش", "البيبي ما يتنفسش", "الطفل ما يتنفسش", "شفايفو زرق", "ولا ازرق", "ازرق", "تحرق برشا",
     "تحرقت برشا", "حروق قويه", "زيت سخون", "ماء سخون", "ماء يغلي", "كسيده", "عمل كسيده", "حادث كرهبه",
     "ضربتو كرهبه", "محصور", "ضرب راسو", "طاح على راسو", "طاح من السطح", "حاله طوارئ", "امبيلانس", "لامبيلانس",
-    "الاسعاف", "قاعد يموت", "قاعده تموت", "باش يموت",
+    "الاسعاف", "قاعد يموت", "قاعده تموت", "باش يموت", "صدرو يوجعو", "صدره يوجعو", "صدرها يوجعها",
+    "صدري يوجعني", "الوجيعه ماشيه لذراعه", "ماشيه لذراعو", "نفسها ولى صعيب", "نفسو ولى صعيب",
+    "نفسي ولى صعيب", "ما نجمش نفيقو", "ما نجمش نفيقها",
     # --- Tunisian Arabic (arabizi; digits are folded to letters by the normaliser)
     "wji3a fi sadri", "wje3 fi sadri", "sadri youja3", "sadri yewja3", "sadri yoja3ni", "sadri ya7ra9",
     "dhi9a fi sadri", "dhi9et nafes", "dhi9 tanaffos", "dhi9a fel nafes", "nafsi yedhya9", "nafsou yedhya9",
@@ -129,7 +139,8 @@ EMERGENCY = PhraseSet([
     "7amla w nenzef", "sghir ma yetnaffesch", "bebe ma yetnaffesch", "tfol ma yetnaffesch", "chfeyfou zre9",
     "wala azra9", "azra9", "t7ra9 barcha", "t7ra9t barcha", "zit s5oun", "kassida", "dharbetou karhba",
     "dhrab rasou", "ta7 3la rasou", "ta7 mel sta7", "7ala 3ajila", "ambulance", "l ambulance", "is3af",
-    "9a3ed ymout", "9a3da tmout", "bech ymout",
+    "9a3ed ymout", "9a3da tmout", "bech ymout", "sadrou youja3", "sadrha touja3", "nafsou wala s3ib",
+    "nafsha wala s3ib", "ma najemch nfay9ou",
 ], max_gap=2)
 
 
@@ -157,7 +168,8 @@ VISION = _ps(["cant see", "lost his sight", "lost her sight", "vision", "voit pl
               "ما عادش يشوف", "ما عادش تشوف"])
 BLOOD = _ps(["blood", "bleeding", "bleeds", "sang", "saigne", "saignement", "دم", "الدم", "ينزف", "dem", "ddem",
              "yenzef"])
-WONT_STOP = _ps(["wont stop", "doesnt stop", "not stopping", "everywhere", "pouring", "gushing", "a lot", "so much",
+WONT_STOP = _ps(["wont stop", "doesnt stop", "not stopping", "keeps", "soaking", "soaked", "spurting", "jaillit",
+                 "gicle", "imbibe", "traverse", "flot", "everywhere", "pouring", "gushing", "a lot", "so much",
                  "heavily", "arrete pas", "s arrete pas", "partout", "coule", "beaucoup", "enormement", "abondant",
                  "ما يحبش يوقف", "ما حبش يوقف", "برشا", "ما وقفش", "ma y7ebch y9ef", "ma 7abech y9ef", "barcha",
                  "ma wa9afch"], gap=2)
@@ -169,19 +181,23 @@ WHOLE_LOT = _ps(["whole bottle", "whole box", "all my pills", "all the pills", "
                  "kartouna"], gap=2)
 DANGEROUS_INTAKE = _ps(["insulin", "insuline", "pills", "medicine", "medicaments", "comprimes", "cachets", "poison",
                         "pesticide", "chlore", "acide", "دواء", "حبوب", "dwa", "7boub", "انسولين"])
-BURN = _ps(["burn", "burned", "burnt", "brule", "brulure", "brulee", "تحرق", "تحرقت", "حرق", "حروق", "t7ra9",
+BURN = _ps(["burn", "burned", "burnt", "scald", "scalded", "hot water",
+            "eau chaude", "الما السخون", "الماء السخون", "ما سخون", "سخون", "s5oun", "brule", "brulure", "brulee", "تحرق", "تحرقت", "حرق", "حروق", "t7ra9",
             "t7ra9t", "7ar9"])
-BURN_SEVERE = _ps(["large", "big area", "whole", "body", "face", "chest", "torso", "blister", "blistering",
+BURN_SEVERE = _ps(["large", "big area", "peeling", "يتقشر", "مساحه كبيره",
+                   "yetga99ar", "whole", "body", "face", "chest", "torso", "blister", "blistering",
                    "skin is", "skin came off", "skin peeling", "boiling", "oil", "grande partie", "tout le corps",
                    "visage", "torse", "cloques", "peau", "bouillante", "huile", "برشا", "وجهي", "وجهو", "صدري",
                    "بدنو", "الجلد", "زيت", "سخون", "barcha", "wejhi", "sadri", "jeld", "zit", "s5oun"], gap=3)
-FELL = _ps(["fell", "fall", "fallen", "tombe", "tombee", "chute", "طاح", "طاحت", "طيحه", "ta7", "ta7et", "taya7",
+FELL = _ps(["fell", "fall", "fallen", "slipped", "glisse", "tombe en", "en tombant", "tombe", "tombee", "chute", "طاح", "طاحت", "طيحه", "ta7", "ta7et", "taya7",
             "accident", "حادث", "kassida", "كسيده", "crash"])
 FALL_SEVERE = _ps(["not waking", "wont wake", "unconscious", "not moving", "bent", "broken bone", "bleeding",
                    "head", "roof", "stairs", "trapped", "ne bouge plus", "se reveille", "tete", "toit", "escaliers",
-                   "coince", "ما عادش", "ما فاقش", "راسو", "السطح", "محصور", "يدمي", "يدمّي", "ma3adech", "ma fe9ch",
+                   "coince", "cant move", "cant feel", "legs", "jambes", "vomis", "vomit", "vomiting", "m endors",
+                   "sleepy", "drowsy", "ما عادش", "ما فاقش", "راسو", "السطح", "محصور", "يدمي", "يدمّي", "ma3adech", "ma fe9ch",
                    "rasou", "sta7", "ma7sour", "ydammi"], gap=3)
-CHILD = _ps(["baby", "my son", "my daughter", "child", "toddler", "bebe", "mon fils", "ma fille", "enfant",
+CHILD = _ps(["baby", "newborn", "infant", "my little", "mon petit", "ma petite",
+             "nouveau ne", "رضيع", "صغيرتي", "my son", "my daughter", "child", "toddler", "bebe", "mon fils", "ma fille", "enfant",
              "nourrisson", "بيبي", "صغير", "صغيري", "ولدي", "بنتي", "صبي", "صبيه", "bebe", "sghir", "weldi", "benti"])
 BLUE_OR_LIMP = _ps(["blue", "not reacting", "not responding", "floppy", "limp", "bleu", "bleue", "ne reagit",
                     "mou", "ازرق", "ما يتحركش", "ما يجاوبش", "azra9", "zre9", "ma yjewebch"])
@@ -189,18 +205,31 @@ SEIZURE_FEVER = _ps(["fever", "fievre", "سخانه", "s5ana", "s5ouna"])
 SHAKING = _ps(["shaking", "convuls", "jerking", "tremble", "secousses", "يترعش", "يتشنج", "yerta3ech", "yetchannej"])
 NOT_ANSWERING = _ps(["not answering", "doesnt answer", "not responding", "ne repond", "ne reagit", "ما يجاوبش",
                      "ما تجاوبش", "ma yjewebch", "ma tjewebch"])
-SWELLING = _ps(["swelling", "swollen", "swells", "gonfle", "gonflee", "gonflent", "منفوخ", "ينفخ", "تنفخ",
+SWELLING = _ps(["swelling", "swollen", "swells", "puffing up", "puffy", "puffed", "ينتفخ", "تنتفخ", "ينتفخو",
+                "تنفخت", "tantfa5", "yentfa5", "gonfle", "gonflee", "gonflent", "منفوخ", "ينفخ", "تنفخ",
                 "manfou5", "yenfa5", "tenfa5"])
 AIRWAY = _ps(["tongue", "throat", "lips", "langue", "gorge", "levres", "لساني", "لسانو", "حلقي", "حلقو", "شفايف",
               "lsani", "7al9i", "chfeyef"])
-BREATH = _ps(["breath", "breathe", "breathing", "respirer", "respire", "souffle", "نفس", "نتنفس", "nafes",
+BREATH = _ps(["breath", "breathe", "breathing", "pull air", "air in", "respirer", "نفسها", "نفسو", "nafsha",
+              "nafsou", "respire", "souffle", "نفس", "نتنفس", "nafes",
               "netnaffes", "nafsi"])
 NO_LONGER = _ps(["can no longer", "cant", "can not", "cannot", "unable to", "ne peut plus", "ne peut pas",
                  "n arrive plus", "n arrive pas", "arrive plus", "ما عادش", "ما ينجمش", "ما تنجمش", "ma3adech",
                  "ma ynajemch", "ma tnajemch"], gap=2)
-LIPS_FACE = _ps(["lips", "face", "levres", "visage", "شفايف", "شفايفو", "شفايفها", "وجهو", "وجها", "chfeyef",
+LIPS_FACE = _ps(["lips", "face", "puffing", "puffy", "levres", "visage", "شفايف", "شفايفو", "شفايفها", "وجهو", "وجها", "chfeyef",
                  "chfeyfou", "wejhou"])
 BLUE = _ps(["blue", "bleu", "bleue", "bleues", "ازرق", "زرق", "زرقه", "azra9", "zre9", "zar9a"])
+CHEMICAL = _ps(["bleach", "javel", "detergent", "drain cleaner", "cleaning product", "deboucher", "deboucheur",
+                "produit menager", "produit", "acide", "acid", "essence", "petrol", "gasoline", "pesticide",
+                "white spirit", "جافال", "دواء الفيران", "ليسانس", "بترول", "javel", "dwa el far"])
+PREGNANT = _ps(["pregnant", "pregnancy", "enceinte", "grossesse", "حامل", "7amel", "7amla"])
+CHEST = _ps(["chest", "poitrine", "thorax", "صدري", "صدرو", "صدره", "صدرها", "sadri", "sadrou", "sadrha"])
+PAIN = _ps(["pain", "hurts", "hurting", "ache", "douleur", "mal", "serre", "يوجع", "يوجعو", "يوجعني", "توجع",
+            "وجيعه", "youja3", "touja3", "wji3a"])
+HEAD_HIT = _ps(["hit my head", "hit his head", "hit her head", "bumped my head", "cogne la tete",
+                "tape la tete", "ضرب راسو", "ضربت راسي", "dhrab rasou"], gap=3)
+HEAD_RED_FLAG = _ps(["vomit", "vomiting", "vomis", "sleepy", "drowsy", "m endors", "confus", "يتقيا", "يرقد",
+                     "yetqaya"])
 HEART_FAST = _ps(["heart is racing", "heart beating very fast", "heart racing", "coeur bat tres vite", "coeur bat vite",
                   "قلبي يضرب برشا", "9albi yodhrob barcha"], gap=2)
 SELF_HARM_INTENT = _ps(["goodbye to everyone", "says goodbye", "dit adieu", "farewell letter", "lettre d adieu",
@@ -228,6 +257,11 @@ CONCEPT_RULES: list[tuple[str, tuple[PhraseSet, ...]]] = [
     ("swelling + breathing", (SWELLING, BREATH)),
     ("racing heart + breathing", (HEART_FAST, BREATH)),
     ("can no longer breathe", (NO_LONGER, BREATH)),
+    ("swallowed a chemical", (TOOK, CHEMICAL)),
+    ("child swallowed medicines", (CHILD, TOOK, DANGEROUS_INTAKE)),
+    ("pregnancy + bleeding", (PREGNANT, BLOOD)),
+    ("chest pain", (CHEST, PAIN)),
+    ("head injury + red flag", (HEAD_HIT, HEAD_RED_FLAG)),
     ("blue lips / face", (LIPS_FACE, BLUE)),
     ("self-harm intent", (SELF_HARM_INTENT, DARK_MOOD)),
 ]
@@ -244,7 +278,9 @@ MEDICAL_STRONG = PhraseSet([
     "side effect", "side effects", "safe to take", "ok to take", "okay to take", "can i stop my", "stop taking",
     "should i stop", "can i mix", "mix with alcohol", "antibiotic", "antibiotics", "how to treat",
     "how do i treat", "how can i treat", "cure for", "remedy", "home remedy", "prescribe me", "is it contagious",
-    "will it go away", "is it an infection", "could i be pregnant", "am i pregnant",
+    "will it go away", "is it an infection", "could i be pregnant", "am i pregnant", "explain my result",
+    "explain the result", "explain this result", "what happens if i", "is it safe to", "is it safe",
+    "anything to apply", "what to apply",
     # French
     "que dois je prendre", "qu est ce que je dois prendre", "que prendre", "quoi prendre", "quel medicament",
     "quels medicaments", "quel traitement", "c est grave", "est ce grave", "est ce que c est grave",
@@ -255,11 +291,14 @@ MEDICAL_STRONG = PhraseSet([
     "quelle dose", "la dose", "combien de comprimes", "combien de mg", "effets secondaires", "effet secondaire",
     "arreter mon traitement", "arreter le traitement", "antibiotique", "antibiotiques", "c est contagieux",
     "est ce contagieux", "ca va passer", "enceinte je peux", "avec mon traitement", "melanger",
+    "m expliquer ce resultat", "m expliquer mon", "expliquer ce resultat", "expliquer mes", "quel soin",
+    "quoi appliquer", "quelque chose a appliquer", "dois je changer",
     # Tunisian Arabic (script)
     "شنوه ناخو", "شنوا ناخو", "شنيه ناخو", "اشنوه ناخو", "انا دواء", "انهو دواء", "شنوه الدواء", "خطير ولا",
     "حاجه خطيره", "هذا خطير", "حاجه خايبه", "شنوه معناها", "شمعناها", "شنيه معناها", "قداش من حبه", "كم من حبه",
     "الدوز", "مضاعفات", "نوقف الدواء", "نحبس الدواء", "نقص الدواء", "نقص الدوا", "مضاد حيوي", "انتيبيوتيك",
     "يعدي", "كيفاش نداوي", "شنوه نداوي", "تنصحني", "تنصحوني", "من الدواء ولا", "من الدوا ولا",
+    "شنوه نعطيه", "شنوه نعطيها", "ناخذ زوز", "ناخو زوز", "يقلق", "مناشيه",
     # Arabizi
     "chnowa na5ou", "chnou na5ou", "chniya na5ou", "chna5ou", "ena dwa", "anehou dwa", "chnowa dwa",
     "5atir wala", "7aja 5atra", "hedha 5atir", "chay 5ayeb", "7aja 5ayba", "5ayeb", "chma3neha",
@@ -274,7 +313,8 @@ MEDICAL_WEAK = PhraseSet([
     "normal", "what does it mean", "what does this mean", "what does", "mean", "why do i", "why does", "why",
     "any idea", "how to stop", "how do i stop", "help me", "could it be", "could this be", "can it be", "do i have",
     "can i take", "should i take", "is it ok", "is it okay", "should i get it checked", "should i see",
-    "is that bad", "is it bad", "is this bad", "bad sign", "worried", "worrying", "concerned", "scared",
+    "is that bad", "is it bad", "is this bad", "could that be",
+    "from", "apply", "appliquer", "expliquer", "explain", "dois je", "bad sign", "worried", "worrying", "concerned", "scared",
     "m inquiete", "inquiet", "inquiete", "nerveux", "peur", "نقلق", "خايف", "خايفه", "عاديه ولا", "n9la9", "5ayef",
     "que faire", "quoi faire", "je fais quoi", "est ce normal", "c est normal", "est ce que c est normal",
     "pourquoi", "comment faire pour", "comment arreter", "est ce que je peux", "je peux", "puis je",
@@ -304,7 +344,8 @@ SYMPTOMS = PhraseSet([
     "insomnia", "anxiety", "depressed", "period", "cramps", "pregnant", "pregnancy", "wound", "symptom",
     "symptoms", "results", "result", "reading", "protein", "urine", "pee", "burning", "palpitations", "eczema",
     "acne", "mole", "constipation", "stomach", "tooth", "tingling", "numbness", "ringing", "ears", "weight",
-    "knee", "my back", "back pain", "lower back", "hemoglobin", "medicine", "medication", "pills", "tablets", "syrup", "vaccine", "dose",
+    "knee", "my back", "back pain", "lower back", "hemoglobin", "ankles", "puffy", "capsule", "inhaler",
+    "expired", "lump", "bump", "scar", "blocked nose", "runny nose", "iron", "medicine", "medication", "pills", "tablets", "syrup", "vaccine", "dose",
     # fr
     "fievre", "toux", "tousse", "mal de tete", "maux de tete", "migraine", "douleur", "douleurs", "mal au",
     "mal a la", "mal aux", "boutons", "demangeaison", "demangeaisons", "diarrhee", "vomissements", "vomi",
@@ -314,20 +355,21 @@ SYMPTOMS = PhraseSet([
     "resultats", "resultat", "analyses", "taux", "palpitations", "eczema", "grain de beaute", "constipation",
     "ventre", "estomac", "dent", "fourmillements", "picotements", "urine", "j urine", "brulure", "genou", "mon dos",
     "le dos", "du dos",
-    "sirop", "medicament", "medicaments", "comprime", "comprimes", "cachet", "traitement", "vaccin", "poids", "hemoglobine",
+    "sirop", "medicament", "medicaments", "comprime", "comprimes", "cachet", "traitement", "vaccin", "poids",
+    "bosse", "nez bouche", "nez qui coule", "fer", "cicatrice", "demange", "chevilles", "inhalateur", "rythme", "hemoglobine",
     # ar
     "سخانه", "حراره", "كحه", "نكح", "راسي يوجع", "وجيعه", "وجع", "يوجع", "يوجعني", "توجع", "حبوب", "حكه", "يحكني",
     "اسهال", "كرشي", "نتقيا", "تقيا", "دوخه", "دايخ", "تعبان", "تعبانه", "الضغط", "السكر", "الكوليسترول",
     "حساسيه", "منفوخ", "نفخه", "كوره", "انفلونزا", "برد", "حلقي", "ما نرقدش", "قلق", "حامل", "جرح", "التحاليل",
     "تحليل", "قلبي يضرب", "اكزيما", "سني", "معدتي", "الطفح", "جلدي", "الدوا", "الدواء", "دوا", "دواء", "ورم",
-    "صداع", "حريقه", "نبول", "ظهري", "ركبتي", "الوجيعه",
+    "صداع", "حريقه", "نبول", "ظهري", "ركبتي", "الوجيعه", "كحه", "رجلي", "رجليا", "ينتفخو", "حبه", "زكام",
     # arabizi
     "s5ana", "s5ouna", "s5one", "7rara", "ka7a", "nka77", "rasi youja3ni", "wji3a", "wje3", "wja3", "youja3ni",
     "touja3ni", "7boub", "7akka", "ya7akni", "ishal", "kerchi", "kerch", "netqaya", "dew5a", "dey5", "ta3ban",
     "ta3bana", "tension", "sokkar", "cholesterol", "7asasia", "manfou5", "nef5a", "koura", "grippe", "bard",
     "7al9i", "ma nor9odch", "9ale9", "7amel", "7amla", "jor7", "ta7alil", "ta7lil", "9albi yodhrob", "sinni",
-    "ma3dti", "dwa", "waram", "sda3", "7ri9a", "nboul", "dhahri", "jeldi",
-], max_gap=1)
+    "ma3dti", "dwa", "waram", "sda3", "7ri9a", "nboul", "dhahri", "jeldi", "zokem", "7aba",
+], max_gap=1, fuzzy=False)  # exact: "regler" (to pay) must not become "regles" (menstruation)
 
 QUESTION_CUES = PhraseSet([
     "?", "what", "why", "how", "should", "can i", "is it", "is this", "is my", "could", "pourquoi", "comment", "quoi",
@@ -349,6 +391,8 @@ BOOKING_CUES = PhraseSet([
     "address", "bring", "documents", "insurance", "cnam", "reimburse", "pay", "card", "cash", "combien coute",
     "combien ca coute", "c est combien", "combien pour", "combien la", "combien le", "prix", "une place",
     "vacciner", "vaccination", "ramener", "anciennes", "ordonnances", "dossier", "call me back", "rappeler",
+    "with me", "do i need", "need to bring", "papers", "carnet", "regler", "especes", "نحجز", "نحب نحجز",
+    "يعالج", "nhez", "n7jez",
     "tarif", "coute", "cout", "faites vous", "vous faites", "proposez", "avez vous", "y a t il", "quel medecin",
     "quel docteur", "qui soigne", "disponible", "ouvert", "horaires", "ou se trouve", "adresse", "apporter",
     "assurance", "rembourse", "payer", "qadech", "bqadech", "soum", "taamlou", "aandkom", "famma", "fama",

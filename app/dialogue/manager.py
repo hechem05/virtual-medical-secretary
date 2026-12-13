@@ -44,6 +44,7 @@ class PersonRef:
     patient_id: int
     name: str
     relation: str  # self | child | other
+    sex: str | None = None
 
 
 @dataclass
@@ -135,6 +136,8 @@ def _merge_what(slots: dict, e: Entities) -> bool:
         changed = True
     if e.for_child:
         slots["for_child"] = True
+        if e.child_sex:
+            slots["child_sex"] = e.child_sex
         changed = True
     return changed
 
@@ -216,7 +219,9 @@ def _advance_booking(state: dict, nlu: NLUResult, ctx: Ctx, prefix: str = "") ->
             if not kids:
                 _reset_flow(state)
                 return _reply(state, prefix + t("need_child", lang), "ask_missing_info", nlu)
-            if len(kids) == 1:
+            # "mon fils" when the only child on file is a daughter: ask, never assume
+            matching = [k for k in kids if not slots.get("child_sex") or not k.sex or k.sex == slots["child_sex"]]
+            if len(kids) == 1 and matching:
                 slots["patient_id"] = kids[0].patient_id
             else:
                 state["stage"] = "ask_patient"
@@ -315,6 +320,8 @@ def _person_name(ctx: Ctx, patient_id: int) -> str:
 
 def _ask_confirm(state: dict, nlu: NLUResult, ctx: Ctx, provider_key: str, start: datetime, prefix: str = "") -> Reply:
     lang, slots = state["lang"], state["slots"]
+    if state["flow"] == "book" and not slots.get("patient_id"):
+        return _advance_booking(state, nlu, ctx, prefix)  # never confirm a booking without knowing for whom
     clinic = get_clinic()
     p = clinic.providers[provider_key]
     service = slots["service"]
@@ -620,8 +627,14 @@ def _handle_stage(state: dict, nlu: NLUResult, ctx: Ctx, stage: str) -> Reply | 
         else:
             low = nlu.text.lower()
             chosen = next((c for c in kids if c.name.split()[0].lower() in low), None)
+        if chosen is None and len(kids) == 1 and not _no(nlu) and not switching:
+            chosen = kids[0]  # one child on file and the parent did not say "no": it is that child
         if chosen:
             state["slots"]["patient_id"] = chosen.patient_id
+            _merge_when(state["slots"], e)
+            return _advance_booking(state, nlu, ctx)
+        if _when_slots(e) and not switching:
+            # "Il a 6 ans, mardi matin": keep the time, still ask which child
             _merge_when(state["slots"], e)
             return _advance_booking(state, nlu, ctx)
         return None

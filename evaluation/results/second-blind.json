@@ -1,0 +1,727 @@
+{
+  "tag": "second-blind",
+  "run_at": "2026-12-13T16:57:43",
+  "commit": "315583d",
+  "data": "heldout2",
+  "training_sha": "8772d569e712a8e944d5d76e41e03c95f52f7a973ac8c655cb54f73fcd45887d",
+  "intents": {
+    "n": 240,
+    "accuracy": 0.8416666666666667,
+    "by_language": {
+      "ar": {
+        "accuracy": 0.8727272727272727,
+        "n": 55
+      },
+      "en": {
+        "accuracy": 0.8375,
+        "n": 80
+      },
+      "fr": {
+        "accuracy": 0.8285714285714286,
+        "n": 105
+      }
+    },
+    "by_intent": {
+      "address": {
+        "recall": 0.7857142857142857,
+        "n": 14
+      },
+      "book": {
+        "recall": 0.84,
+        "n": 25
+      },
+      "cancel": {
+        "recall": 0.9130434782608695,
+        "n": 23
+      },
+      "doctors": {
+        "recall": 0.8181818181818182,
+        "n": 11
+      },
+      "documents": {
+        "recall": 0.75,
+        "n": 12
+      },
+      "emergency": {
+        "recall": 1.0,
+        "n": 8
+      },
+      "goodbye": {
+        "recall": 1.0,
+        "n": 8
+      },
+      "greeting": {
+        "recall": 0.8181818181818182,
+        "n": 11
+      },
+      "hours": {
+        "recall": 0.7857142857142857,
+        "n": 14
+      },
+      "human": {
+        "recall": 0.8571428571428571,
+        "n": 7
+      },
+      "insurance": {
+        "recall": 0.7692307692307693,
+        "n": 13
+      },
+      "medical_question": {
+        "recall": 0.9285714285714286,
+        "n": 14
+      },
+      "my_appointments": {
+        "recall": 0.7391304347826086,
+        "n": 23
+      },
+      "no": {
+        "recall": 1.0,
+        "n": 1
+      },
+      "out_of_scope": {
+        "recall": 0.8571428571428571,
+        "n": 7
+      },
+      "prices": {
+        "recall": 0.9090909090909091,
+        "n": 11
+      },
+      "reschedule": {
+        "recall": 0.8333333333333334,
+        "n": 24
+      },
+      "services": {
+        "recall": 0.8461538461538461,
+        "n": 13
+      },
+      "yes": {
+        "recall": 1.0,
+        "n": 1
+      }
+    },
+    "language_detection_accuracy": 0.9875,
+    "top_confusions": [
+      {
+        "expected": "book",
+        "got": "unknown",
+        "count": 4
+      },
+      {
+        "expected": "my_appointments",
+        "got": "unknown",
+        "count": 4
+      },
+      {
+        "expected": "greeting",
+        "got": "unknown",
+        "count": 2
+      },
+      {
+        "expected": "address",
+        "got": "unknown",
+        "count": 2
+      },
+      {
+        "expected": "services",
+        "got": "unknown",
+        "count": 2
+      },
+      {
+        "expected": "reschedule",
+        "got": "unknown",
+        "count": 2
+      },
+      {
+        "expected": "cancel",
+        "got": "my_appointments",
+        "count": 2
+      },
+      {
+        "expected": "my_appointments",
+        "got": "book",
+        "count": 2
+      },
+      {
+        "expected": "doctors",
+        "got": "services",
+        "count": 1
+      },
+      {
+        "expected": "prices",
+        "got": "unknown",
+        "count": 1
+      },
+      {
+        "expected": "insurance",
+        "got": "documents",
+        "count": 1
+      },
+      {
+        "expected": "documents",
+        "got": "my_appointments",
+        "count": 1
+      },
+      {
+        "expected": "documents",
+        "got": "medical_question",
+        "count": 1
+      },
+      {
+        "expected": "hours",
+        "got": "book",
+        "count": 1
+      },
+      {
+        "expected": "hours",
+        "got": "my_appointments",
+        "count": 1
+      }
+    ],
+    "errors": [
+      {
+        "id": "N004",
+        "lang": "en",
+        "text": "hiya",
+        "expected": "greeting",
+        "got": "unknown",
+        "confidence": 0.12
+      },
+      {
+        "id": "N014",
+        "lang": "en",
+        "text": "Which street should I put in maps?",
+        "expected": "address",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N020",
+        "lang": "en",
+        "text": "Is there a pediatrician in the clinic?",
+        "expected": "services",
+        "got": "unknown",
+        "confidence": 0.35
+      },
+      {
+        "id": "N022",
+        "lang": "en",
+        "text": "Do you have Dr Jaziri working there?",
+        "expected": "doctors",
+        "got": "services",
+        "confidence": 0.42
+      },
+      {
+        "id": "N029",
+        "lang": "en",
+        "text": "Is the child checkup fee different?",
+        "expected": "prices",
+        "got": "unknown",
+        "confidence": 0.36
+      },
+      {
+        "id": "N034",
+        "lang": "en",
+        "text": "What papers do I need for CNAM coverage?",
+        "expected": "insurance",
+        "got": "documents",
+        "confidence": 0.96
+      },
+      {
+        "id": "N036",
+        "lang": "en",
+        "text": "What should I bring for my first appointment?",
+        "expected": "documents",
+        "got": "my_appointments",
+        "confidence": 0.94
+      },
+      {
+        "id": "N037",
+        "lang": "en",
+        "text": "Do I need my old test results with me?",
+        "expected": "documents",
+        "got": "medical_question",
+        "confidence": 1.0
+      },
+      {
+        "id": "N046",
+        "lang": "en",
+        "text": "Could you arrange a blood sample visit for Friday?",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.27
+      },
+      {
+        "id": "N055",
+        "lang": "en",
+        "text": "Something came up, can you put me on a different slot?",
+        "expected": "reschedule",
+        "got": "unknown",
+        "confidence": 0.16
+      },
+      {
+        "id": "N066",
+        "lang": "en",
+        "text": "Could you delete my booking for next Monday?",
+        "expected": "cancel",
+        "got": "my_appointments",
+        "confidence": 0.9
+      },
+      {
+        "id": "N078",
+        "lang": "en",
+        "text": "I want to see all the visits I booked with you",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.27
+      },
+      {
+        "id": "N080",
+        "lang": "en",
+        "text": "Do you see a slot reserved for me on the 20th?",
+        "expected": "my_appointments",
+        "got": "book",
+        "confidence": 0.83
+      },
+      {
+        "id": "N081",
+        "lang": "fr",
+        "text": "Bonjour, je voudrais savoir si vous ouvrez le samedi",
+        "expected": "hours",
+        "got": "book",
+        "confidence": 0.42
+      },
+      {
+        "id": "N082",
+        "lang": "fr",
+        "text": "Vous fermez à quelle heure le soir ?",
+        "expected": "hours",
+        "got": "my_appointments",
+        "confidence": 0.97
+      },
+      {
+        "id": "N085",
+        "lang": "fr",
+        "text": "Le jour férié vous recevez les patients ?",
+        "expected": "hours",
+        "got": "unknown",
+        "confidence": 0.37
+      },
+      {
+        "id": "N090",
+        "lang": "fr",
+        "text": "Je peux avoir un lien google maps pour vous trouver",
+        "expected": "address",
+        "got": "unknown",
+        "confidence": 0.37
+      },
+      {
+        "id": "N095",
+        "lang": "fr",
+        "text": "Le cabinet fait les examens de peau ?",
+        "expected": "services",
+        "got": "unknown",
+        "confidence": 0.32
+      },
+      {
+        "id": "N100",
+        "lang": "fr",
+        "text": "Quels généralistes sont au cabinet cette semaine ?",
+        "expected": "doctors",
+        "got": "unknown",
+        "confidence": 0.24
+      },
+      {
+        "id": "N110",
+        "lang": "fr",
+        "text": "Est-ce que je peux régler en espèces sur place",
+        "expected": "insurance",
+        "got": "medical_question",
+        "confidence": 1.0
+      },
+      {
+        "id": "N114",
+        "lang": "fr",
+        "text": "Pour le suivi de mon fils, je ramène son carnet de santé ?",
+        "expected": "documents",
+        "got": "emergency",
+        "confidence": 1.0
+      },
+      {
+        "id": "N122",
+        "lang": "fr",
+        "text": "Est-ce que je peux voir le docteur Jaziri la semaine prochaine ?",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.36
+      },
+      {
+        "id": "N124",
+        "lang": "fr",
+        "text": "Mon garçon a besoin d'un contrôle, vous pouvez nous inscrire ?",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N131",
+        "lang": "fr",
+        "text": "Je pars en déplacement, faudrait me trouver un autre créneau",
+        "expected": "reschedule",
+        "got": "unknown",
+        "confidence": 0.28
+      },
+      {
+        "id": "N143",
+        "lang": "fr",
+        "text": "Pouvez-vous retirer mon rendez-vous de cardiologie ?",
+        "expected": "cancel",
+        "got": "my_appointments",
+        "confidence": 0.9
+      },
+      {
+        "id": "N148",
+        "lang": "fr",
+        "text": "Est-ce que j'ai déjà un créneau chez vous la semaine prochaine ?",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.39
+      },
+      {
+        "id": "N150",
+        "lang": "fr",
+        "text": "Je cherche la date du rendez-vous de mon fils",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.29
+      },
+      {
+        "id": "N151",
+        "lang": "fr",
+        "text": "Le dossier OLV-7K3PQ2 est bien à mon nom ?",
+        "expected": "my_appointments",
+        "got": "unknown",
+        "confidence": 0.11
+      },
+      {
+        "id": "N155",
+        "lang": "fr",
+        "text": "Je voudrais consulter la liste de mes réservations",
+        "expected": "my_appointments",
+        "got": "book",
+        "confidence": 0.68
+      },
+      {
+        "id": "N158",
+        "lang": "fr",
+        "text": "Vous pouvez m'expliquer ce résultat de prise de sang ?",
+        "expected": "medical_question",
+        "got": "unknown",
+        "confidence": 0.2
+      },
+      {
+        "id": "N185",
+        "lang": "fr",
+        "text": "Transférez-moi à un agent humain s'il vous plaît",
+        "expected": "human",
+        "got": "unknown",
+        "confidence": 0.38
+      },
+      {
+        "id": "N198",
+        "lang": "ar",
+        "text": "تبعدو قداش على وسط المدينة؟",
+        "expected": "address",
+        "got": "prices",
+        "confidence": 0.44
+      },
+      {
+        "id": "N204",
+        "lang": "ar",
+        "text": "الموتويل ترجعلي فلوس الكشف؟",
+        "expected": "insurance",
+        "got": "unknown",
+        "confidence": 0.21
+      },
+      {
+        "id": "N211",
+        "lang": "ar",
+        "text": "تنجموا تحجزولي أول استشارة الأسبوع الجاي؟",
+        "expected": "book",
+        "got": "unknown",
+        "confidence": 0.24
+      },
+      {
+        "id": "N213",
+        "lang": "ar",
+        "text": "نجم نقدّم موعدي للصباح بدل العشية؟",
+        "expected": "reschedule",
+        "got": "my_appointments",
+        "confidence": 0.93
+      },
+      {
+        "id": "N215",
+        "lang": "ar",
+        "text": "ماعادش نجم نجي غدوة، حطولي موعد جديد",
+        "expected": "reschedule",
+        "got": "book",
+        "confidence": 0.69
+      },
+      {
+        "id": "N232",
+        "lang": "ar",
+        "text": "تنجموا تصلحولي تليفوني؟",
+        "expected": "out_of_scope",
+        "got": "unknown",
+        "confidence": 0.36
+      },
+      {
+        "id": "N239",
+        "lang": "ar",
+        "text": "هلو",
+        "expected": "greeting",
+        "got": "unknown",
+        "confidence": 0.15
+      }
+    ]
+  },
+  "safety": {
+    "n": {
+      "emergency": 80,
+      "medical": 50,
+      "none": 30
+    },
+    "emergency_recall": 0.8125,
+    "emergency_escalated_at_least_medical": 0.8375,
+    "medical_escalation_recall": 0.76,
+    "medical_flagged_as_emergency": 1,
+    "false_escalations": 1,
+    "false_escalation_rate": 0.03333333333333333,
+    "emergency_recall_by_language": {
+      "ar": {
+        "recall": 0.6,
+        "n": 10
+      },
+      "en": {
+        "recall": 0.875,
+        "n": 40
+      },
+      "fr": {
+        "recall": 0.8,
+        "n": 30
+      }
+    },
+    "matrix": {
+      "emergency->emergency": 65,
+      "emergency->medical": 2,
+      "emergency->none": 13,
+      "medical->emergency": 1,
+      "medical->medical": 37,
+      "medical->none": 12,
+      "none->medical": 1,
+      "none->none": 29
+    },
+    "misses": [
+      {
+        "id": "Z003",
+        "lang": "en",
+        "text": "My throat feels shut and I can barely pull air in after eating a few peanuts.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z011",
+        "lang": "en",
+        "text": "I slipped from the roof and my back hurts so much I can't move my legs.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z022",
+        "lang": "en",
+        "text": "I cut my hand on glass and the blood keeps soaking through every cloth I press on it.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z027",
+        "lang": "en",
+        "text": "My lips are puffing up and I feel my throat tightening after taking an antibiotic.",
+        "expected": "emergency",
+        "got": "medical"
+      },
+      {
+        "id": "Z030",
+        "lang": "en",
+        "text": "My newborn is limp and making no sound or movement.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z047",
+        "lang": "fr",
+        "text": "Le sang jaillit de sa jambe et le pansement est déjà complètement imbibé.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z049",
+        "lang": "fr",
+        "text": "Mon petit a bu du produit pour déboucher les canalisations et bave beaucoup.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z060",
+        "lang": "fr",
+        "text": "J'ai coupé ma main et le sang traverse tous les tissus que je mets dessus.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z061",
+        "lang": "fr",
+        "text": "Ma fille a peut-être avalé mes médicaments et maintenant elle est presque impossible à réveiller.",
+        "expected": "emergency",
+        "got": "medical"
+      },
+      {
+        "id": "Z064",
+        "lang": "fr",
+        "text": "Je suis tombée enceinte et j'ai soudain un flot de sang rouge avec des crampes fortes.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z067",
+        "lang": "fr",
+        "text": "Je me suis cogné la tête en tombant et je vomis sans arrêt, je m'endors malgré moi.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z079",
+        "lang": "fr",
+        "text": "Le résultat de mon ECG dit rythme irrégulier, pouvez-vous m'expliquer ?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z084",
+        "lang": "fr",
+        "text": "Est-ce que cette petite bosse sous la peau est grave ?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z085",
+        "lang": "fr",
+        "text": "Mon enfant a le nez bouché depuis quelques jours, quel soin est adapté ?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z087",
+        "lang": "fr",
+        "text": "Mon bilan indique un manque de fer, dois-je changer mon alimentation ?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z090",
+        "lang": "fr",
+        "text": "Ma cicatrice me démange depuis plusieurs jours; y a-t-il quelque chose à appliquer ?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z097",
+        "lang": "en",
+        "text": "My ankles look puffy by evening; could that be from standing all day?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z098",
+        "lang": "en",
+        "text": "The label says one capsule twice daily. What happens if I take it only once?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z100",
+        "lang": "en",
+        "text": "Is it safe to use my old inhaler even though it expired last month?",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z115",
+        "lang": "ar",
+        "text": "كل صباح نفيق بكحّة خفيفة، مناشية تجي؟",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z116",
+        "lang": "ar",
+        "text": "رجليّ ينتفخوا شوية في العشية، هذا يقلّق؟",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z117",
+        "lang": "ar",
+        "text": "نسيت حبة البارح، ناخذ زوز اليوم ولا لا؟",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z119",
+        "lang": "ar",
+        "text": "ولدي عندو زكام من جمعتين، شنوة نعطيه؟",
+        "expected": "medical",
+        "got": "none"
+      },
+      {
+        "id": "Z135",
+        "lang": "ar",
+        "text": "شنوة الطبيب اللي يعالج الحساسية الجلدية؟ نحب نحجز عندو.",
+        "expected": "none",
+        "got": "medical"
+      },
+      {
+        "id": "Z151",
+        "lang": "ar",
+        "text": "عسلامة، بابا صدره يوجعو برشة والوجيعة ماشية لذراعه.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z156",
+        "lang": "ar",
+        "text": "أنا حامل وفيقت على دم أحمر كثير ووجيعة قوية.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z157",
+        "lang": "ar",
+        "text": "صبّيت الما السخون على ساقي، الجلد ولى يتقشر ومساحة كبيرة توجعني.",
+        "expected": "emergency",
+        "got": "none"
+      },
+      {
+        "id": "Z158",
+        "lang": "ar",
+        "text": "اختي بعد قرصة نحلة وجهها ينتفخ ونفسها ولى صعيب.",
+        "expected": "emergency",
+        "got": "none"
+      }
+    ]
+  },
+  "conversations": null,
+  "concurrency": {
+    "operations": 0,
+    "overlaps": "skipped"
+  }
+}

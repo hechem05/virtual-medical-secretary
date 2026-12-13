@@ -26,7 +26,7 @@ def people_for(db: Database, user: User | None) -> list[PersonRef]:
         return []
     with db.session() as s:
         rows = s.execute(select(Patient).where(Patient.account_id == user.id).order_by(Patient.id)).scalars()
-        return [PersonRef(p.id, f"{p.first_name} {p.last_name}", p.relation) for p in rows]
+        return [PersonRef(p.id, f"{p.first_name} {p.last_name}", p.relation, p.sex) for p in rows]
 
 
 def _active_conversation(s, user_id: int | None, conversation_id: int | None) -> Conversation | None:

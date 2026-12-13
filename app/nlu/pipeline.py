@@ -12,7 +12,10 @@ from app.nlu import intent as clf
 from app.nlu import rules, safety, smalltalk
 from app.nlu.language import detect
 
-CONFIDENCE_MIN = 0.40          # below this the dialogue asks the patient to rephrase
+# Below this the dialogue asks the patient to rephrase. 0.30 rather than 0.40 (round 2): with 19 classes a
+# correct top label often scores 0.3–0.4, and a wrong guess is cheap because nothing is ever booked,
+# moved or cancelled without the patient confirming a full summary.
+CONFIDENCE_MIN = 0.30
 SECOND_NET_MEDICAL = 0.50      # classifier says medical_question with ≥ 50 % → escalate anyway
 SECOND_NET_EMERGENCY = 0.60
 

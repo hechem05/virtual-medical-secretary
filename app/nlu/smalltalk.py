@@ -19,7 +19,7 @@ YES = _set("yes|yeah|yep|yup|sure|ok|okay|okey|k|confirm|confirmed|correct|right
            "اوكي|موافق|صحيح|اكد|اعملها|ايه باهي")
 NO = _set("no|nope|nah|no thanks|no thank you|non|non merci|nan|pas du tout|aucun|aucune|le|la|lala|lé|lee|"
           "mouch|mch|mech|le merci|la merci|لا|لالا|موش|لا شكرا|لا يعيشك")
-GREETING = _set("hello|hi|hey|good morning|good afternoon|good evening|morning|bonjour|bonsoir|salut|coucou|"
+GREETING = _set("hello|hi|hiya|hey there|هلو|هاي|alo|good morning|good afternoon|good evening|morning|bonjour|bonsoir|salut|coucou|"
                 "bjr|slt|allo|aslema|asslema|3aslema|salam|salem|slm|ahla|ahlan|ahla bik|salam 3alikom|"
                 "salam alikom|sba7 el 5ir|sbah el khir|mse el 5ir|labes|cv|ca va|السلام عليكم|سلام|عسلامة|اهلا|"
                 "صباح الخير|مساء الخير|لاباس|اهلا بيك|صباح النور|how are you|comment allez vous|chna7walek")

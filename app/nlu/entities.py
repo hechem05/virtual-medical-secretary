@@ -35,6 +35,7 @@ class Entities:
     specialty: str | None = None
     service: str | None = None
     for_child: bool = False
+    child_sex: str | None = None   # "M" son / "F" daughter, when the patient says which
     for_self: bool = False
     ordinal: int | None = None          # 1, 2, 3, or -1 for "the last one"
     earliest: bool = False              # "as soon as possible"
@@ -59,7 +60,8 @@ WEEKDAYS: list[list[str]] = [
     ["wednesday", "wed", "mercredi", "الاربعاء", "الاربعا", "الاربع", "اربعاء", "erb3a", "larb3a", "lerb3a", "arb3a", "el erb3a", "larbaa"],
     ["thursday", "thu", "thurs", "jeudi", "الخميس", "خميس", "khmis", "lekhmis", "el khmis", "5mis", "l5mis", "le5mis"],
     ["friday", "fri", "vendredi", "الجمعه", "جمعه", "jom3a", "jem3a", "ejjom3a", "el jom3a", "ej jem3a", "jomaa"],
-    ["saturday", "sat", "samedi", "السبت", "سبت", "sebt", "essebt", "es sebt", "el sebt", "sabt"],
+    ["saturday", "sat", "samedi", "السبت", "سبت", "sebt", "essebt", "es sebt", "el sebt", "sabt", "essabt", "es sabt",
+     "el sabt", "nhar essabt"],
     ["sunday", "sun", "dimanche", "الاحد", "احد", "a7ad", "la7ad", "el a7ad", "ahad", "lahad"],
 ]
 _WEEKDAY_SETS = [PhraseSet(ws, max_gap=0, fuzzy=False) for ws in WEEKDAYS]
@@ -145,6 +147,9 @@ CHILD = PhraseSet(["my son", "my daughter", "my child", "my kid", "my kids", "my
                    "sghira mtai", "bebe mtai", "weld", "ولدي", "بنتي", "صغيري", "الصغير", "البيبي", "وليدي", "بنيتي",
                    "for my son", "pour mon fils", "pour ma fille", "lel sghir", "lweldi", "lbinti", "لولدي", "لبنتي"],
                   max_gap=0)
+# Only explicit English/French words: in everyday Tunisian "weldi / ولدي" is often used for "my child".
+SON = PhraseSet(["son", "boy", "fils", "garcon"], max_gap=0, fuzzy=False)
+DAUGHTER = PhraseSet(["daughter", "girl", "fille"], max_gap=0, fuzzy=False)
 SELF = PhraseSet(["for me", "for myself", "pour moi", "pour moi meme", "lia", "liya", "ليا", "لروحي", "lrouhi"],
                  max_gap=0, fuzzy=False)
 
@@ -328,6 +333,9 @@ def extract(text: str, now: datetime | None = None) -> Entities:
     if e.service == "blood_sample":
         e.specialty = "nursing"
     e.for_child = bool(CHILD.match(toks))
+    if e.for_child:
+        e.child_sex = "M" if SON.match(toks) and not DAUGHTER.match(toks) else \
+            "F" if DAUGHTER.match(toks) and not SON.match(toks) else None
     # "contrôle / checkup / bilan" for a child is a child check-up, not an adult follow-up visit
     if e.service == "follow_up" and (e.for_child or e.specialty == "paediatrics") and \
             any(w in toks for w in ("controle", "control", "kontrol", "checkup", "check", "bilan", "كونترول")):
