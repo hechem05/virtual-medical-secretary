@@ -1,0 +1,10 @@
+[project]
+name = "virtual-medical-secretary"
+version = "0.1.0"
+description = "Doctoline AI PEP Project 06 — Virtual Medical Office Secretary (prototype, not for medical use)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

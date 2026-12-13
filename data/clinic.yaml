@@ -1,0 +1,225 @@
+# Centre Médical Les Oliviers — FICTIONAL clinic for the Doctoline AI PEP prototype.
+# Every fact below is an invented, configurable example — not verified Tunisian practice.
+# Times are local Africa/Tunis. Weekdays: mon tue wed thu fri sat sun.
+
+clinic:
+  name: "Centre Médical Les Oliviers"
+  name_ar: "المركز الطبي الزياتين"
+  fictional_notice: "Fictional clinic — Prototype, not for medical use"
+  address:
+    en: "14 Rue du Lac Biwa, Les Berges du Lac 1, 1053 Tunis (fictional address)"
+    fr: "14 Rue du Lac Biwa, Les Berges du Lac 1, 1053 Tunis (adresse fictive)"
+    ar: "14 نهج بحيرة بيوا، ضفاف البحيرة 1، 1053 تونس (عنوان خيالي)"
+  access:
+    en: "Near the 'Lac 1' bus stop. Free parking in front of the building. Ground floor, wheelchair accessible."
+    fr: "Près de l'arrêt de bus « Lac 1 ». Parking gratuit devant l'immeuble. Rez-de-chaussée, accessible en fauteuil roulant."
+    ar: "قريب من محطة الحافلات «البحيرة 1». باركينغ مجاني قدام البناية. في الطابق الأرضي، يدخلو الكراسي المتحركة."
+  phone: "+216 71 000 100"
+  email: "contact@lesoliviers.example"
+  timezone: "Africa/Tunis"
+  emergency_number: "190"
+
+opening_hours:            # clinic doors; providers have their own schedules inside these
+  mon: [["08:00", "13:00"], ["14:00", "18:00"]]
+  tue: [["08:00", "13:00"], ["14:00", "18:00"]]
+  wed: [["08:00", "13:00"], ["14:00", "18:00"]]
+  thu: [["08:00", "13:00"], ["14:00", "18:00"]]
+  fri: [["08:00", "13:00"], ["14:00", "18:00"]]
+  sat: [["08:00", "13:00"]]
+  sun: []
+
+ramadan:
+  enabled: false          # switch on during Ramadan; replaces opening_hours and all schedules
+  start: "2027-02-08"     # approximate — confirm with the official announcement
+  end: "2027-03-09"
+  hours:                  # Mon–Sat 09:00–15:00
+    mon: [["09:00", "15:00"]]
+    tue: [["09:00", "15:00"]]
+    wed: [["09:00", "15:00"]]
+    thu: [["09:00", "15:00"]]
+    fri: [["09:00", "15:00"]]
+    sat: [["09:00", "15:00"]]
+    sun: []
+
+# Clinic closed. Islamic holidays move every year: dates marked ~ are estimates to confirm.
+holidays:
+  - {date: "2026-12-17", en: "Revolution Day", fr: "Fête de la Révolution", ar: "عيد الثورة"}
+  - {date: "2027-01-01", en: "New Year's Day", fr: "Jour de l'An", ar: "رأس السنة الإدارية"}
+  - {date: "2027-03-09", en: "Eid al-Fitr (~)", fr: "Aïd el-Fitr (~)", ar: "عيد الفطر (~)"}
+  - {date: "2027-03-10", en: "Eid al-Fitr (~)", fr: "Aïd el-Fitr (~)", ar: "عيد الفطر (~)"}
+  - {date: "2027-03-20", en: "Independence Day", fr: "Fête de l'Indépendance", ar: "عيد الاستقلال"}
+  - {date: "2027-04-09", en: "Martyrs' Day", fr: "Journée des Martyrs", ar: "عيد الشهداء"}
+  - {date: "2027-05-01", en: "Labour Day", fr: "Fête du Travail", ar: "عيد الشغل"}
+  - {date: "2027-05-16", en: "Eid al-Adha (~)", fr: "Aïd el-Idha (~)", ar: "عيد الأضحى (~)"}
+  - {date: "2027-05-17", en: "Eid al-Adha (~)", fr: "Aïd el-Idha (~)", ar: "عيد الأضحى (~)"}
+  - {date: "2027-06-06", en: "Islamic New Year (~)", fr: "Nouvel An de l'Hégire (~)", ar: "رأس السنة الهجرية (~)"}
+  - {date: "2027-07-25", en: "Republic Day", fr: "Fête de la République", ar: "عيد الجمهورية"}
+  - {date: "2027-08-13", en: "Women's Day", fr: "Fête de la Femme", ar: "عيد المرأة"}
+  - {date: "2027-08-14", en: "Mawlid (~)", fr: "Mouled (~)", ar: "المولد النبوي (~)"}
+  - {date: "2027-10-15", en: "Evacuation Day", fr: "Fête de l'Évacuation", ar: "عيد الجلاء"}
+  - {date: "2027-12-17", en: "Revolution Day", fr: "Fête de la Révolution", ar: "عيد الثورة"}
+
+specialties:
+  general:     {en: "General medicine", fr: "Médecine générale", ar: "طب عام"}
+  paediatrics: {en: "Paediatrics", fr: "Pédiatrie", ar: "طب الأطفال"}
+  cardiology:  {en: "Cardiology", fr: "Cardiologie", ar: "أمراض القلب"}
+  dermatology: {en: "Dermatology", fr: "Dermatologie", ar: "أمراض الجلد"}
+  nursing:     {en: "Nursing care", fr: "Soins infirmiers", ar: "تمريض"}
+
+providers:
+  - key: ben_salah
+    kind: doctor
+    title: "Dr"
+    first_name: "Amira"
+    last_name: "Ben Salah"
+    sex: F
+    specialty: general
+    fee_tnd: 50
+    languages: [ar, fr, en]
+    schedule:
+      mon: [["08:00", "13:00"], ["14:00", "18:00"]]
+      tue: [["08:00", "13:00"], ["14:00", "18:00"]]
+      wed: [["08:00", "13:00"], ["14:00", "18:00"]]
+      thu: [["08:00", "13:00"], ["14:00", "18:00"]]
+      fri: [["08:00", "13:00"], ["14:00", "18:00"]]
+  - key: trabelsi
+    kind: doctor
+    title: "Dr"
+    first_name: "Karim"
+    last_name: "Trabelsi"
+    sex: M
+    specialty: general
+    fee_tnd: 50
+    languages: [ar, fr]
+    schedule:
+      mon: [["08:00", "13:00"], ["14:00", "18:00"]]
+      tue: [["08:00", "13:00"], ["14:00", "18:00"]]
+      wed: [["08:00", "13:00"], ["14:00", "18:00"]]
+      sat: [["08:00", "13:00"]]
+  - key: haddad
+    kind: doctor
+    title: "Dr"
+    first_name: "Leila"
+    last_name: "Haddad"
+    sex: F
+    specialty: paediatrics
+    fee_tnd: 60
+    languages: [ar, fr, en]
+    schedule:
+      mon: [["08:00", "13:00"], ["14:00", "18:00"]]
+      tue: [["08:00", "13:00"], ["14:00", "18:00"]]
+      thu: [["08:00", "13:00"], ["14:00", "18:00"]]
+      sat: [["08:00", "13:00"]]
+  - key: jaziri
+    kind: doctor
+    title: "Dr"
+    first_name: "Sami"
+    last_name: "Jaziri"
+    sex: M
+    specialty: cardiology
+    fee_tnd: 80
+    languages: [ar, fr]
+    schedule:
+      tue: [["08:00", "13:00"], ["14:00", "18:00"]]
+      thu: [["08:00", "13:00"], ["14:00", "18:00"]]
+  - key: gharbi
+    kind: doctor
+    title: "Dr"
+    first_name: "Nour"
+    last_name: "Gharbi"
+    sex: F
+    specialty: dermatology
+    fee_tnd: 70
+    languages: [ar, fr, en]
+    schedule:
+      wed: [["08:00", "13:00"], ["14:00", "18:00"]]
+      fri: [["08:00", "13:00"], ["14:00", "18:00"]]
+  - key: nurse
+    kind: nurse
+    title: ""
+    first_name: "Nurse"
+    last_name: "Room"
+    sex: F
+    specialty: nursing
+    fee_tnd: 15
+    languages: [ar, fr]
+    schedule:
+      mon: [["08:00", "10:00"]]
+      tue: [["08:00", "10:00"]]
+      wed: [["08:00", "10:00"]]
+      thu: [["08:00", "10:00"]]
+      fri: [["08:00", "10:00"]]
+      sat: [["08:00", "10:00"]]
+
+services:
+  - code: first_consultation
+    duration_min: 30
+    specialties: [general, paediatrics, cardiology, dermatology]
+    fee: provider              # the provider's consultation fee
+    en: "First consultation"
+    fr: "Première consultation"
+    ar: "أول استشارة"
+  - code: consultation
+    duration_min: 20
+    specialties: [general, paediatrics, cardiology, dermatology]
+    fee: provider
+    en: "Consultation"
+    fr: "Consultation"
+    ar: "استشارة"
+  - code: follow_up
+    duration_min: 10
+    specialties: [general, paediatrics, cardiology, dermatology]
+    fee: 30
+    en: "Follow-up visit"
+    fr: "Visite de contrôle"
+    ar: "زيارة متابعة"
+  - code: child_checkup
+    duration_min: 20
+    specialties: [paediatrics]
+    fee: 60
+    en: "Child check-up / vaccination"
+    fr: "Bilan de l'enfant / vaccination"
+    ar: "فحص الطفل / تلقيح"
+  - code: ecg
+    duration_min: 20
+    specialties: [cardiology]
+    fee: 60
+    en: "ECG"
+    fr: "ECG (électrocardiogramme)"
+    ar: "تخطيط القلب"
+  - code: skin_check
+    duration_min: 20
+    specialties: [dermatology]
+    fee: 70
+    en: "Skin check"
+    fr: "Contrôle de la peau"
+    ar: "فحص الجلد"
+  - code: blood_sample
+    duration_min: 10
+    specialties: [nursing]
+    fee: 15                    # sample collection only; lab analyses billed separately by the lab
+    en: "Blood sample"
+    fr: "Prise de sang"
+    ar: "تحليل دم (أخذ عينة)"
+    instructions:              # fixed clinic text written by staff — not generated advice
+      en: "Follow the instructions on your lab prescription (some tests require fasting). Ask reception if unsure."
+      fr: "Suivez les consignes de votre ordonnance d'analyses (certaines analyses demandent d'être à jeun). En cas de doute, demandez à l'accueil."
+      ar: "اتبع التعليمات المكتوبة في وصفة التحاليل (بعض التحاليل تستحق تكون صايم). إذا عندك شك اسأل الاستقبال."
+
+policies:
+  slot_grid_min: 10
+  booking_window_days: 60
+  min_lead_minutes: 60          # earliest bookable start = now + 60 min
+  cancel_deadline_hours: 2      # patients can cancel / move up to 2 h before
+  max_future_appointments: 3    # per patient (person receiving care)
+  arrive_early_min: 10
+  late_tolerance_min: 15
+  payment: {en: "Cash or bank card at reception", fr: "Espèces ou carte bancaire à l'accueil", ar: "كاش ولا بالكارطة في الاستقبال"}
+  insurance:
+    en: "We accept CNAM patients and most private insurers (mutuelles). Bring the documents your CNAM or insurance arrangement requires; reception will confirm what is needed."
+    fr: "Nous acceptons les assurés CNAM et la plupart des mutuelles. Apportez les documents demandés par votre régime CNAM ou votre assurance ; l'accueil vous confirmera ce qu'il faut."
+    ar: "نقبلو المرضى المنخرطين في الكنام وأغلب التأمينات الخاصة (المتيال). جيب الوثائق اللي يطلبها نظام الكنام ولا التأمين متاعك، والاستقبال يأكدلك شنوة يلزم."
+  documents:
+    en: ["National ID card (CIN) or passport", "If insured: the documents your CNAM or insurance arrangement requires (e.g. carnet de soins, bulletin de soins)", "Previous prescriptions and test results", "Vaccination booklet for children", "Referral letter, if you have one"]
+    fr: ["Carte d'identité (CIN) ou passeport", "Si vous êtes assuré : les documents demandés par votre régime CNAM ou votre assurance (ex. carnet de soins, bulletin de soins)", "Ordonnances et résultats d'analyses précédents", "Carnet de vaccination pour les enfants", "Lettre d'orientation, si vous en avez une"]
+    ar: ["بطاقة التعريف ولا الباسبور", "إذا عندك تأمين: الوثائق اللي يطلبها نظام الكنام ولا التأمين متاعك (كيف دفتر العلاج ولا بطاقة العلاج)", "الوصفات والتحاليل القدم", "دفتر التلاقيح للصغار", "رسالة التوجيه إذا عندك"]
