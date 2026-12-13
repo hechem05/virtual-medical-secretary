@@ -182,6 +182,10 @@ slot → confirm*, plus *ask when / choose appointment* for moving or cancelling
 | 4 | `second-after-round2` | `c8172b4` | set 2 | no | 92.9 % | 94.5 | — | 92.5 | 92.4 | 100 % | 98.0 % | 0/30 | — | — |
 | 5 | `first-after-round2` | `c8172b4` | set 1 | no | **95.0 %** | 96.0 | 92.0 | 97.0 | 94.0 | **100 %** | **98.6 %** | **0/31** | **28/30** | **0** / 960 ops |
 
+After these runs, the demo rehearsal found one more bug ("move from tomorrow to Thursday" proposed
+Tuesday). It was fixed in `3677175`, and both sets were re-run on that commit as a regression check
+(`final-check-set1`, `final-check-set2`): every figure is identical to rows 4 and 5.
+
 **How to read it:**
 - **Row 1** is the honest first result.
 - **Row 2** is the honest measure of the first round of fixes, made by category on a set nobody had

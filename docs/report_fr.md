@@ -197,6 +197,11 @@ pour un report ou une annulation.
 | 4 | `second-after-round2` | `c8172b4` | jeu 2 | non | 92,9 % | 94,5 | — | 92,5 | 92,4 | 100 % | 98,0 % | 0/30 | — | — |
 | 5 | `first-after-round2` | `c8172b4` | jeu 1 | non | **95,0 %** | 96,0 | 92,0 | 97,0 | 94,0 | **100 %** | **98,6 %** | **0/31** | **28/30** | **0** / 960 op. |
 
+Après ces évaluations, la répétition de la démo a trouvé un dernier bug (« déplacer de demain à
+jeudi » proposait mardi). Il a été corrigé dans `3677175`, et les deux jeux ont été réévalués sur ce
+commit pour vérifier l'absence de régression (`final-check-set1`, `final-check-set2`) : tous les
+chiffres sont identiques aux lignes 4 et 5.
+
 **Comment lire ce tableau :**
 - **La ligne 1** est le premier résultat, honnête.
 - **La ligne 2** mesure honnêtement la première série de corrections, faites par catégorie, sur un
