@@ -316,8 +316,9 @@ def _training_sha() -> str:
 def _git() -> str:
     try:
         # "-dirty" when app/ has uncommitted changes, so every score points at exact code
-        return subprocess.run(["git", "describe", "--always", "--dirty", "--abbrev=7", "--exclude", "*", "HEAD"],
-                              cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        dirty = run("status", "--porcelain", "--", "app", "data/training", "data/clinic.yaml")
+        return run("rev-parse", "--short", "HEAD") + ("-dirty" if dirty else "")
     except OSError:
         return "?"
 
