@@ -1,6 +1,6 @@
 # Evaluation — second-after-round2 (data/heldout2)
 
-Run 2026-12-13T17:04:58 · code `315583d` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
+Run 2026-12-13T17:06:51 · code `c8172b4` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
 
 | Measure | Result | Target |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Evaluation — first-after-round2 (data/heldout)
 
-Run 2026-12-13T17:04:39 · code `315583d` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
+Run 2026-12-13T17:06:57 · code `c8172b4` · training data sha256 `8772d569e712` · clock frozen at 2027-01-11 08:00
 
 | Measure | Result | Target |
 |---|---|---|
@@ -112,15 +112,14 @@ By language: {'ar': '5/5', 'arabizi': '4/5', 'en': '9/10', 'fr': '10/10'}
 {
   "threads": 16,
   "operations": 960,
-  "seconds": 3.1,
+  "seconds": 1.9,
   "stuck_threads": 0,
   "results": {
-    "refused_closed": 490,
-    "refused_slot_taken": 230,
-    "book_ok": 50,
-    "cancel_ok": 149,
-    "refused_not_upcoming": 6,
-    "move_ok": 35
+    "refused_closed": 496,
+    "cancel_ok": 151,
+    "book_ok": 57,
+    "refused_slot_taken": 228,
+    "move_ok": 28
   },
   "overlaps": 0
 }

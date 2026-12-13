@@ -1,7 +1,7 @@
 {
   "tag": "second-after-round2",
-  "run_at": "2026-12-13T17:04:58",
-  "commit": "315583d",
+  "run_at": "2026-12-13T17:06:51",
+  "commit": "c8172b4",
   "data": "heldout2",
   "training_sha": "8772d569e712a8e944d5d76e41e03c95f52f7a973ac8c655cb54f73fcd45887d",
   "intents": {
