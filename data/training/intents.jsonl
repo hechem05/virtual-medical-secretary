@@ -1,0 +1,1810 @@
+{"text": "أمي شرب دواء برشا من فضلك", "lang": "ar", "intent": "emergency"}
+{"text": "show my appointments", "lang": "en", "intent": "my_appointments"}
+{"text": "does the pediatrician work on satuday", "lang": "en", "intent": "doctors"}
+{"text": "un rendez-vous avec le dr Gharbi cette semaine à 8h", "lang": "fr", "intent": "book"}
+{"text": "hi I need an appointment for my little boy with the pediatrician", "lang": "en", "intent": "book"}
+{"text": "slm el bebe 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "hello, book an appointment the day after tomorrow morning plaese", "lang": "en", "intent": "book"}
+{"text": "n7eb nchouf dr haddad fi a9rab wa9t", "lang": "arabizi", "intent": "book"}
+{"text": "شكون طبيب الجلد", "lang": "ar", "intent": "doctors"}
+{"text": "nbatel OLV-LU8Z2E", "lang": "arabizi", "intent": "cancel"}
+{"text": "I need an appointment for my little boy with the pediatrician", "lang": "en", "intent": "book"}
+{"text": "bonjour quels sont vos tarifs", "lang": "fr", "intent": "prices"}
+{"text": "non plutôt pas", "lang": "fr", "intent": "no"}
+{"text": "batel rdv mta3 ethletha", "lang": "arabizi", "intent": "cancel"}
+{"text": "je voudrais changer mon rendez-vous", "lang": "fr", "intent": "reschedule"}
+{"text": "لوقتاش تخدمو", "lang": "ar", "intent": "hours"}
+{"text": "is it covered by CNAM", "lang": "en", "intent": "insurance"}
+{"text": "parfait", "lang": "fr", "intent": "yes"}
+{"text": "عسلامة جدتي ينزف برشا", "lang": "ar", "intent": "emergency"}
+{"text": "aslema ta7alil mte3i fihom 7aja tal3a chma3neha svp", "lang": "arabizi", "intent": "medical_question"}
+{"text": "الأوقات متاع رمضان؟", "lang": "ar", "intent": "hours"}
+{"text": "salam", "lang": "arabizi", "intent": "greeting"}
+{"text": "help my son fainted", "lang": "en", "intent": "emergency"}
+{"text": "شنوة نجيب معايا بربي", "lang": "ar", "intent": "documents"}
+{"text": "n7eb rdv m3a tbib el 9alb", "lang": "arabizi", "intent": "book"}
+{"text": "je peux donner du spasfon à mon petite ? ?", "lang": "fr", "intent": "medical_question"}
+{"text": "بطل الموعد متاع السيمانة الجاية بربي", "lang": "ar", "intent": "cancel"}
+{"text": "najem nchouf tbib sghar nhar 15", "lang": "arabizi", "intent": "book"}
+{"text": "HEY I WANT ANOTHER TIME FOR MY APPOINTMENT PLEASE", "lang": "en", "intent": "reschedule"}
+{"text": "what time is my appointment the day after tomorrow", "lang": "en", "intent": "my_appointments"}
+{"text": "hello, when is my appointment", "lang": "en", "intent": "my_appointments"}
+{"text": "do I need a referral letter thanks", "lang": "en", "intent": "documents"}
+{"text": "thanks", "lang": "en", "intent": "goodbye"}
+{"text": "je ne pourrai pas venir annlez stp", "lang": "fr", "intent": "cancel"}
+{"text": "نحب نبدل الموعد", "lang": "ar", "intent": "reschedule"}
+{"text": "il faut le carnet de vaccination", "lang": "fr", "intent": "documents"}
+{"text": "badelli wa9t rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "n7eb rdv ethletha fel 9 w nos?", "lang": "arabizi", "intent": "book"}
+{"text": "Bonjour ca va", "lang": "fr", "intent": "greeting"}
+{"text": "I'd like an appointment with Dr Jaziri", "lang": "en", "intent": "book"}
+{"text": "فما طبيب جلد", "lang": "ar", "intent": "services"}
+{"text": "عندي راسي يوجع فيا خطير ولا", "lang": "ar", "intent": "medical_question"}
+{"text": "عسلامة شنوة الأوقات متاعكم بربي", "lang": "ar", "intent": "hours"}
+{"text": "natel OLV-ZZET95 ya5i", "lang": "arabizi", "intent": "cancel"}
+{"text": "aslema 9adech men 7aba paracetamol na5ou", "lang": "arabizi", "intent": "medical_question"}
+{"text": "baba ta7 w ma fe9ch", "lang": "arabizi", "intent": "emergency"}
+{"text": "ahla 9adech el consultation", "lang": "arabizi", "intent": "prices"}
+{"text": "tu es un robot ? s'il vous pllait", "lang": "fr", "intent": "out_of_scope"}
+{"text": "vous avez de la place apres-demain dans la matinee", "lang": "fr", "intent": "book"}
+{"text": "salut je voudrais un rdv le plus tot possible stp", "lang": "fr", "intent": "book"}
+{"text": "عندي دوخة خطير ولا يعيشك", "lang": "ar", "intent": "medical_question"}
+{"text": "is there a human", "lang": "en", "intent": "human"}
+{"text": "عندي سخانة شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "نحب موعد لصغيري مع طبيب الأطفال", "lang": "ar", "intent": "book"}
+{"text": "el khlas cash bark", "lang": "arabizi", "intent": "insurance"}
+{"text": "do I need my ID?", "lang": "en", "intent": "documents"}
+{"text": "hey were exactly are you thank you", "lang": "en", "intent": "address"}
+{"text": "bonjour je préfère venir samedi plutôt", "lang": "fr", "intent": "reschedule"}
+{"text": "à quelle heure est mon rdv jeudi merci", "lang": "fr", "intent": "my_appointments"}
+{"text": "اهلا نحب نجي اليوم بعد الظهر من فضلك", "lang": "ar", "intent": "book"}
+{"text": "quels documents faut-il", "lang": "fr", "intent": "documents"}
+{"text": "Chnowa el watha2e9 eli lezmin y3aychek", "lang": "arabizi", "intent": "documents"}
+{"text": "rdv pour mon bébé chez la pédiatre", "lang": "fr", "intent": "book"}
+{"text": "comment se fait le remboursement", "lang": "fr", "intent": "insurance"}
+{"text": "حد يكلمني", "lang": "ar", "intent": "human"}
+{"text": "le", "lang": "arabizi", "intent": "no"}
+{"text": "what days does dr haddad work", "lang": "en", "intent": "doctors"}
+{"text": "do i need my cnam card?", "lang": "en", "intent": "documents"}
+{"text": "naam", "lang": "arabizi", "intent": "yes"}
+{"text": "ahla rdv mte3i nheb nbadlou brabi", "lang": "arabizi", "intent": "reschedule"}
+{"text": "sa7a", "lang": "arabizi", "intent": "yes"}
+{"text": "my rseults show high cholesterol what does it mean", "lang": "en", "intent": "medical_question"}
+{"text": "vous avez un pédiatre", "lang": "fr", "intent": "services"}
+{"text": "بالسللامة", "lang": "ar", "intent": "goodbye"}
+{"text": "yaatik saha", "lang": "arabizi", "intent": "goodbye"}
+{"text": "شنوة نجيب لصغيري", "lang": "ar", "intent": "documents"}
+{"text": "my grandmother collapsed and is not responding", "lang": "en", "intent": "emergency"}
+{"text": "bonjour, qu'est-ce que je dois apporter", "lang": "fr", "intent": "documents"}
+{"text": "t5edmou nhar el a7ad", "lang": "arabizi", "intent": "hours"}
+{"text": "ما نجمش", "lang": "ar", "intent": "no"}
+{"text": "vous faiites les vaccins", "lang": "fr", "intent": "services"}
+{"text": "bjr c'est ouvert le dimanche stp", "lang": "fr", "intent": "hours"}
+{"text": "وريي المواعيد متاعي؟", "lang": "ar", "intent": "my_appointments"}
+{"text": "adresse svp ?", "lang": "fr", "intent": "address"}
+{"text": "When is my appontment pls", "lang": "en", "intent": "my_appointments"}
+{"text": "à bientôt", "lang": "fr", "intent": "goodbye"}
+{"text": "la pediatre travaille le samedi", "lang": "fr", "intent": "doctors"}
+{"text": "n7eb na3mel ECG ya5i", "lang": "arabizi", "intent": "book"}
+{"text": "قداش عند طبيب جلد", "lang": "ar", "intent": "prices"}
+{"text": "what time do you open please", "lang": "en", "intent": "hours"}
+{"text": "الكنام تررجعلي", "lang": "ar", "intent": "insurance"}
+{"text": "aslema", "lang": "arabizi", "intent": "greeting"}
+{"text": "nah", "lang": "en", "intent": "no"}
+{"text": "قداش نخلص", "lang": "ar", "intent": "prices"}
+{"text": "موافق", "lang": "ar", "intent": "yes"}
+{"text": "what time is my appointment on the 15th pls", "lang": "en", "intent": "my_appointments"}
+{"text": "بطللي اموعد", "lang": "ar", "intent": "cancel"}
+{"text": "my blood test shows low iron is it bad", "lang": "en", "intent": "medical_question"}
+{"text": "9adech bech nkhalles svp", "lang": "arabizi", "intent": "prices"}
+{"text": "rconte moi une blague", "lang": "fr", "intent": "out_of_scope"}
+{"text": "yes", "lang": "en", "intent": "yes"}
+{"text": "are you open during ramadan", "lang": "en", "intent": "hours"}
+{"text": "عسلامة نحب نبطل الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "Hi i'd like to see dr ben salah as soon as possible", "lang": "en", "intent": "book"}
+{"text": "paiement en especes seulement", "lang": "fr", "intent": "insurance"}
+{"text": "Vous travaillez avec les mutuelles ?", "lang": "fr", "intent": "insurance"}
+{"text": "salut je cherche du travail", "lang": "fr", "intent": "out_of_scope"}
+{"text": "on peut faire un ECG chez vous", "lang": "fr", "intent": "services"}
+{"text": "is dr ben salah available january 20", "lang": "en", "intent": "doctors"}
+{"text": "السلام عليكم نعطي أسبرين لالبيبي", "lang": "ar", "intent": "medical_question"}
+{"text": "وين المركز باللضبط", "lang": "ar", "intent": "address"}
+{"text": "cnam traja3li brabi", "lang": "arabizi", "intent": "insurance"}
+{"text": "ma fille n'arrive pas a respireer", "lang": "fr", "intent": "emergency"}
+{"text": "are you open wednesday", "lang": "en", "intent": "hours"}
+{"text": "my mother is bleeding a lot", "lang": "en", "intent": "emergency"}
+{"text": "najem nbadel rendez vous l nhar ba3d ghodwa", "lang": "arabizi", "intent": "reschedule"}
+{"text": "j'ai tres mal a la poitrine s'il vous plait", "lang": "fr", "intent": "emergency"}
+{"text": "i want to cancel my appoinment please", "lang": "en", "intent": "cancel"}
+{"text": "موش روبو نحب بنادم؟", "lang": "ar", "intent": "human"}
+{"text": "نحب نقتل روحي", "lang": "ar", "intent": "emergency"}
+{"text": "aslema n9addem rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "binti yetchannej", "lang": "arabizi", "intent": "emergency"}
+{"text": "وين المركز بالضبط", "lang": "ar", "intent": "address"}
+{"text": "اهلا", "lang": "ar", "intent": "greeting"}
+{"text": "salam batalli rendez vous brabi", "lang": "arabizi", "intent": "cancel"}
+{"text": "التحاليل متاعي فيها حاجة طالعة شمعناها", "lang": "ar", "intent": "medical_question"}
+{"text": "annuler le rdv de ma bébé", "lang": "fr", "intent": "cancel"}
+{"text": "win blastkom svp", "lang": "arabizi", "intent": "address"}
+{"text": "ma tension est à 15 c'est dangereux ?", "lang": "fr", "intent": "medical_question"}
+{"text": "slm 3andi 7al9i youja3 fia 5atir wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "Aslema nheb rdv lyoum 3al 10h", "lang": "arabizi", "intent": "book"}
+{"text": "je veux parler à une vraie personne svp", "lang": "fr", "intent": "human"}
+{"text": "quels médecins travaillent chez vous", "lang": "fr", "intent": "doctors"}
+{"text": "jusqu'a quelle heure vous etes ouverts merci", "lang": "fr", "intent": "hours"}
+{"text": "وين جايين", "lang": "ar", "intent": "address"}
+{"text": "QUELS SONT VOS TARIFS STP", "lang": "fr", "intent": "prices"}
+{"text": "salam n7ib rdv ethletha 3al 10h", "lang": "arabizi", "intent": "book"}
+{"text": "aslema najem na3mel ECG 3andkom", "lang": "arabizi", "intent": "services"}
+{"text": "bojour qu'est-ce qu'on peut faire chez vous svp", "lang": "fr", "intent": "services"}
+{"text": "CAN I COME MONDY INSTEAD THANK YOU", "lang": "en", "intent": "reschedule"}
+{"text": "شكون ربح المااتش", "lang": "ar", "intent": "out_of_scope"}
+{"text": "can I see a dermatologist on the 15th", "lang": "en", "intent": "book"}
+{"text": "bonjour il y a quelqu'un", "lang": "fr", "intent": "greeting"}
+{"text": "aandi 7al9i youjaa fia 5atir wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "البيبي عندو وجيعة في صدرو", "lang": "ar", "intent": "emergency"}
+{"text": "tbi3ou telifounet", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "pendre rdv svp", "lang": "fr", "intent": "book"}
+{"text": "t5edmou nhar nhar el thnin", "lang": "arabizi", "intent": "hours"}
+{"text": "hello, do you do skin checs", "lang": "en", "intent": "services"}
+{"text": "salut il faut le carnet de vaccination", "lang": "fr", "intent": "documents"}
+{"text": "non merci", "lang": "fr", "intent": "no"}
+{"text": "نحب موعد الخميس الجاي الساعة 3", "lang": "ar", "intent": "book"}
+{"text": "شكون طبيب اللد من فضلك", "lang": "ar", "intent": "doctors"}
+{"text": "n7eb na7ki m3a l accueeil", "lang": "arabizi", "intent": "human"}
+{"text": "win el centre bedhabt", "lang": "arabizi", "intent": "address"}
+{"text": "vous êtes ouverts samedi", "lang": "fr", "intent": "hours"}
+{"text": "batel rdv mta3 nhar el thnin", "lang": "arabizi", "intent": "cancel"}
+{"text": "vous acceptez ma mutuelle", "lang": "fr", "intent": "insurance"}
+{"text": "Weldi 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "slm win blastkom", "lang": "arabizi", "intent": "address"}
+{"text": "نحب نقدم الموعد؟", "lang": "ar", "intent": "reschedule"}
+{"text": "hello, what kind of doctors are there", "lang": "en", "intent": "services"}
+{"text": "شكون طبيب الججلد", "lang": "ar", "intent": "doctors"}
+{"text": "n7eb nbatel rdv", "lang": "arabizi", "intent": "cancel"}
+{"text": "chonwa rdv eli 3andi", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "t5edmou nhar simana jeya", "lang": "arabizi", "intent": "hours"}
+{"text": "chnowa njib m3aya svp", "lang": "arabizi", "intent": "documents"}
+{"text": "good morning, I want to cancel my appoitnment", "lang": "en", "intent": "cancel"}
+{"text": "I need a consultation for my back pain", "lang": "en", "intent": "book"}
+{"text": "السلام عليكم نحب نحكي مع السكريتيرة", "lang": "ar", "intent": "human"}
+{"text": "بارك الله فيك", "lang": "ar", "intent": "goodbye"}
+{"text": "rdv mte3i mconfirmi?", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "نحب نجي الخميس الجاي الصباح", "lang": "ar", "intent": "book"}
+{"text": "i need to cancel wednesday's appointment", "lang": "en", "intent": "cancel"}
+{"text": "لالا", "lang": "ar", "intent": "no"}
+{"text": "My wife can't breathe", "lang": "en", "intent": "emergency"}
+{"text": "no don't", "lang": "en", "intent": "no"}
+{"text": "hi i need to change my appointment please", "lang": "en", "intent": "reschedule"}
+{"text": "how to find you", "lang": "en", "intent": "address"}
+{"text": "je prefere venir samedi plutot", "lang": "fr", "intent": "reschedule"}
+{"text": "kifeh nousel lkeom ya5i", "lang": "arabizi", "intent": "address"}
+{"text": "عسلاممة نجيب التحاليل القدم؟", "lang": "ar", "intent": "documents"}
+{"text": "how much insulin can I take", "lang": "en", "intent": "medical_question"}
+{"text": "bonjour, je n'ai plus besoiin du rendez-vous", "lang": "fr", "intent": "cancel"}
+{"text": "I can't make it on saturday can we change the time", "lang": "en", "intent": "reschedule"}
+{"text": "نجم نبدل الموعد لنهار نهار السبت", "lang": "ar", "intent": "reschedule"}
+{"text": "I have high blood pressure what should I do", "lang": "en", "intent": "medical_question"}
+{"text": "book me with dr Leila monday at 16:00", "lang": "en", "intent": "book"}
+{"text": "salut je ne pourrai pas venir annulez merci", "lang": "fr", "intent": "cancel"}
+{"text": "commande moi une pizza stp", "lang": "fr", "intent": "out_of_scope"}
+{"text": "can you check my booking", "lang": "en", "intent": "my_appointments"}
+{"text": "3andi dew5a chna3mel", "lang": "arabizi", "intent": "medical_question"}
+{"text": "exactement", "lang": "fr", "intent": "yes"}
+{"text": "عندي تأمين خاص", "lang": "ar", "intent": "insurance"}
+{"text": "j'ai un rdv ?", "lang": "fr", "intent": "my_appointments"}
+{"text": "شنوة الخدمات اللي عندكم من فضلك", "lang": "ar", "intent": "services"}
+{"text": "j'ai oublié l'heure de mon rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "rappelez-moi svp ?", "lang": "fr", "intent": "human"}
+{"text": "can I see a heart doctor on saturday", "lang": "en", "intent": "book"}
+{"text": "اهلا نجم نشرب أنتيبيوتيك", "lang": "ar", "intent": "medical_question"}
+{"text": "do you do blood tests thank you", "lang": "en", "intent": "services"}
+{"text": "عسلامة عندكم طبيب أطفال؟", "lang": "ar", "intent": "services"}
+{"text": "السلام عليكم وين بلاصتكم", "lang": "ar", "intent": "address"}
+{"text": "najem nechrob doliprane", "lang": "arabizi", "intent": "medical_question"}
+{"text": "ma grand-mère s'est évanoui", "lang": "fr", "intent": "emergency"}
+{"text": "الكنام ترجعلي", "lang": "ar", "intent": "insurance"}
+{"text": "where is the clinic pls", "lang": "en", "intent": "address"}
+{"text": "السلام عليكم قداش تحليل الدم", "lang": "ar", "intent": "prices"}
+{"text": "بطل OLV-DSLRJ7", "lang": "ar", "intent": "cancel"}
+{"text": "لازمني نشوف طبيب يعيشك", "lang": "ar", "intent": "book"}
+{"text": "n7eb nbatel rdv mta3 binti", "lang": "arabizi", "intent": "cancel"}
+{"text": "3andi krchi touja3 fia khatir wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "Hello, do you accept cnam", "lang": "en", "intent": "insurance"}
+{"text": "n7eb na7ki m3a 3abd", "lang": "arabizi", "intent": "human"}
+{"text": "i don't need the appointment anymore thanks", "lang": "en", "intent": "cancel"}
+{"text": "raconte moi une blague", "lang": "fr", "intent": "out_of_scope"}
+{"text": "عسلاة الخلاص كاش برك", "lang": "ar", "intent": "insurance"}
+{"text": "عندي كنام نجم نجي", "lang": "ar", "intent": "insurance"}
+{"text": "is there a slot on saturday morning thank you", "lang": "en", "intent": "book"}
+{"text": "c'est accessible en fauteuil roulant", "lang": "fr", "intent": "address"}
+{"text": "JE PEUX DONNER DU PARACÉTAMOL À MON FILE ?", "lang": "fr", "intent": "medical_question"}
+{"text": "عندي وجيععة في صدري برشا", "lang": "ar", "intent": "emergency"}
+{"text": "dr haddad y5dem nhar lerb3a", "lang": "arabizi", "intent": "doctors"}
+{"text": "عسلامة نسيت الوقت متاع الموعد من فضلك", "lang": "ar", "intent": "my_appointments"}
+{"text": "le cardiologue vient quels jours merci", "lang": "fr", "intent": "doctors"}
+{"text": "Batel rdv mta3 nhar 15", "lang": "arabizi", "intent": "cancel"}
+{"text": "نحب نأخر الموعد يعييشك", "lang": "ar", "intent": "reschedule"}
+{"text": "je préfère venir samedi plutôt", "lang": "fr", "intent": "reschedule"}
+{"text": "salut je voudrais voir dr haddad le 15 l'après-midi", "lang": "fr", "intent": "book"}
+{"text": "allô", "lang": "fr", "intent": "greeting"}
+{"text": "good evening", "lang": "en", "intent": "greeting"}
+{"text": "should I bring my previous results", "lang": "en", "intent": "documents"}
+{"text": "paiement en espèces seulement", "lang": "fr", "intent": "insurance"}
+{"text": "slm t9ablou el cnam", "lang": "arabizi", "intent": "insurance"}
+{"text": "chnoa el watha2e9 eli lezmin", "lang": "arabizi", "intent": "documents"}
+{"text": "i can't make it on the 15th can we change the time thank you", "lang": "en", "intent": "reschedule"}
+{"text": "lezemni nchouf tbib", "lang": "arabizi", "intent": "book"}
+{"text": "TA3MLOU TAL9I7", "lang": "arabizi", "intent": "services"}
+{"text": "qu'est-ce que je dois prendre pour mal au dos", "lang": "fr", "intent": "medical_question"}
+{"text": "consultation fee", "lang": "en", "intent": "prices"}
+{"text": "ma najemch nji el khmis el jey nbadlou", "lang": "arabizi", "intent": "reschedule"}
+{"text": "عندي موعد بربي", "lang": "ar", "intent": "my_appointments"}
+{"text": "شنوة ناخو لكرشي توجع فيا؟", "lang": "ar", "intent": "medical_question"}
+{"text": "3la 9adech rdv mte3i nhar el thnin", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "rajli chrab dwa barcha", "lang": "arabizi", "intent": "emergency"}
+{"text": "cancel my appointment please", "lang": "en", "intent": "cancel"}
+{"text": "بابا طاح وما فاقش", "lang": "ar", "intent": "emergency"}
+{"text": "je crois que mon fils fait un avc", "lang": "fr", "intent": "emergency"}
+{"text": "cancel it", "lang": "en", "intent": "cancel"}
+{"text": "confirm", "lang": "en", "intent": "yes"}
+{"text": "bonjour, il fait quel temps demin", "lang": "fr", "intent": "out_of_scope"}
+{"text": "bonjour mon frere saigne beaucoup", "lang": "fr", "intent": "emergency"}
+{"text": "will I be reimbursed", "lang": "en", "intent": "insurance"}
+{"text": "can you send me the location", "lang": "en", "intent": "address"}
+{"text": "عسلامة عندي حلقي يوجع فيا شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "n7eb nbatel rdv mtaa sghiri", "lang": "arabizi", "intent": "cancel"}
+{"text": "عسلامة نجم نشوف طبيب أطفال نهار 15؟", "lang": "ar", "intent": "book"}
+{"text": "salam wa9tech rendez vous mte3i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "سخانة عادي ولا", "lang": "ar", "intent": "medical_question"}
+{"text": "quel bus pour venir", "lang": "fr", "intent": "address"}
+{"text": "t5edmou nhar nhar es sebt", "lang": "arabizi", "intent": "hours"}
+{"text": "تخدمو نهار الأحد", "lang": "ar", "intent": "hours"}
+{"text": "je dois ramener ma carte d'identité", "lang": "fr", "intent": "documents"}
+{"text": "شنوة الممواعيد اللي عندي", "lang": "ar", "intent": "my_appointments"}
+{"text": "عندي كنام نجم نجي يعييشك", "lang": "ar", "intent": "insurance"}
+{"text": "نحب موعد مع طبيب الجلد من فضلك", "lang": "ar", "intent": "book"}
+{"text": "salam baba ta7 w ma fe9ch", "lang": "arabizi", "intent": "emergency"}
+{"text": "اهلا نحب نبطل الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "rdv lel tal9i7 mta3 binti", "lang": "arabizi", "intent": "book"}
+{"text": "Hey book me with dr trabelsi on the 15th at 9:30", "lang": "en", "intent": "book"}
+{"text": "dr Amira est là le 15", "lang": "fr", "intent": "doctors"}
+{"text": "no I can't", "lang": "en", "intent": "no"}
+{"text": "my daughter collapsed and is not responding", "lang": "en", "intent": "emergency"}
+{"text": "نحب نبدل الموعد؟", "lang": "ar", "intent": "reschedule"}
+{"text": "bonjour, annuleer olv-yww49a", "lang": "fr", "intent": "cancel"}
+{"text": "hi cancel it", "lang": "en", "intent": "cancel"}
+{"text": "quels medecins travaillent chez vous", "lang": "fr", "intent": "doctors"}
+{"text": "do you do follow-up visits", "lang": "en", "intent": "services"}
+{"text": "are you open on the 15th", "lang": "en", "intent": "hours"}
+{"text": "my upcoming appointments", "lang": "en", "intent": "my_appointments"}
+{"text": "نحب موعد لبنتي مع طبيب اللأطفال", "lang": "ar", "intent": "book"}
+{"text": "nheb nchouf dr trabeli fi a9rab wa9t", "lang": "arabizi", "intent": "book"}
+{"text": "تعملو التلقيح للصغار", "lang": "ar", "intent": "services"}
+{"text": "vous acceptez ma mtuelle", "lang": "fr", "intent": "insurance"}
+{"text": "chnowa el watha2e9 eli lezmin brabi", "lang": "arabizi", "intent": "documents"}
+{"text": "je crois que mon mari fait un AVC", "lang": "fr", "intent": "emergency"}
+{"text": "deplacer mon rdv a samedi", "lang": "fr", "intent": "reschedule"}
+{"text": "quelles spécialités avez-vous", "lang": "fr", "intent": "services"}
+{"text": "راجلي عندو وجيعة في صدرو", "lang": "ar", "intent": "emergency"}
+{"text": "اطلبلي بيتزا", "lang": "ar", "intent": "out_of_scope"}
+{"text": "عندكم طبيب قلب", "lang": "ar", "intent": "services"}
+{"text": "passez-moi l'accueil ?", "lang": "fr", "intent": "human"}
+{"text": "c'est où le centre médical", "lang": "fr", "intent": "address"}
+{"text": "ya3tik sa7a", "lang": "arabizi", "intent": "goodbye"}
+{"text": "hi", "lang": "en", "intent": "greeting"}
+{"text": "I can't breathe", "lang": "en", "intent": "emergency"}
+{"text": "opening hours please", "lang": "en", "intent": "hours"}
+{"text": "شنوة الاختصاصات؟", "lang": "ar", "intent": "services"}
+{"text": "حالين اليوم", "lang": "ar", "intent": "hours"}
+{"text": "salam 3alikom", "lang": "arabizi", "intent": "greeting"}
+{"text": "قريب من شنوة", "lang": "ar", "intent": "address"}
+{"text": "نحب نأخر الموعد", "lang": "ar", "intent": "reschedule"}
+{"text": "batlou y3aychek", "lang": "arabizi", "intent": "cancel"}
+{"text": "bonjour", "lang": "fr", "intent": "greeting"}
+{"text": "i need to change my appointment?", "lang": "en", "intent": "reschedule"}
+{"text": "mouch robot n7eb bnedem", "lang": "arabizi", "intent": "human"}
+{"text": "Salut c'est possile mercredi ? svp", "lang": "fr", "intent": "book"}
+{"text": "no thnak you", "lang": "en", "intent": "no"}
+{"text": "au secours mon fils ne répond plus", "lang": "fr", "intent": "emergency"}
+{"text": "supprimer ma reservation", "lang": "fr", "intent": "cancel"}
+{"text": "c'est possible cette semine ?", "lang": "fr", "intent": "book"}
+{"text": "hello, i forgot the time of my appointment pls", "lang": "en", "intent": "my_appointments"}
+{"text": "lé", "lang": "arabizi", "intent": "no"}
+{"text": "je peux donner de l'augmentin à mon fils ?", "lang": "fr", "intent": "medical_question"}
+{"text": "vous ouvrez à quelle heure", "lang": "fr", "intent": "hours"}
+{"text": "deplacer mon rdv a mardi prochain", "lang": "fr", "intent": "reschedule"}
+{"text": "j'ai oublié l'heure de mon rendez-vous s'il vous plaît", "lang": "fr", "intent": "my_appointments"}
+{"text": "je veux parler a quelqu'un", "lang": "fr", "intent": "human"}
+{"text": "batel rdv mta3 el khmis el jey", "lang": "arabizi", "intent": "cancel"}
+{"text": "bonjour, il y a un dermatologue", "lang": "fr", "intent": "services"}
+{"text": "do I have an appointment", "lang": "en", "intent": "my_appointments"}
+{"text": "quelle est votre adresse", "lang": "fr", "intent": "address"}
+{"text": "Trif consultation", "lang": "fr", "intent": "prices"}
+{"text": "good morning, i need to cancel this friday's appointment", "lang": "en", "intent": "cancel"}
+{"text": "are you open today", "lang": "en", "intent": "hours"}
+{"text": "une prise de sang après-demain matin", "lang": "fr", "intent": "book"}
+{"text": "any availability today?", "lang": "en", "intent": "book"}
+{"text": "اهلا التحاليل متاعي فيها حاجة طالعة شمعناها", "lang": "ar", "intent": "medical_question"}
+{"text": "lezemni nchouf tbib?", "lang": "arabizi", "intent": "book"}
+{"text": "nope", "lang": "en", "intent": "no"}
+{"text": "my daughter swallowed pills", "lang": "en", "intent": "emergency"}
+{"text": "n7eb nji nhar es sebt la3chiya", "lang": "arabizi", "intent": "book"}
+{"text": "اهلا قداش الكونسيلتاسيون", "lang": "ar", "intent": "prices"}
+{"text": "n7eb nji lyoum 3chiya?", "lang": "arabizi", "intent": "book"}
+{"text": "لازمني بطاقة التعريف يعيشك", "lang": "ar", "intent": "documents"}
+{"text": "t9ablou l assurance ya5i", "lang": "arabizi", "intent": "insurance"}
+{"text": "weldi yetchannej", "lang": "arabizi", "intent": "emergency"}
+{"text": "le cardiologue vient quels jours", "lang": "fr", "intent": "doctors"}
+{"text": "nkhalles bel carte", "lang": "arabizi", "intent": "insurance"}
+{"text": "n7eb na3mel ta7lil dem simana jeya", "lang": "arabizi", "intent": "book"}
+{"text": "vous avez un cardiologue", "lang": "fr", "intent": "services"}
+{"text": "طبيبة الأفطال تخدم السبت", "lang": "ar", "intent": "doctors"}
+{"text": "je peux donner de l'ibuprofène à mon petite ?", "lang": "fr", "intent": "medical_question"}
+{"text": "نحب نحكي مع السكريتيرة", "lang": "ar", "intent": "human"}
+{"text": "can i come january 20 instead", "lang": "en", "intent": "reschedule"}
+{"text": "il faut une lettre d'orientation stp", "lang": "fr", "intent": "documents"}
+{"text": "un créneau la semaine prochaine à 8h", "lang": "fr", "intent": "book"}
+{"text": "slm nbatel OLV-TDNJYN ya5i", "lang": "arabizi", "intent": "cancel"}
+{"text": "شنوة نجيب معايا", "lang": "ar", "intent": "documents"}
+{"text": "ey haka", "lang": "arabizi", "intent": "yes"}
+{"text": "نحب موعد لالصغير مع طبيب الأطال", "lang": "ar", "intent": "book"}
+{"text": "نحب نشوف طبيب اصلغار في أقرب وقت", "lang": "ar", "intent": "book"}
+{"text": "hi let me talk to the secrtary", "lang": "en", "intent": "human"}
+{"text": "famma blassa nhar el khmis ya5i", "lang": "arabizi", "intent": "book"}
+{"text": "ma najemch", "lang": "arabizi", "intent": "no"}
+{"text": "hey do you sell phones", "lang": "en", "intent": "out_of_scope"}
+{"text": "can i come monday instead", "lang": "en", "intent": "reschedule"}
+{"text": "3la 9adech rdv mte3i lerb3a", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "what is a normal blood pressure", "lang": "en", "intent": "medical_question"}
+{"text": "j'ai besoin de voir un medecin", "lang": "fr", "intent": "book"}
+{"text": "slm batalli rdv brbi", "lang": "arabizi", "intent": "cancel"}
+{"text": "بدل الموعد OLV-8P4VPK", "lang": "ar", "intent": "reschedule"}
+{"text": "thank you", "lang": "en", "intent": "goodbye"}
+{"text": "carnet de soins lezem ya5i", "lang": "arabizi", "intent": "insurance"}
+{"text": "tarif consultation stp", "lang": "fr", "intent": "prices"}
+{"text": "can i come on the 15th instead thank you", "lang": "en", "intent": "reschedule"}
+{"text": "salut annuler le rdv de ma bébé", "lang": "fr", "intent": "cancel"}
+{"text": "can I come on tuesday instead", "lang": "en", "intent": "reschedule"}
+{"text": "vous êtes où exactement", "lang": "fr", "intent": "address"}
+{"text": "I need to change my appointment", "lang": "en", "intent": "reschedule"}
+{"text": "ma flle saigne beaucoup ?", "lang": "fr", "intent": "emergency"}
+{"text": "good morning, do you do blood tests", "lang": "en", "intent": "services"}
+{"text": "I'd like a check-up for my little boy?", "lang": "en", "intent": "book"}
+{"text": "slm 7awel rdv l nhar 15", "lang": "arabizi", "intent": "reschedule"}
+{"text": "please cancel OLV-ARDQAR", "lang": "en", "intent": "cancel"}
+{"text": "une prise de sang mardi prochain matin", "lang": "fr", "intent": "book"}
+{"text": "ok confirm", "lang": "en", "intent": "yes"}
+{"text": "my wife has chest pain", "lang": "en", "intent": "emergency"}
+{"text": "hello, first visit with a pediatrician thanks", "lang": "en", "intent": "book"}
+{"text": "bonjour, quel médicament pour la diarréhe", "lang": "fr", "intent": "medical_question"}
+{"text": "Do i need antibiotics for back pain", "lang": "en", "intent": "medical_question"}
+{"text": "موش مناسب", "lang": "ar", "intent": "no"}
+{"text": "combien de de l'ibuprofène je peux prendre", "lang": "fr", "intent": "medical_question"}
+{"text": "reschedule my appointment please", "lang": "en", "intent": "reschedule"}
+{"text": "d'accord", "lang": "fr", "intent": "yes"}
+{"text": "Quel medicament pour des demangeaisons", "lang": "fr", "intent": "medical_question"}
+{"text": "comment venir chez vous stp", "lang": "fr", "intent": "address"}
+{"text": "is it normal to have back pain please", "lang": "en", "intent": "medical_question"}
+{"text": "bonjour monsieur", "lang": "fr", "intent": "greeting"}
+{"text": "نجم نعمل تخطيط القلب عندكم", "lang": "ar", "intent": "services"}
+{"text": "yep", "lang": "en", "intent": "yes"}
+{"text": "بقداش طبيب القلب", "lang": "ar", "intent": "prices"}
+{"text": "je souhaiterais consulter pour une douleur au genou", "lang": "fr", "intent": "book"}
+{"text": "bjr annulez le", "lang": "fr", "intent": "cancel"}
+{"text": "non pas celui-la", "lang": "fr", "intent": "no"}
+{"text": "aslema chnowa esmek ya5i", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "نحب موعد مع الدكتور الجزيري", "lang": "ar", "intent": "book"}
+{"text": "السلام عليكم عندي وجيعة في صدري برشا", "lang": "ar", "intent": "emergency"}
+{"text": "n7eb rdv l sghiri 3and pédiatre", "lang": "arabizi", "intent": "book"}
+{"text": "quel medicament pour de la tension svp", "lang": "fr", "intent": "medical_question"}
+{"text": "hey i need a consultation for my back pain", "lang": "en", "intent": "book"}
+{"text": "نحب نبطل المعد", "lang": "ar", "intent": "cancel"}
+{"text": "hi is dr Jaziri available on the 15th", "lang": "en", "intent": "doctors"}
+{"text": "slm", "lang": "arabizi", "intent": "greeting"}
+{"text": "I want to cancel my appointment", "lang": "en", "intent": "cancel"}
+{"text": "شنوة الوثائق اللزمة", "lang": "ar", "intent": "documents"}
+{"text": "شكون الأطباء اللي عندكم", "lang": "ar", "intent": "doctors"}
+{"text": "نجيب التحاليل القدم", "lang": "ar", "intent": "documents"}
+{"text": "nsit wa9t rdv", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "ahla batlou", "lang": "arabizi", "intent": "cancel"}
+{"text": "changer le rdv de mon petite ?", "lang": "fr", "intent": "reschedule"}
+{"text": "is it accessible for wheelchairs", "lang": "en", "intent": "address"}
+{"text": "نجم نبدل الموعد لنهار الخميس الجاي", "lang": "ar", "intent": "reschedule"}
+{"text": "najem nbadel rdv l nhar ghodwa brabi", "lang": "arabizi", "intent": "reschedule"}
+{"text": "hey I need to see a doctor", "lang": "en", "intent": "book"}
+{"text": "t5edmou nhar simana jeya brabi", "lang": "arabizi", "intent": "hours"}
+{"text": "c'est grave d'avoir de la tension ? ?", "lang": "fr", "intent": "medical_question"}
+{"text": "do I need antibiotics for chest tightness when I run", "lang": "en", "intent": "medical_question"}
+{"text": "el bebe 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "ما نجمش نتنفس بربي", "lang": "ar", "intent": "emergency"}
+{"text": "n7eb nbadel rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "Dr kaim mawjoud ghodwa?", "lang": "arabizi", "intent": "doctors"}
+{"text": "il me faut un antibiotique pour mal au dos ?", "lang": "fr", "intent": "medical_question"}
+{"text": "شكون ربح المتش", "lang": "ar", "intent": "out_of_scope"}
+{"text": "let me talk to the secretary", "lang": "en", "intent": "human"}
+{"text": "تقبلو التأمين", "lang": "ar", "intent": "insurance"}
+{"text": "changer le rdv de mon petite", "lang": "fr", "intent": "reschedule"}
+{"text": "modifier l'heure de mon rdv", "lang": "fr", "intent": "reschedule"}
+{"text": "mon fils a une douleur à la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "Hi did my booking go through", "lang": "en", "intent": "my_appointments"}
+{"text": "3tini rdv brabi brabi", "lang": "arabizi", "intent": "book"}
+{"text": "je peux prendre du spasfon ? merci", "lang": "fr", "intent": "medical_question"}
+{"text": "c'est nomal d'avoir de la fièvre ?", "lang": "fr", "intent": "medical_question"}
+{"text": "بطللي الموعد بربي", "lang": "ar", "intent": "cancel"}
+{"text": "j'ai mal au ventre je fais quoi", "lang": "fr", "intent": "medical_question"}
+{"text": "I'd like to see Dr Jaziri as soon as possible", "lang": "en", "intent": "book"}
+{"text": "when is dr Gharbi in", "lang": "en", "intent": "doctors"}
+{"text": "list of doctors please", "lang": "en", "intent": "doctors"}
+{"text": "vous etes ou exacttement", "lang": "fr", "intent": "address"}
+{"text": "oui c'est ça", "lang": "fr", "intent": "yes"}
+{"text": "hey how does reimbursement work", "lang": "en", "intent": "insurance"}
+{"text": "qules médecins travaillent chez vous", "lang": "fr", "intent": "doctors"}
+{"text": "تقبلو المتيال", "lang": "ar", "intent": "insurance"}
+{"text": "على قداش الموعد متاعي نهار السبت", "lang": "ar", "intent": "my_appointments"}
+{"text": "je dois ramenr ma carte d'identite", "lang": "fr", "intent": "documents"}
+{"text": "je ne pourrai pas venir annulez", "lang": "fr", "intent": "cancel"}
+{"text": "مرتي ما ينجمش يتنفس", "lang": "ar", "intent": "emergency"}
+{"text": "win el cabinet", "lang": "arabizi", "intent": "address"}
+{"text": "najem na3mel ECG 3andkom", "lang": "arabizi", "intent": "services"}
+{"text": "vous travaillez avec les mutuelles", "lang": "fr", "intent": "insurance"}
+{"text": "au revior", "lang": "fr", "intent": "goodbye"}
+{"text": "ENA DWA L DHAHRI YOUJA3 FIA YA5I", "lang": "arabizi", "intent": "medical_question"}
+{"text": "Najem nchouf tbib 9alb nhar 15 brabi", "lang": "arabizi", "intent": "book"}
+{"text": "prenndre rdv svp", "lang": "fr", "intent": "book"}
+{"text": "i have stomach pain what should i do", "lang": "en", "intent": "medical_question"}
+{"text": "n7ib maw3ed", "lang": "arabizi", "intent": "book"}
+{"text": "c'est ou le centrre medical svp", "lang": "fr", "intent": "address"}
+{"text": "behi a3mel", "lang": "arabizi", "intent": "yes"}
+{"text": "قداش عمرك", "lang": "ar", "intent": "out_of_scope"}
+{"text": "je veux parler à quelqu'un", "lang": "fr", "intent": "human"}
+{"text": "c'est quoi la capitale de l'italie stp", "lang": "fr", "intent": "out_of_scope"}
+{"text": "Ena dwa l dhahri youja3 fia", "lang": "arabizi", "intent": "medical_question"}
+{"text": "move my appointment olv-78xvzm", "lang": "en", "intent": "reschedule"}
+{"text": "موش روبو نحب بنادم", "lang": "ar", "intent": "human"}
+{"text": "قداش الكونسيلتاسيون", "lang": "ar", "intent": "prices"}
+{"text": "9adech ta7lil dem", "lang": "arabizi", "intent": "prices"}
+{"text": "n7eb na5ou rdv", "lang": "arabizi", "intent": "book"}
+{"text": "اوكي", "lang": "ar", "intent": "yes"}
+{"text": "Il faut une letre d'orientation", "lang": "fr", "intent": "documents"}
+{"text": "je suis assure cnam", "lang": "fr", "intent": "insurance"}
+{"text": "meric bye", "lang": "fr", "intent": "goodbye"}
+{"text": "LE DOCTEUR JAZIRI TRAVAILLE QUELS JOURS", "lang": "fr", "intent": "doctors"}
+{"text": "el bebe ta7 w ma fe9ch?", "lang": "arabizi", "intent": "emergency"}
+{"text": "نحب نجي ايوم بعد الظهر", "lang": "ar", "intent": "book"}
+{"text": "is there parking", "lang": "en", "intent": "address"}
+{"text": "hello, i'd like to see a gp as soon as possible", "lang": "en", "intent": "book"}
+{"text": "تخدمو في العطل", "lang": "ar", "intent": "hours"}
+{"text": "7allin lyoum", "lang": "arabizi", "intent": "hours"}
+{"text": "qu'est-ce qu'on peut faire chez vous", "lang": "fr", "intent": "services"}
+{"text": "Slm batalli rdv brabi", "lang": "arabizi", "intent": "cancel"}
+{"text": "hi I want to book an apppointment", "lang": "en", "intent": "book"}
+{"text": "okay", "lang": "en", "intent": "yes"}
+{"text": "aslema nlawej 3la 5edma svp", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "3tini rdv 3afak", "lang": "arabizi", "intent": "book"}
+{"text": "السلام عليكم وين جايين بربي", "lang": "ar", "intent": "address"}
+{"text": "il y a une femme medecin", "lang": "fr", "intent": "doctors"}
+{"text": "mon rdv est confirmé ?", "lang": "fr", "intent": "my_appointments"}
+{"text": "eyh", "lang": "arabizi", "intent": "yes"}
+{"text": "je veux parler à une vraie personne", "lang": "fr", "intent": "human"}
+{"text": "passez-moi l'accueil", "lang": "fr", "intent": "human"}
+{"text": "chnowa el watha2e9 eli lezmin", "lang": "arabizi", "intent": "documents"}
+{"text": "il y a un parking", "lang": "fr", "intent": "address"}
+{"text": "نحب نشوف الدكتورة بن صالح في أقرب وقت", "lang": "ar", "intent": "book"}
+{"text": "راجلي ينزف برشا", "lang": "ar", "intent": "emergency"}
+{"text": "ommi yenzef barcha svp", "lang": "arabizi", "intent": "emergency"}
+{"text": "binti 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "شكون الأطباء اللي عندم", "lang": "ar", "intent": "doctors"}
+{"text": "baba 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "عسلامة شنوة اسمك", "lang": "ar", "intent": "out_of_scope"}
+{"text": "push my appointment to the afternoon", "lang": "en", "intent": "reschedule"}
+{"text": "quel bus pour veenir", "lang": "fr", "intent": "address"}
+{"text": "my father has chest pain", "lang": "en", "intent": "emergency"}
+{"text": "sba7 el 5ir", "lang": "arabizi", "intent": "greeting"}
+{"text": "do you vaccinate children", "lang": "en", "intent": "services"}
+{"text": "I can't make it on monday can we change the time", "lang": "en", "intent": "reschedule"}
+{"text": "perfect", "lang": "en", "intent": "yes"}
+{"text": "aslema nheb nahki m3a secrétaire ya5i", "lang": "arabizi", "intent": "human"}
+{"text": "نحب موعد لالبيبي مع طبيب الأطفال بربي", "lang": "ar", "intent": "book"}
+{"text": "شنوة الوثائق اللازمة", "lang": "ar", "intent": "documents"}
+{"text": "hi there", "lang": "en", "intent": "greeting"}
+{"text": "vous faites les prises de sang", "lang": "fr", "intent": "services"}
+{"text": "qu'est-ce que je dois apporter", "lang": "fr", "intent": "documents"}
+{"text": "نحب نجي غدوة بعد الظهر", "lang": "ar", "intent": "book"}
+{"text": "نحب نبطل الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "VOUS ETES OU EXACTEMENT", "lang": "fr", "intent": "address"}
+{"text": "je ramène mes anciennes analyses merci", "lang": "fr", "intent": "documents"}
+{"text": "7ad ykalemni ya5i", "lang": "arabizi", "intent": "human"}
+{"text": "vous prenez l'assurance", "lang": "fr", "intent": "insurance"}
+{"text": "which medicine is good for a fever", "lang": "en", "intent": "medical_question"}
+{"text": "شنوة الخمات اللي عندكم", "lang": "ar", "intent": "services"}
+{"text": "بطللي الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "نحب موعد نهار السبت على 4", "lang": "ar", "intent": "book"}
+{"text": "slm pédiatre t5dem nhar es sebt", "lang": "arabizi", "intent": "doctors"}
+{"text": "slm b9adech tbib el 9alb", "lang": "arabizi", "intent": "prices"}
+{"text": "n7eb rdv m3a tbib jeld", "lang": "arabizi", "intent": "book"}
+{"text": "tu es un robot ?", "lang": "fr", "intent": "out_of_scope"}
+{"text": "j'ai oublié l'heure de mon rendez-vous merci", "lang": "fr", "intent": "my_appointments"}
+{"text": "CA MARCHE", "lang": "fr", "intent": "yes"}
+{"text": "عندي موعد؟", "lang": "ar", "intent": "my_appointments"}
+{"text": "annuler rdv brabi?", "lang": "arabizi", "intent": "cancel"}
+{"text": "الدكتور حداد يخدم نهار الثلاثاء", "lang": "ar", "intent": "doctors"}
+{"text": "aucun", "lang": "fr", "intent": "no"}
+{"text": "3la 9adech t7ellou", "lang": "arabizi", "intent": "hours"}
+{"text": "ok merci", "lang": "fr", "intent": "goodbye"}
+{"text": "najem nechrob augmentin", "lang": "arabizi", "intent": "medical_question"}
+{"text": "cncel my baby's appointment", "lang": "en", "intent": "cancel"}
+{"text": "est-ce que je peux changer mon rdv", "lang": "fr", "intent": "reschedule"}
+{"text": "اهلا عندي الضغط طالع شنعمل من فضلك", "lang": "ar", "intent": "medical_question"}
+{"text": "اهلا بطللي الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "hello, can i come mondaay at 9:30", "lang": "en", "intent": "book"}
+{"text": "ahla famma dermato", "lang": "arabizi", "intent": "services"}
+{"text": "3andi tension tal3a khatir wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "نحب نحكي مع الاستقبال", "lang": "ar", "intent": "human"}
+{"text": "hey i can't breathe", "lang": "en", "intent": "emergency"}
+{"text": "win jeyin", "lang": "arabizi", "intent": "address"}
+{"text": "je ramènne mes anciennes analyses s'il vous plaît", "lang": "fr", "intent": "documents"}
+{"text": "what's your name", "lang": "en", "intent": "out_of_scope"}
+{"text": "rdv pour mon petite chez la pédiatre", "lang": "fr", "intent": "book"}
+{"text": "شنوة العنوان متاعكم من فضلك", "lang": "ar", "intent": "address"}
+{"text": "n7eb naamel ECG", "lang": "arabizi", "intent": "book"}
+{"text": "hello, do I have an appointment thanks", "lang": "en", "intent": "my_appointments"}
+{"text": "ahla bik", "lang": "arabizi", "intent": "greeting"}
+{"text": "chnowa njib m3aya", "lang": "arabizi", "intent": "documents"}
+{"text": "which medicine is good for high blood pressure", "lang": "en", "intent": "medical_question"}
+{"text": "نجم نشرب أنتيبيوتيك", "lang": "ar", "intent": "medical_question"}
+{"text": "do you have a pediatrician", "lang": "en", "intent": "services"}
+{"text": "hello?", "lang": "en", "intent": "greeting"}
+{"text": "merci beaucoup", "lang": "fr", "intent": "goodbye"}
+{"text": "اعطيني موعد من فضلك", "lang": "ar", "intent": "book"}
+{"text": "good morning, opening hours please", "lang": "en", "intent": "hours"}
+{"text": "عسلمة نحب نبطل الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "je peux voir un cardiologue le 20 janvier", "lang": "fr", "intent": "book"}
+{"text": "bonjour annulez le s'il vous plait", "lang": "fr", "intent": "cancel"}
+{"text": "hey I need an appointment for my baby with the pediatrician", "lang": "en", "intent": "book"}
+{"text": "بطل الموعد متاع الجمعة الجاية", "lang": "ar", "intent": "cancel"}
+{"text": "réserver une consultation", "lang": "fr", "intent": "book"}
+{"text": "عندكم طبيب قلب من فضلك", "lang": "ar", "intent": "services"}
+{"text": "dr amira y5dem nhar ethletha y3aychek", "lang": "arabizi", "intent": "doctors"}
+{"text": "بطل OLV-K9WSVQ", "lang": "ar", "intent": "cancel"}
+{"text": "3andi 7boub fi badni chna3mel?", "lang": "arabizi", "intent": "medical_question"}
+{"text": "je voudrais un rdv le plus tôt possible", "lang": "fr", "intent": "book"}
+{"text": "what do I need for my baby's appointment", "lang": "en", "intent": "documents"}
+{"text": "hello, what is my appointment reference pls", "lang": "en", "intent": "my_appointments"}
+{"text": "ok parfait", "lang": "fr", "intent": "yes"}
+{"text": "my wife has blue lips", "lang": "en", "intent": "emergency"}
+{"text": "hi my upcoming appointments", "lang": "en", "intent": "my_appointments"}
+{"text": "لا خليا", "lang": "ar", "intent": "no"}
+{"text": "9adeh el visite 3and pédiatre", "lang": "arabizi", "intent": "prices"}
+{"text": "who won the match", "lang": "en", "intent": "out_of_scope"}
+{"text": "behi", "lang": "arabizi", "intent": "yes"}
+{"text": "my husband is having a seizure", "lang": "en", "intent": "emergency"}
+{"text": "n7eb nbatel rdv mta3 weldi y3aychek", "lang": "arabizi", "intent": "cancel"}
+{"text": "hello, i'd like a check-up for my little boy", "lang": "en", "intent": "book"}
+{"text": "tarif consultation", "lang": "fr", "intent": "prices"}
+{"text": "correct", "lang": "en", "intent": "yes"}
+{"text": "my baby has blue lips", "lang": "en", "intent": "emergency"}
+{"text": "hello", "lang": "en", "intent": "greeting"}
+{"text": "bjr changer le rdv de mon petit", "lang": "fr", "intent": "reschedule"}
+{"text": "le cabinet est ouvert aujourd'hui", "lang": "fr", "intent": "hours"}
+{"text": "yes that's right", "lang": "en", "intent": "yes"}
+{"text": "شنوة نجيب لولدي", "lang": "ar", "intent": "documents"}
+{"text": "chkoun reb7 el match", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "prendre rdv svp", "lang": "fr", "intent": "book"}
+{"text": "السلام عليكم بطل OLV-HJRP6L", "lang": "ar", "intent": "cancel"}
+{"text": "thanks a lot", "lang": "en", "intent": "goodbye"}
+{"text": "alrght", "lang": "en", "intent": "yes"}
+{"text": "chnowa na5ou l tension tal3a svp", "lang": "arabizi", "intent": "medical_question"}
+{"text": "how much is a consultation", "lang": "en", "intent": "prices"}
+{"text": "non", "lang": "fr", "intent": "no"}
+{"text": "تعملو التلقيح للصغار؟", "lang": "ar", "intent": "services"}
+{"text": "عسلامة نحب نبدل موعد البيبي", "lang": "ar", "intent": "reschedule"}
+{"text": "vous fermez à quelle heure", "lang": "fr", "intent": "hours"}
+{"text": "quel medicmaent pour des vertiges", "lang": "fr", "intent": "medical_question"}
+{"text": "ahla nkaddem rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "translate this for me", "lang": "en", "intent": "out_of_scope"}
+{"text": "batel rdv mta3 el jem3a el jeya", "lang": "arabizi", "intent": "cancel"}
+{"text": "merci bonne soiree", "lang": "fr", "intent": "goodbye"}
+{"text": "merci bye", "lang": "fr", "intent": "goodbye"}
+{"text": "chnowa lezem njib lel rdv", "lang": "arabizi", "intent": "documents"}
+{"text": "عسلامة عندي موعد من فضلك", "lang": "ar", "intent": "my_appointments"}
+{"text": "السلام عليكم اعطيني موعد من فضلك", "lang": "ar", "intent": "book"}
+{"text": "delete my booking", "lang": "en", "intent": "cancel"}
+{"text": "عندي الضغط طالع شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "weldi ta7 w ma fe9ch", "lang": "arabizi", "intent": "emergency"}
+{"text": "salem", "lang": "arabizi", "intent": "greeting"}
+{"text": "is it coverred by CNAM", "lang": "en", "intent": "insurance"}
+{"text": "mon rdv est confirme ?", "lang": "fr", "intent": "my_appointments"}
+{"text": "bonjour, faut-il le bulletin de soins", "lang": "fr", "intent": "documents"}
+{"text": "quels sont vos tarifs", "lang": "fr", "intent": "prices"}
+{"text": "good morning, first visit with a pediatrician", "lang": "en", "intent": "book"}
+{"text": "ey behi", "lang": "arabizi", "intent": "yes"}
+{"text": "how much does the dermatologist cost?", "lang": "en", "intent": "prices"}
+{"text": "good morning, do you accept cash only pls", "lang": "en", "intent": "insurance"}
+{"text": "ايه اعملا", "lang": "ar", "intent": "yes"}
+{"text": "je crois que ma femme fait un avc", "lang": "fr", "intent": "emergency"}
+{"text": "What time is my appointment on saturday", "lang": "en", "intent": "my_appointments"}
+{"text": "I won't be able to come please cancel", "lang": "en", "intent": "cancel"}
+{"text": "7allin lyoum svp", "lang": "arabizi", "intent": "hours"}
+{"text": "PREMIER RENDEZ-VOUS CHEZ LE GENERALISTE", "lang": "fr", "intent": "book"}
+{"text": "hi I need to cancel today's appointment", "lang": "en", "intent": "cancel"}
+{"text": "nheb rdv m3a dr gharbi nhar el khmis?", "lang": "arabizi", "intent": "book"}
+{"text": "n7eb nji el jem3a el jeya 3chiya", "lang": "arabizi", "intent": "book"}
+{"text": "اهلا تقبلو التأمين", "lang": "ar", "intent": "insurance"}
+{"text": "je n'arrive plus a respirer merci", "lang": "fr", "intent": "emergency"}
+{"text": "address please", "lang": "en", "intent": "address"}
+{"text": "salut je ne peux pas venir aujourd'hui on peut changer", "lang": "fr", "intent": "reschedule"}
+{"text": "hello, how much does the heart doctor cost", "lang": "en", "intent": "prices"}
+{"text": "rdv mte3i nheb nbadlou", "lang": "arabizi", "intent": "reschedule"}
+{"text": "عسلامة نحب موعد نهار الاثنين على 9 و نص", "lang": "ar", "intent": "book"}
+{"text": "عسلامة حد يكلمني بربي", "lang": "ar", "intent": "human"}
+{"text": "اهلا نعطي دويلبران لبنتي؟", "lang": "ar", "intent": "medical_question"}
+{"text": "book me with dr Gharbi this week at 11 o'clock", "lang": "en", "intent": "book"}
+{"text": "wa9tech rdv mte3i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "do I need my ID", "lang": "en", "intent": "documents"}
+{"text": "i'd like to reschedule olv-gvgm84 to tomorrow", "lang": "en", "intent": "reschedule"}
+{"text": "ahla", "lang": "arabizi", "intent": "greeting"}
+{"text": "bjr vous frmez à midi", "lang": "fr", "intent": "hours"}
+{"text": "9adech ta7lil dem y3aychek", "lang": "arabizi", "intent": "prices"}
+{"text": "combien la visite de contrôle", "lang": "fr", "intent": "prices"}
+{"text": "bonjour je souhaiterais consulter pour une doleur au genou s'il vous plaît", "lang": "fr", "intent": "book"}
+{"text": "Which days is the cardiologist there?", "lang": "en", "intent": "doctors"}
+{"text": "باهي", "lang": "ar", "intent": "yes"}
+{"text": "Salam chnowa na5ou l kerchi touja3 fia svp", "lang": "arabizi", "intent": "medical_question"}
+{"text": "were are you located", "lang": "en", "intent": "address"}
+{"text": "i won't be able to come please cancel pls", "lang": "en", "intent": "cancel"}
+{"text": "j'ai un rdv ? svp", "lang": "fr", "intent": "my_appointments"}
+{"text": "otlobli pizza", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "helo", "lang": "en", "intent": "greeting"}
+{"text": "n7eb nadel rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "bye", "lang": "en", "intent": "goodbye"}
+{"text": "batlou", "lang": "arabizi", "intent": "cancel"}
+{"text": "c'est remboursé par la CNAM", "lang": "fr", "intent": "insurance"}
+{"text": "bonjour, combien de de l'ibuprofène je peux prendre", "lang": "fr", "intent": "medical_question"}
+{"text": "aslema nkhalles bel carte", "lang": "arabizi", "intent": "insurance"}
+{"text": "slm 3andkom tbib kalb", "lang": "arabizi", "intent": "services"}
+{"text": "mercci", "lang": "arabizi", "intent": "goodbye"}
+{"text": "do I need antibiotics for stomach pain", "lang": "en", "intent": "medical_question"}
+{"text": "ahla ab3athli localisation", "lang": "arabizi", "intent": "address"}
+{"text": "نحب نقتل روحي؟", "lang": "ar", "intent": "emergency"}
+{"text": "اهلا اعطيني موعد من فضلك", "lang": "ar", "intent": "book"}
+{"text": "vous pouvez vérifier ma réservation", "lang": "fr", "intent": "my_appointments"}
+{"text": "bjr combien de de l'ibuprofene je peux prendre", "lang": "fr", "intent": "medical_question"}
+{"text": "annuler le rdv de ma fils", "lang": "fr", "intent": "cancel"}
+{"text": "do I have an appointment thanks", "lang": "en", "intent": "my_appointments"}
+{"text": "9adech tahlil dem", "lang": "arabizi", "intent": "prices"}
+{"text": "j'ai un rdv ? ?", "lang": "fr", "intent": "my_appointments"}
+{"text": "t5edmou fel 3otla", "lang": "arabizi", "intent": "hours"}
+{"text": "RAJLI YENZEF BARCHA", "lang": "arabizi", "intent": "emergency"}
+{"text": "I want a real person", "lang": "en", "intent": "human"}
+{"text": "dr haddad y5dem nhar nhar el thnin brabi", "lang": "arabizi", "intent": "doctors"}
+{"text": "bjr vous faites les bilans", "lang": "fr", "intent": "services"}
+{"text": "can I give aspirin to my son", "lang": "en", "intent": "medical_question"}
+{"text": "I'd like a check-up for my son", "lang": "en", "intent": "book"}
+{"text": "tu t'appelles comment", "lang": "fr", "intent": "out_of_scope"}
+{"text": "hello is anyone there", "lang": "en", "intent": "greeting"}
+{"text": "asema famma rdv nhar 15?", "lang": "arabizi", "intent": "book"}
+{"text": "salut déplacer mon rdv à cette semaine", "lang": "fr", "intent": "reschedule"}
+{"text": "salam cnam traja3li?", "lang": "arabizi", "intent": "insurance"}
+{"text": "اعطيني موعد من فضلك بربي", "lang": "ar", "intent": "book"}
+{"text": "فما بلاصة السيمانة الجاية", "lang": "ar", "intent": "book"}
+{"text": "do you have a dermatologist", "lang": "en", "intent": "services"}
+{"text": "صباح الير", "lang": "ar", "intent": "greeting"}
+{"text": "envoyez moi la localisation", "lang": "fr", "intent": "address"}
+{"text": "موش هكا", "lang": "ar", "intent": "no"}
+{"text": "hey what do I need for my kid's appointment", "lang": "en", "intent": "documents"}
+{"text": "اهلا على قداش الموعد متاعي نهار 15", "lang": "ar", "intent": "my_appointments"}
+{"text": "bonjour vous allez bien", "lang": "fr", "intent": "greeting"}
+{"text": "cnowa rdv eli 3andi", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "je peux prendre du spasfon ? ?", "lang": "fr", "intent": "medical_question"}
+{"text": "hi how are you", "lang": "en", "intent": "greeting"}
+{"text": "chnowa l adresse", "lang": "arabizi", "intent": "address"}
+{"text": "good morning, is a fever serious", "lang": "en", "intent": "medical_question"}
+{"text": "t9ablou el cnam svp", "lang": "arabizi", "intent": "insurance"}
+{"text": "ahla najem nechrob doliprane svp", "lang": "arabizi", "intent": "medical_question"}
+{"text": "3andi rdv?", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "is three a female doctor", "lang": "en", "intent": "doctors"}
+{"text": "c'est qui le dermatlogue", "lang": "fr", "intent": "doctors"}
+{"text": "ما نجمش نجي السيمانة الجاية نبدلو", "lang": "ar", "intent": "reschedule"}
+{"text": "il faut le carnet de vaccination merci", "lang": "fr", "intent": "documents"}
+{"text": "le merci", "lang": "arabizi", "intent": "no"}
+{"text": "I want to talk to a human", "lang": "en", "intent": "human"}
+{"text": "t7ellou nhar es sebt", "lang": "arabizi", "intent": "hours"}
+{"text": "annuler olv-bv9aqf", "lang": "fr", "intent": "cancel"}
+{"text": "mch hedha", "lang": "arabizi", "intent": "no"}
+{"text": "à quelle heure est mon rdv le 15", "lang": "fr", "intent": "my_appointments"}
+{"text": "bonjour, mon fils a une douleru a la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "chnoa el aw9at mte3kom", "lang": "arabizi", "intent": "hours"}
+{"text": "على قداش تحلو الصباح", "lang": "ar", "intent": "hours"}
+{"text": "is a fever serious", "lang": "en", "intent": "medical_question"}
+{"text": "goodbye", "lang": "en", "intent": "goodbye"}
+{"text": "n7eb nbadel rdv mta3 bnayti", "lang": "arabizi", "intent": "reschedule"}
+{"text": "where are you located", "lang": "en", "intent": "address"}
+{"text": "good afternoon", "lang": "en", "intent": "greeting"}
+{"text": "un créneau la semaine prochaine à 15h", "lang": "fr", "intent": "book"}
+{"text": "najem nchouf generaliste simana jeya", "lang": "arabizi", "intent": "book"}
+{"text": "hey address please?", "lang": "en", "intent": "address"}
+{"text": "je crois que ma mère fait un AVC", "lang": "fr", "intent": "emergency"}
+{"text": "how much is the vaccine visit", "lang": "en", "intent": "prices"}
+{"text": "نحب نبدل الموعد يعيشك", "lang": "ar", "intent": "reschedule"}
+{"text": "dr trabelsi est la le 20 janvier", "lang": "fr", "intent": "doctors"}
+{"text": "n7eb rdv 3and tbib jeld 5ater 3andi 7boub", "lang": "arabizi", "intent": "book"}
+{"text": "Someone here collapsed and is not responding", "lang": "en", "intent": "emergency"}
+{"text": "un créneau la semaine prochaine à 14h30 ?", "lang": "fr", "intent": "book"}
+{"text": "famma rdv nhar es sebt?", "lang": "arabizi", "intent": "book"}
+{"text": "i can't make it the day after tomorrow can we change the time", "lang": "en", "intent": "reschedule"}
+{"text": "slt", "lang": "fr", "intent": "greeting"}
+{"text": "y3aychek barcha", "lang": "arabizi", "intent": "goodbye"}
+{"text": "can i move my appointment to the day after tomorrow", "lang": "en", "intent": "reschedule"}
+{"text": "ama ayemet y5dem dr ben salah y3aychek", "lang": "arabizi", "intent": "doctors"}
+{"text": "none of those", "lang": "en", "intent": "no"}
+{"text": "نلوج على خدمة", "lang": "ar", "intent": "out_of_scope"}
+{"text": "ما نجمش نتنفس", "lang": "ar", "intent": "emergency"}
+{"text": "slm nkhalles bel carte", "lang": "arabizi", "intent": "insurance"}
+{"text": "how much will i pay thank you", "lang": "en", "intent": "prices"}
+{"text": "شكون طبيب الجلد بربي", "lang": "ar", "intent": "doctors"}
+{"text": "can you send me the location thank you", "lang": "en", "intent": "address"}
+{"text": "hello, I won't be able to come please cancel?", "lang": "en", "intent": "cancel"}
+{"text": "batalli rdv brabi", "lang": "arabizi", "intent": "cancel"}
+{"text": "chnowa el ta9s ghodwa?", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "nbadel OLV-6BWH39 l nhar 15", "lang": "arabizi", "intent": "reschedule"}
+{"text": "bonjour ma mere fait des convulsions", "lang": "fr", "intent": "emergency"}
+{"text": "quelqu'un peut m'appeler", "lang": "fr", "intent": "human"}
+{"text": "batel rdv mta3 lyoum", "lang": "arabizi", "intent": "cancel"}
+{"text": "go ahead", "lang": "en", "intent": "yes"}
+{"text": "warini les rdv mte3i y3aychek", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "merci bonne soirée", "lang": "fr", "intent": "goodbye"}
+{"text": "what specialties do you have", "lang": "en", "intent": "services"}
+{"text": "najem nechrob augmentin ya5i", "lang": "arabizi", "intent": "medical_question"}
+{"text": "horaires d'ouverture svp", "lang": "fr", "intent": "hours"}
+{"text": "العنان من فضلك", "lang": "ar", "intent": "address"}
+{"text": "نحب نجي نهار السبت بعد الظهر", "lang": "ar", "intent": "book"}
+{"text": "do you accept cash only", "lang": "en", "intent": "insurance"}
+{"text": "7allin lyoum y3aychek", "lang": "arabizi", "intent": "hours"}
+{"text": "does the pediatrician work on saturday", "lang": "en", "intent": "doctors"}
+{"text": "annulze le", "lang": "fr", "intent": "cancel"}
+{"text": "بنتي شرب دواء برشا", "lang": "ar", "intent": "emergency"}
+{"text": "hey can I come today instead", "lang": "en", "intent": "reschedule"}
+{"text": "bjr j'ai envie de mourir", "lang": "fr", "intent": "emergency"}
+{"text": "cancel my appointment pleae", "lang": "en", "intent": "cancel"}
+{"text": "call me back please", "lang": "en", "intent": "human"}
+{"text": "je dois annuler mon rendez-vous de mercredi", "lang": "fr", "intent": "cancel"}
+{"text": "famma parking", "lang": "arabizi", "intent": "address"}
+{"text": "مرتي طاح وما فاقش", "lang": "ar", "intent": "emergency"}
+{"text": "oui cnfirmez", "lang": "fr", "intent": "yes"}
+{"text": "ey", "lang": "arabizi", "intent": "yes"}
+{"text": "my upcoming appointments?", "lang": "en", "intent": "my_appointments"}
+{"text": "n7ib nbadel rdv y3aychek", "lang": "arabizi", "intent": "reschedule"}
+{"text": "لوقتاش تخدمو؟", "lang": "ar", "intent": "hours"}
+{"text": "nheb rdv m3a dr gharbi nhar 15", "lang": "arabizi", "intent": "book"}
+{"text": "sounds good", "lang": "en", "intent": "yes"}
+{"text": "I can't make it january 20 can we change the time", "lang": "en", "intent": "reschedule"}
+{"text": "ta3mlou tal9i7 lel sghar?", "lang": "arabizi", "intent": "services"}
+{"text": "slm batel rdv mta3 lerb3a", "lang": "arabizi", "intent": "cancel"}
+{"text": "thank you bye", "lang": "en", "intent": "goodbye"}
+{"text": "liste des médecins svp merci", "lang": "fr", "intent": "doctors"}
+{"text": "السلام عليكم نحب موعد لالبيبي مع طبيب الأطفال", "lang": "ar", "intent": "book"}
+{"text": "c'est combien chez le cadiologue", "lang": "fr", "intent": "prices"}
+{"text": "have a nice day", "lang": "en", "intent": "goodbye"}
+{"text": "c'est quad mon rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "quels sont les horaires lundi s'il vous plaît", "lang": "fr", "intent": "hours"}
+{"text": "فما بلاصة اليوم", "lang": "ar", "intent": "book"}
+{"text": "i have a sore throat what should i do", "lang": "en", "intent": "medical_question"}
+{"text": "I need to cancel the day after tomorrow's appointment", "lang": "en", "intent": "cancel"}
+{"text": "c'est combien la consultation", "lang": "fr", "intent": "prices"}
+{"text": "لازم دفتر التلاقيح بربي", "lang": "ar", "intent": "documents"}
+{"text": "اهلا شنوة نجيب للدي بربي", "lang": "ar", "intent": "documents"}
+{"text": "bonjour combien la visite de controle", "lang": "fr", "intent": "prices"}
+{"text": "quelqu'un ici a avalé des médicaments", "lang": "fr", "intent": "emergency"}
+{"text": "mon rdv est conffirmé ?", "lang": "fr", "intent": "my_appointments"}
+{"text": "je voudrais un rendez-vous", "lang": "fr", "intent": "book"}
+{"text": "consultation fee thank you", "lang": "en", "intent": "prices"}
+{"text": "kifeh nousel leom", "lang": "arabizi", "intent": "address"}
+{"text": "5ouya yetchannej", "lang": "arabizi", "intent": "emergency"}
+{"text": "bonjour je veux parler a une vraie personne", "lang": "fr", "intent": "human"}
+{"text": "qu'est-ce que je dois prendre pour de la tension", "lang": "fr", "intent": "medical_question"}
+{"text": "batalli rdv brabi svp", "lang": "arabizi", "intent": "cancel"}
+{"text": "merci yezzi", "lang": "arabizi", "intent": "goodbye"}
+{"text": "I want to book an appointment", "lang": "en", "intent": "book"}
+{"text": "what should i take for a fever", "lang": "en", "intent": "medical_question"}
+{"text": "قداش نخلص من فضلك", "lang": "ar", "intent": "prices"}
+{"text": "book me with dr trabelsi on the 15th at at 4?", "lang": "en", "intent": "book"}
+{"text": "Appointment for a blood test january 20 morning", "lang": "en", "intent": "book"}
+{"text": "نعطي دوليبران لالصغير بربي", "lang": "ar", "intent": "medical_question"}
+{"text": "c'est possible la semaine prochaine ?", "lang": "fr", "intent": "book"}
+{"text": "ابعثلي اللوكاليزاسيون", "lang": "ar", "intent": "address"}
+{"text": "اهلا بيك", "lang": "ar", "intent": "greeting"}
+{"text": "بلطلي الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "salam ma3adech bech nji batlouh ya5i", "lang": "arabizi", "intent": "cancel"}
+{"text": "what's the weather tomorrow", "lang": "en", "intent": "out_of_scope"}
+{"text": "je vais payer combien", "lang": "fr", "intent": "prices"}
+{"text": "ta3mlou prise de sang", "lang": "arabizi", "intent": "services"}
+{"text": "changer le rdv de mon fille", "lang": "fr", "intent": "reschedule"}
+{"text": "first visit with a general doctor", "lang": "en", "intent": "book"}
+{"text": "are you open on saturday", "lang": "en", "intent": "hours"}
+{"text": "n7eb nbatel rdv mta3 sghiri", "lang": "arabizi", "intent": "cancel"}
+{"text": "نحب نعمل تحليل دم الخميس الجاي", "lang": "ar", "intent": "book"}
+{"text": "عندي كحة خطير ولا من فضلك", "lang": "ar", "intent": "medical_question"}
+{"text": "carnet de soins lezem", "lang": "arabizi", "intent": "insurance"}
+{"text": "اهلا وقتاش الموعد متاعي", "lang": "ar", "intent": "my_appointments"}
+{"text": "تخدمو نهار غدوة", "lang": "ar", "intent": "hours"}
+{"text": "is dr Karim available today", "lang": "en", "intent": "doctors"}
+{"text": "salut quels sont vos horaires", "lang": "fr", "intent": "hours"}
+{"text": "اهلا عيطولي بربي", "lang": "ar", "intent": "human"}
+{"text": "بقداش الفيزيتا", "lang": "ar", "intent": "prices"}
+{"text": "ahla n7eb maw3ed", "lang": "arabizi", "intent": "book"}
+{"text": "نحب نحكي مع عبد", "lang": "ar", "intent": "human"}
+{"text": "dr karim mawjoud lerb3a?", "lang": "arabizi", "intent": "doctors"}
+{"text": "je vais payer combien merci", "lang": "fr", "intent": "prices"}
+{"text": "Rdv pour mon petit chez la pediatre", "lang": "fr", "intent": "book"}
+{"text": "how much is the follow-up visit", "lang": "en", "intent": "prices"}
+{"text": "شنوة الاختصاصات", "lang": "ar", "intent": "services"}
+{"text": "combien de de l'augmentin je peux prendre", "lang": "fr", "intent": "medical_question"}
+{"text": "is it normmal to have itchy skin", "lang": "en", "intent": "medical_question"}
+{"text": "3andi s5ana 5atir wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "je vais payer combien ?", "lang": "fr", "intent": "prices"}
+{"text": "السلام عليكم شنوة ناخو لحبوب في بدني", "lang": "ar", "intent": "medical_question"}
+{"text": "non autre chose", "lang": "fr", "intent": "no"}
+{"text": "rdv pour mon fille chez la pediatre", "lang": "fr", "intent": "book"}
+{"text": "ok thanks bye", "lang": "en", "intent": "goodbye"}
+{"text": "chnowa el aw9at mte3kom", "lang": "arabizi", "intent": "hours"}
+{"text": "my husband collapsed and is not responding", "lang": "en", "intent": "emergency"}
+{"text": "i need to cancel next thursday's appointment", "lang": "en", "intent": "cancel"}
+{"text": "Schedule me with the dermatologist please", "lang": "en", "intent": "book"}
+{"text": "good morning, do i need my cnam card", "lang": "en", "intent": "documents"}
+{"text": "je ramene mes anciennes analyses", "lang": "fr", "intent": "documents"}
+{"text": "my father is bleeding a lot thank you", "lang": "en", "intent": "emergency"}
+{"text": "aslema chnowa el services eli 3andkom", "lang": "arabizi", "intent": "services"}
+{"text": "الموعد متاعي مأكد", "lang": "ar", "intent": "my_appointments"}
+{"text": "bonjour ça va", "lang": "fr", "intent": "greeting"}
+{"text": "vous faites les visites de contrôle", "lang": "fr", "intent": "services"}
+{"text": "combien coûte une consultation", "lang": "fr", "intent": "prices"}
+{"text": "liste des médecins svp", "lang": "fr", "intent": "doctors"}
+{"text": "اهلا نجم نشوف طبيب عام السيمانة الجاية", "lang": "ar", "intent": "book"}
+{"text": "السلام عليكم بدللي الوقت متاع الموعد بربي", "lang": "ar", "intent": "reschedule"}
+{"text": "saut rappelez-moi mon rdv", "lang": "fr", "intent": "my_appointments"}
+{"text": "bonjour je voudrais changer mon rendez-vous", "lang": "fr", "intent": "reschedule"}
+{"text": "السوم متاع ال ECG", "lang": "ar", "intent": "prices"}
+{"text": "NO TANK YOU", "lang": "en", "intent": "no"}
+{"text": "بطللي الموعد يعيشك", "lang": "ar", "intent": "cancel"}
+{"text": "Do you vaccinate children?", "lang": "en", "intent": "services"}
+{"text": "hello, is there a female doctor", "lang": "en", "intent": "doctors"}
+{"text": "9adech men 7aba aspirine na5ou", "lang": "arabizi", "intent": "medical_question"}
+{"text": "ahla baba 3andou wji3a fi sadrou svp", "lang": "arabizi", "intent": "emergency"}
+{"text": "وقتاش تحلو", "lang": "ar", "intent": "hours"}
+{"text": "عندي ظهري يوجع فيا شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "QUELLES SPECIALITES AVEZ-VOUS", "lang": "fr", "intent": "services"}
+{"text": "je peux donner du paracétamol à mon petit ? stp", "lang": "fr", "intent": "medical_question"}
+{"text": "9adech 3omrek", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "hello, please cancel olv-2kl38t", "lang": "en", "intent": "cancel"}
+{"text": "نحب نبطل المووعد", "lang": "ar", "intent": "cancel"}
+{"text": "my brother swallowed pills?", "lang": "en", "intent": "emergency"}
+{"text": "نحب نأخر الموعد يعيشك", "lang": "ar", "intent": "reschedule"}
+{"text": "بطل الموعد متاع نهار 15", "lang": "ar", "intent": "cancel"}
+{"text": "il y a une femme médecin", "lang": "fr", "intent": "doctors"}
+{"text": "until what time are you open", "lang": "en", "intent": "hours"}
+{"text": "appointment for a blood test next week mrning", "lang": "en", "intent": "book"}
+{"text": "move my appointment OLV-9UM5BU", "lang": "en", "intent": "reschedule"}
+{"text": "lezem carnet de vaccination brabi", "lang": "arabizi", "intent": "documents"}
+{"text": "modiifer l'heure de mon rdv merci", "lang": "fr", "intent": "reschedule"}
+{"text": "ma grand-mère a une douleur à la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "what kind of doctors are there", "lang": "en", "intent": "services"}
+{"text": "oui", "lang": "fr", "intent": "yes"}
+{"text": "c'est qui le dermatologue", "lang": "fr", "intent": "doctors"}
+{"text": "what are your hours this friday", "lang": "en", "intent": "hours"}
+{"text": "win blastkom", "lang": "arabizi", "intent": "address"}
+{"text": "مرسي", "lang": "ar", "intent": "goodbye"}
+{"text": "Il me faut un antibiotique pour des vertiges ? svp", "lang": "fr", "intent": "medical_question"}
+{"text": "can I give antibiotics to my baby", "lang": "en", "intent": "medical_question"}
+{"text": "which doctors work at the clinic", "lang": "en", "intent": "doctors"}
+{"text": "chnowa esmek", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "ok", "lang": "en", "intent": "yes"}
+{"text": "n7ib nji ba3d ghodwa la3chiya", "lang": "arabizi", "intent": "book"}
+{"text": "je n'arrive plus à respirer", "lang": "fr", "intent": "emergency"}
+{"text": "mse el 5ir", "lang": "arabizi", "intent": "greeting"}
+{"text": "hey change the date of my little boy's appointment?", "lang": "en", "intent": "reschedule"}
+{"text": "what specalties do you have", "lang": "en", "intent": "services"}
+{"text": "how do I get to the clinic", "lang": "en", "intent": "address"}
+{"text": "السلام عليكم نحب نجي نهار 15 العشية", "lang": "ar", "intent": "book"}
+{"text": "فما باركينغ", "lang": "ar", "intent": "address"}
+{"text": "lezemni la carte d'identité", "lang": "arabizi", "intent": "documents"}
+{"text": "شنوة ناخو لدوخة", "lang": "ar", "intent": "medical_question"}
+{"text": "is diarrhea serious", "lang": "en", "intent": "medical_question"}
+{"text": "what is the price of a consutation thank you", "lang": "en", "intent": "prices"}
+{"text": "my baby needs his vaccine", "lang": "en", "intent": "book"}
+{"text": "je voudrais voir la peditre demain en matinee", "lang": "fr", "intent": "book"}
+{"text": "you're not helping I want a person", "lang": "en", "intent": "human"}
+{"text": "السام عليكم نجم نشوف طبيب جلد اليوم يعيشك", "lang": "ar", "intent": "book"}
+{"text": "rdv lel tal9i7 mta3 binti brabi", "lang": "arabizi", "intent": "book"}
+{"text": "مريقل", "lang": "ar", "intent": "yes"}
+{"text": "بدللي الوقت متاع الموعد", "lang": "ar", "intent": "reschedule"}
+{"text": "can i come the day after tomorrow instead", "lang": "en", "intent": "reschedule"}
+{"text": "صباح الخير", "lang": "ar", "intent": "greeting"}
+{"text": "ما عادش باش نجي بطلوه", "lang": "ar", "intent": "cancel"}
+{"text": "lezem bulletin de soins", "lang": "arabizi", "intent": "documents"}
+{"text": "il y a un dermatologue", "lang": "fr", "intent": "services"}
+{"text": "list my bookings", "lang": "en", "intent": "my_appointments"}
+{"text": "quels papiers pour le rendez-vous", "lang": "fr", "intent": "documents"}
+{"text": "ena dwa l tension tal3a", "lang": "arabizi", "intent": "medical_question"}
+{"text": "تقبلو الكنام", "lang": "ar", "intent": "insurance"}
+{"text": "Je suis assure cnam s'il vous plait", "lang": "fr", "intent": "insurance"}
+{"text": "je voudrais chnger mon rendez-vous", "lang": "fr", "intent": "reschedule"}
+{"text": "3andi 7boub fi badni chna3mel", "lang": "arabizi", "intent": "medical_question"}
+{"text": "I forgot the time of my appointment", "lang": "en", "intent": "my_appointments"}
+{"text": "نعم", "lang": "ar", "intent": "yes"}
+{"text": "طبيبة الأطفال تخدم السبت", "lang": "ar", "intent": "doctors"}
+{"text": "Ahla tension tal3a 3adi wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "وقتاش تحلو؟", "lang": "ar", "intent": "hours"}
+{"text": "n7eb rdv simana jeya 3al 3", "lang": "arabizi", "intent": "book"}
+{"text": "I don't need the appointment anymore", "lang": "en", "intent": "cancel"}
+{"text": "c'est ouvert le dimanche", "lang": "fr", "intent": "hours"}
+{"text": "oui confirmez", "lang": "fr", "intent": "yes"}
+{"text": "je voudrais voir le médecin traitant samedi matin", "lang": "fr", "intent": "book"}
+{"text": "najm nchouf pédiatre nhar 15", "lang": "arabizi", "intent": "book"}
+{"text": "جدتي يتشنج", "lang": "ar", "intent": "emergency"}
+{"text": "aslema famma rdv ba3d ghodwa?", "lang": "arabizi", "intent": "book"}
+{"text": "اهلا نحب ناخو موعد", "lang": "ar", "intent": "book"}
+{"text": "السلام عليكم بطل الموعد متاع بعد غدوة", "lang": "ar", "intent": "cancel"}
+{"text": "rdv samedi", "lang": "fr", "intent": "book"}
+{"text": "علامة راجلي ما ينجمش يتنفس", "lang": "ar", "intent": "emergency"}
+{"text": "n7eb na7ki m3a 7ad", "lang": "arabizi", "intent": "human"}
+{"text": "is it expensive", "lang": "en", "intent": "prices"}
+{"text": "lezeemni nchouf tbib", "lang": "arabizi", "intent": "book"}
+{"text": "annuler rdv brabi", "lang": "arabizi", "intent": "cancel"}
+{"text": "slm 3aytouli brai", "lang": "arabizi", "intent": "human"}
+{"text": "I've had dizziness for a week, is it an infection?", "lang": "en", "intent": "medical_question"}
+{"text": "binti yetchannej svp", "lang": "arabizi", "intent": "emergency"}
+{"text": "يعطيك الصحة", "lang": "ar", "intent": "goodbye"}
+{"text": "نحب موعد لالصغير مع طبيب الأطفال", "lang": "ar", "intent": "book"}
+{"text": "do you have a cardiologist", "lang": "en", "intent": "services"}
+{"text": "please cancel OLV-59M7UG", "lang": "en", "intent": "cancel"}
+{"text": "n9addem rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "slm famma blassa simana jeya y3aychek", "lang": "arabizi", "intent": "book"}
+{"text": "n7eb na7ki m3a secrétaire", "lang": "arabizi", "intent": "human"}
+{"text": "warini les rdv mte3i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "j'ai mal à la gorge je fais quoi", "lang": "fr", "intent": "medical_question"}
+{"text": "نحب موعد للصغير مع طبيب الأطفال؟", "lang": "ar", "intent": "book"}
+{"text": "العنوان من فضلك؟", "lang": "ar", "intent": "address"}
+{"text": "hey how much is a consultation", "lang": "en", "intent": "prices"}
+{"text": "envoyez moi la localisation svp", "lang": "fr", "intent": "address"}
+{"text": "3andkom pédiatre y3aychek", "lang": "arabizi", "intent": "services"}
+{"text": "n7eb na7ki m3a l accueil brabi", "lang": "arabizi", "intent": "human"}
+{"text": "how old are you", "lang": "en", "intent": "out_of_scope"}
+{"text": "ولدي ينزف برشا", "lang": "ar", "intent": "emergency"}
+{"text": "ما عادش باش نجي بططلوه", "lang": "ar", "intent": "cancel"}
+{"text": "aslema labes", "lang": "arabizi", "intent": "greeting"}
+{"text": "3andi wji3a fi sadri barcha", "lang": "arabizi", "intent": "emergency"}
+{"text": "نحب ناخو موعد", "lang": "ar", "intent": "book"}
+{"text": "sing me a song", "lang": "en", "intent": "out_of_scope"}
+{"text": "je veux annuler mon rendez-vous", "lang": "fr", "intent": "cancel"}
+{"text": "نحب نأخر الموعد بربي", "lang": "ar", "intent": "reschedule"}
+{"text": "do you take insurance", "lang": "en", "intent": "insurance"}
+{"text": "vous faites les bilans", "lang": "fr", "intent": "services"}
+{"text": "ena dwa l rasi youja3 fia", "lang": "arabizi", "intent": "medical_question"}
+{"text": "hi book an appointment on saturday morning please", "lang": "en", "intent": "book"}
+{"text": "je veux annnuler mon rendez-vous", "lang": "fr", "intent": "cancel"}
+{"text": "ما نجمش نجي نهار الاثنين نبدلو", "lang": "ar", "intent": "reschedule"}
+{"text": "bjr c'est ouvet le dimanche", "lang": "fr", "intent": "hours"}
+{"text": "nharek zin", "lang": "arabizi", "intent": "goodbye"}
+{"text": "quels sont les horaires le 15", "lang": "fr", "intent": "hours"}
+{"text": "where exactly are you", "lang": "en", "intent": "address"}
+{"text": "good morning, what is your addrss thank you", "lang": "en", "intent": "address"}
+{"text": "chnowa el services eli aandkom", "lang": "arabizi", "intent": "services"}
+{"text": "what is my appointment reference", "lang": "en", "intent": "my_appointments"}
+{"text": "لازم بطاقة العلاج", "lang": "ar", "intent": "documents"}
+{"text": "نحب نبدل موعد البيبي يعيشك", "lang": "ar", "intent": "reschedule"}
+{"text": "السلام عليكم عندي ظهري يوجع فيا شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "je ne peux pas venir aujourd'hui on peut changer s'il vous plait", "lang": "fr", "intent": "reschedule"}
+{"text": "العنوان من فضلك", "lang": "ar", "intent": "address"}
+{"text": "changer le rdv de mon petite merci", "lang": "fr", "intent": "reschedule"}
+{"text": "how much will I pay", "lang": "en", "intent": "prices"}
+{"text": "ايه هكا", "lang": "ar", "intent": "yes"}
+{"text": "jedti ma ynajemch yetnaffes", "lang": "arabizi", "intent": "emergency"}
+{"text": "je ne peux pas venir aujourd'hui on peut changer", "lang": "fr", "intent": "reschedule"}
+{"text": "reserver une conultation svp", "lang": "fr", "intent": "book"}
+{"text": "oui svp", "lang": "fr", "intent": "yes"}
+{"text": "good morning, do i need a referral letter", "lang": "en", "intent": "documents"}
+{"text": "I've had a headache for a week, is it an infection?", "lang": "en", "intent": "medical_question"}
+{"text": "good morning, connect me to reception", "lang": "en", "intent": "human"}
+{"text": "عسلامة عندي وجييعة في صدري برشا بربي", "lang": "ar", "intent": "emergency"}
+{"text": "bonjour, vous acceptez ma mutuelle", "lang": "fr", "intent": "insurance"}
+{"text": "do you sell phones", "lang": "en", "intent": "out_of_scope"}
+{"text": "hi should I bring my previous results", "lang": "en", "intent": "documents"}
+{"text": "bonjour vous acceptez la cnam", "lang": "fr", "intent": "insurance"}
+{"text": "ta3mlou tal9ih lel sghar", "lang": "arabizi", "intent": "services"}
+{"text": "help my baby fainted", "lang": "en", "intent": "emergency"}
+{"text": "pas ça", "lang": "fr", "intent": "no"}
+{"text": "la pédiatre travaille le samedi svp", "lang": "fr", "intent": "doctors"}
+{"text": "kifeh nousel lekom", "lang": "arabizi", "intent": "address"}
+{"text": "severe chest pain right now", "lang": "en", "intent": "emergency"}
+{"text": "tarif consultation s'il vous plaît", "lang": "fr", "intent": "prices"}
+{"text": "جدتي شرب دواء برشا", "lang": "ar", "intent": "emergency"}
+{"text": "عسلامة ما عادش باش نجي بطلوه", "lang": "ar", "intent": "cancel"}
+{"text": "please cancel olv-abzwbd?", "lang": "en", "intent": "cancel"}
+{"text": "mouch mnasbin", "lang": "arabizi", "intent": "no"}
+{"text": "adresse svp", "lang": "fr", "intent": "address"}
+{"text": "vous êtes à côté de quoi", "lang": "fr", "intent": "address"}
+{"text": "je ne peux pas venir jeudi on peut changer", "lang": "fr", "intent": "reschedule"}
+{"text": "3andkom tbib 9alb", "lang": "arabizi", "intent": "services"}
+{"text": "bonjour, un rdv pour le vaccin de ma fille s'il vous plaît", "lang": "fr", "intent": "book"}
+{"text": "c'est possible cette semaine ?", "lang": "fr", "intent": "book"}
+{"text": "vous avez de la place le 15 en matinée svp", "lang": "fr", "intent": "book"}
+{"text": "what are your prices", "lang": "en", "intent": "prices"}
+{"text": "tell me a joke", "lang": "en", "intent": "out_of_scope"}
+{"text": "très bien", "lang": "fr", "intent": "yes"}
+{"text": "aide moi pour mon devoir ?", "lang": "fr", "intent": "out_of_scope"}
+{"text": "بدللي الوققت متاع الموعد", "lang": "ar", "intent": "reschedule"}
+{"text": "la", "lang": "arabizi", "intent": "no"}
+{"text": "عسلاامة قداش الكونترول", "lang": "ar", "intent": "prices"}
+{"text": "un rendez-vous avec le dr trabelsi vendredi a 10h merci", "lang": "fr", "intent": "book"}
+{"text": "hey whee are you located", "lang": "en", "intent": "address"}
+{"text": "الدكتور الجزيري يخدم نهار الخميس الجاي", "lang": "ar", "intent": "doctors"}
+{"text": "9adeh el viite 3and tbib 3am", "lang": "arabizi", "intent": "prices"}
+{"text": "صحيح", "lang": "ar", "intent": "yes"}
+{"text": "what should I take for stomach pain", "lang": "en", "intent": "medical_question"}
+{"text": "Good morning, where exactly are you", "lang": "en", "intent": "address"}
+{"text": "vous fermez à quelle heure merci", "lang": "fr", "intent": "hours"}
+{"text": "السلام عليكم قداش من حبة دواء الكحة ناخو", "lang": "ar", "intent": "medical_question"}
+{"text": "Salam lezem carnet de vaccination", "lang": "arabizi", "intent": "documents"}
+{"text": "good morning, what days does dr Leila work pls", "lang": "en", "intent": "doctors"}
+{"text": "عندي موعد يعيشك", "lang": "ar", "intent": "my_appointments"}
+{"text": "Je souhaiteais consulter pour une douleur au genou", "lang": "fr", "intent": "book"}
+{"text": "quelles spéccialités avez-vous", "lang": "fr", "intent": "services"}
+{"text": "9adech el consultation?", "lang": "arabizi", "intent": "prices"}
+{"text": "وقتش تحلو", "lang": "ar", "intent": "hours"}
+{"text": "اهلا نحب نقتل روحي يعيشك", "lang": "ar", "intent": "emergency"}
+{"text": "salam wa9tech rdv mte3i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "Ahla 9rib men chnowa svp", "lang": "arabizi", "intent": "address"}
+{"text": "خويا ينزف برشا", "lang": "ar", "intent": "emergency"}
+{"text": "عندي موعد", "lang": "ar", "intent": "my_appointments"}
+{"text": "نسيت الوقت متاع الموعد؟", "lang": "ar", "intent": "my_appointments"}
+{"text": "bonne journee", "lang": "fr", "intent": "goodbye"}
+{"text": "asslema ommi yetchannej", "lang": "arabizi", "intent": "emergency"}
+{"text": "n7eb nchouf tbiba mta3 sghar fi aqrab waqt", "lang": "arabizi", "intent": "book"}
+{"text": "my mother has blue lips", "lang": "en", "intent": "emergency"}
+{"text": "please cancel olv-ny4wpy thanks", "lang": "en", "intent": "cancel"}
+{"text": "chnowa el specialités", "lang": "arabizi", "intent": "services"}
+{"text": "Meerci bonne soirée", "lang": "fr", "intent": "goodbye"}
+{"text": "can I come next thursday at 16:00", "lang": "en", "intent": "book"}
+{"text": "what is my appointment reference please", "lang": "en", "intent": "my_appointments"}
+{"text": "good morning, what should I take for a headache", "lang": "en", "intent": "medical_question"}
+{"text": "شنوة الخدمات اللي عندكم", "lang": "ar", "intent": "services"}
+{"text": "SALAM BABA 3ANDOU WJI3A FI SADROU", "lang": "arabizi", "intent": "emergency"}
+{"text": "je veux prendre rdv avec dr haddad", "lang": "fr", "intent": "book"}
+{"text": "good morning, is my appointment confirmed", "lang": "en", "intent": "my_appointments"}
+{"text": "mes analyses montrent un taux élevé ça veut dire quoi", "lang": "fr", "intent": "medical_question"}
+{"text": "je ne peux pas veenir mardi prochain on peut changer", "lang": "fr", "intent": "reschedule"}
+{"text": "اهلا نحب نحكي مع عبد من فضلك", "lang": "ar", "intent": "human"}
+{"text": "ça ne me convient pas", "lang": "fr", "intent": "no"}
+{"text": "عسلامة فما طبيبة مرا", "lang": "ar", "intent": "doctors"}
+{"text": "الخلاص كاش برك", "lang": "ar", "intent": "insurance"}
+{"text": "la secretaire svp", "lang": "fr", "intent": "human"}
+{"text": "موعد للتلقيح متاع بنتي", "lang": "ar", "intent": "book"}
+{"text": "Nheb rdv m3a dermato ethletha", "lang": "arabizi", "intent": "book"}
+{"text": "chkoun el tboba eli 3andkom", "lang": "arabizi", "intent": "doctors"}
+{"text": "msakrin lyoum?", "lang": "arabizi", "intent": "hours"}
+{"text": "do you do blood tests", "lang": "en", "intent": "services"}
+{"text": "bjr", "lang": "fr", "intent": "greeting"}
+{"text": "what's bitcoin price", "lang": "en", "intent": "out_of_scope"}
+{"text": "non plutot pas", "lang": "fr", "intent": "no"}
+{"text": "who is the dermatologist", "lang": "en", "intent": "doctors"}
+{"text": "طبيب القلب انا نهار يجي", "lang": "ar", "intent": "doctors"}
+{"text": "n7eb na3mel ECG", "lang": "arabizi", "intent": "book"}
+{"text": "move my appointment olv-vzr4tr", "lang": "en", "intent": "reschedule"}
+{"text": "التحاليل متاعي فيها حاجة طالعة شمعناها من فضلك", "lang": "ar", "intent": "medical_question"}
+{"text": "what days does dr Trabelsi work", "lang": "en", "intent": "doctors"}
+{"text": "ahla 3aytouli braabi", "lang": "arabizi", "intent": "human"}
+{"text": "i can't make it on saturday can we change the time pls", "lang": "en", "intent": "reschedule"}
+{"text": "vous avez de la place après-demain l'après-midi", "lang": "fr", "intent": "book"}
+{"text": "بالسلامة", "lang": "ar", "intent": "goodbye"}
+{"text": "شنوة اللطقس غدوة", "lang": "ar", "intent": "out_of_scope"}
+{"text": "saut je dois annuler mon rendez-vous de le 15 merci", "lang": "fr", "intent": "cancel"}
+{"text": "ey a3melha", "lang": "arabizi", "intent": "yes"}
+{"text": "move my appointment OLV-23THC6", "lang": "en", "intent": "reschedule"}
+{"text": "Did my boking go through", "lang": "en", "intent": "my_appointments"}
+{"text": "quels sont vos horaires", "lang": "fr", "intent": "hours"}
+{"text": "yeah", "lang": "en", "intent": "yes"}
+{"text": "j'ai des vertiges je fais quoi", "lang": "fr", "intent": "medical_question"}
+{"text": "quels doccuments faut-il", "lang": "fr", "intent": "documents"}
+{"text": "شنوة نجيب مايا", "lang": "ar", "intent": "documents"}
+{"text": "عسلامة قداش الكونسيلتاسيون", "lang": "ar", "intent": "prices"}
+{"text": "combien pour une prise de sang", "lang": "fr", "intent": "prices"}
+{"text": "نحب نعمل تخطيط القلب", "lang": "ar", "intent": "book"}
+{"text": "What time is my appointment january 20?", "lang": "en", "intent": "my_appointments"}
+{"text": "is it normal to have diarrhea", "lang": "en", "intent": "medical_question"}
+{"text": "hello, tell me a joke", "lang": "en", "intent": "out_of_scope"}
+{"text": "b9adech el visite", "lang": "arabizi", "intent": "prices"}
+{"text": "n7eb n2akher rdv?", "lang": "arabizi", "intent": "reschedule"}
+{"text": "what are your hours this week", "lang": "en", "intent": "hours"}
+{"text": "bjr le prix de la consultation chez le cardio ?", "lang": "fr", "intent": "prices"}
+{"text": "السلم عليكم نحب نبطل موعد البيبي", "lang": "ar", "intent": "cancel"}
+{"text": "7awel rdv l lyoum", "lang": "arabizi", "intent": "reschedule"}
+{"text": "which days is the cardiologist there", "lang": "en", "intent": "doctors"}
+{"text": "bonjour, vous avez de la place vendredi aprem", "lang": "fr", "intent": "book"}
+{"text": "ahla chnowa njib l bebe", "lang": "arabizi", "intent": "documents"}
+{"text": "on peut faie un ecg chez vous svp", "lang": "fr", "intent": "services"}
+{"text": "نجم نشوف طبيب أطفال اليوم", "lang": "ar", "intent": "book"}
+{"text": "can we move it to 9:30 pls", "lang": "en", "intent": "reschedule"}
+{"text": "bonjour ma tension est a 15 c'est dangereux ? stp", "lang": "fr", "intent": "medical_question"}
+{"text": "I'd like to reschedule OLV-U333N2 to on monday", "lang": "en", "intent": "reschedule"}
+{"text": "mon frère a une douleur à la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "cancel my child's appointment", "lang": "en", "intent": "cancel"}
+{"text": "ما نجمش نجي الخميس الجاي نبدلو", "lang": "ar", "intent": "reschedule"}
+{"text": "le prix de la consultation chez le cardio", "lang": "fr", "intent": "prices"}
+{"text": "cnam traja3li", "lang": "arabizi", "intent": "insurance"}
+{"text": "bjr adresse svp svp", "lang": "fr", "intent": "address"}
+{"text": "t9ablou l assurance", "lang": "arabizi", "intent": "insurance"}
+{"text": "حد يكلمني؟", "lang": "ar", "intent": "human"}
+{"text": "do I need a referral letter", "lang": "en", "intent": "documents"}
+{"text": "I'd like to reschedule OLV-K62TZK to on the 15th", "lang": "en", "intent": "reschedule"}
+{"text": "can I get an appointment monday", "lang": "en", "intent": "book"}
+{"text": "شنوة العنوان متاعكم", "lang": "ar", "intent": "address"}
+{"text": "MA FILLE S'EST ÉVANOUI SVP", "lang": "fr", "intent": "emergency"}
+{"text": "شنوة المواعيد اللي عندي", "lang": "ar", "intent": "my_appointments"}
+{"text": "no other times please", "lang": "en", "intent": "no"}
+{"text": "bjr vous etes a cote de quoi", "lang": "fr", "intent": "address"}
+{"text": "weldi ma ynajemch yetnaffes", "lang": "arabizi", "intent": "emergency"}
+{"text": "I want an ECG on saturday", "lang": "en", "intent": "book"}
+{"text": "ahla dhahri youja3 fia 3adi wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "hi are you open today", "lang": "en", "intent": "hours"}
+{"text": "morning", "lang": "en", "intent": "greeting"}
+{"text": "je voudrais un rdv le plus tôt posisble", "lang": "fr", "intent": "book"}
+{"text": "ih", "lang": "arabizi", "intent": "yes"}
+{"text": "vous fermez à midi", "lang": "fr", "intent": "hours"}
+{"text": "vous faites les vaccins", "lang": "fr", "intent": "services"}
+{"text": "نحب نشوف طبيب عام في أقرب وقت", "lang": "ar", "intent": "book"}
+{"text": "موعد للتلقحي متاع بنتي", "lang": "ar", "intent": "book"}
+{"text": "my results show high cholesterol what does it mean", "lang": "en", "intent": "medical_question"}
+{"text": "mrigel", "lang": "arabizi", "intent": "yes"}
+{"text": "merci c'est tout", "lang": "fr", "intent": "goodbye"}
+{"text": "dr jaziri mawjoud nhar el thnin?", "lang": "arabizi", "intent": "doctors"}
+{"text": "do i need my id pls", "lang": "en", "intent": "documents"}
+{"text": "je confirme", "lang": "fr", "intent": "yes"}
+{"text": "chnowa el services eli 3andkom ya5i", "lang": "arabizi", "intent": "services"}
+{"text": "no thanks", "lang": "en", "intent": "no"}
+{"text": "what time do you close", "lang": "en", "intent": "hours"}
+{"text": "Hello, help my wife fainted", "lang": "en", "intent": "emergency"}
+{"text": "قداش عند طبيب أطفال", "lang": "ar", "intent": "prices"}
+{"text": "c'est possible mercredi ?", "lang": "fr", "intent": "book"}
+{"text": "un céneau aujourd'hui à vers 10h", "lang": "fr", "intent": "book"}
+{"text": "vous faites les bilans ?", "lang": "fr", "intent": "services"}
+{"text": "ma najemch nji nhar el khmis nbadlou", "lang": "arabizi", "intent": "reschedule"}
+{"text": "ama ayemet y5dem dr jaziri", "lang": "arabizi", "intent": "doctors"}
+{"text": "kifech nji lekom", "lang": "arabizi", "intent": "address"}
+{"text": "ma tension est à 15 c'est dangereux ? stp", "lang": "fr", "intent": "medical_question"}
+{"text": "n7eb maw3ed", "lang": "arabizi", "intent": "book"}
+{"text": "b9adech el visite?", "lang": "arabizi", "intent": "prices"}
+{"text": "hello, what is your address thank you", "lang": "en", "intent": "address"}
+{"text": "nbatel OLV-ZEP67T", "lang": "arabizi", "intent": "cancel"}
+{"text": "il faut une lettre d'orientation", "lang": "fr", "intent": "documents"}
+{"text": "how much does the heart doctor cost", "lang": "en", "intent": "prices"}
+{"text": "aslema n7eb na7ki m3a 7ad", "lang": "arabizi", "intent": "human"}
+{"text": "quels services proposez-vous", "lang": "fr", "intent": "services"}
+{"text": "je veux prendre rdv avec la pediatre", "lang": "fr", "intent": "book"}
+{"text": "good morning, can I speak to someone please", "lang": "en", "intent": "human"}
+{"text": "Good morning, i'd like a check-up for my little girl", "lang": "en", "intent": "book"}
+{"text": "hello, who is the dermatologist", "lang": "en", "intent": "doctors"}
+{"text": "chkoun enti", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "good morning, is it normal to have itchy skin", "lang": "en", "intent": "medical_question"}
+{"text": "change the date of my little girl's appointment", "lang": "en", "intent": "reschedule"}
+{"text": "aslema n7eb na3mel ECG", "lang": "arabizi", "intent": "book"}
+{"text": "good morning, I want to talk to a human", "lang": "en", "intent": "human"}
+{"text": "je veux prendre rdv avec Dr Jaziri", "lang": "fr", "intent": "book"}
+{"text": "do you work with mutuelles?", "lang": "en", "intent": "insurance"}
+{"text": "my daughter swallowed pills pls", "lang": "en", "intent": "emergency"}
+{"text": "j'ai un rdv ? stp", "lang": "fr", "intent": "my_appointments"}
+{"text": "انا دواء لظهري يوجع فيا", "lang": "ar", "intent": "medical_question"}
+{"text": "نحب موعد غدوة على 11 من فضلك", "lang": "ar", "intent": "book"}
+{"text": "نحب موعد مع طبيب عام", "lang": "ar", "intent": "book"}
+{"text": "اهلا بابا عندو وجيعة في صدرو", "lang": "ar", "intent": "emergency"}
+{"text": "السلام عليكم شكون الأطبء اللي عندكم", "lang": "ar", "intent": "doctors"}
+{"text": "where is the clinic", "lang": "en", "intent": "address"}
+{"text": "عندي كرشي توجع فيا شنعمل", "lang": "ar", "intent": "medical_question"}
+{"text": "je voudrais voir Dr Haddad après-demain l'après-midi", "lang": "fr", "intent": "book"}
+{"text": "bjr annulez mon rdv svp ?", "lang": "fr", "intent": "cancel"}
+{"text": "annulez le", "lang": "fr", "intent": "cancel"}
+{"text": "نسيت الوقت متاع الموعد", "lang": "ar", "intent": "my_appointments"}
+{"text": "what is your address", "lang": "en", "intent": "address"}
+{"text": "salam dr ben salah mawjoud lerbaa?", "lang": "arabizi", "intent": "doctors"}
+{"text": "اسللام عليكم", "lang": "ar", "intent": "greeting"}
+{"text": "I want to buy a car", "lang": "en", "intent": "out_of_scope"}
+{"text": "9adech bech nkhalles", "lang": "arabizi", "intent": "prices"}
+{"text": "when is dr leila in thanks", "lang": "en", "intent": "doctors"}
+{"text": "is there a female doctor", "lang": "en", "intent": "doctors"}
+{"text": "انا دواء لراسي يوجع فيا", "lang": "ar", "intent": "medical_question"}
+{"text": "I need to see a doctor", "lang": "en", "intent": "book"}
+{"text": "vous pouvez verifier ma reservation", "lang": "fr", "intent": "my_appointments"}
+{"text": "نجم نعمل تخطيط القلب عندكم من فضلك", "lang": "ar", "intent": "services"}
+{"text": "السلام عليكم بدل الموعد OLV-PPRKBT", "lang": "ar", "intent": "reschedule"}
+{"text": "l wa9tech t5edmou", "lang": "arabizi", "intent": "hours"}
+{"text": "nheb rdv l sghir 3and pédiatre", "lang": "arabizi", "intent": "book"}
+{"text": "nbadel OLV-MBRZ8J l ba3d ghodwa", "lang": "arabizi", "intent": "reschedule"}
+{"text": "avancer mon rendez-vous", "lang": "fr", "intent": "reschedule"}
+{"text": "بطل الموعد متاع الخميس الجاي", "lang": "ar", "intent": "cancel"}
+{"text": "schedule me with the dermatologist", "lang": "en", "intent": "book"}
+{"text": "نسيت الوتق متاع الموعد", "lang": "ar", "intent": "my_appointments"}
+{"text": "3andi cnam najem nji svp", "lang": "arabizi", "intent": "insurance"}
+{"text": "bonjour annulez mon rdv svp", "lang": "fr", "intent": "cancel"}
+{"text": "slm ma nnajemch netnaffes svp", "lang": "arabizi", "intent": "emergency"}
+{"text": "nalwej 3la 5edma", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "وقتاش الموعد متاعي", "lang": "ar", "intent": "my_appointments"}
+{"text": "hello, I have stomach pain what shuld I do", "lang": "en", "intent": "medical_question"}
+{"text": "el bebe ta7 w ma fe9ch", "lang": "arabizi", "intent": "emergency"}
+{"text": "vous vaccinez les enfants", "lang": "fr", "intent": "services"}
+{"text": "can I see a dermatologist monday", "lang": "en", "intent": "book"}
+{"text": "can someone call me", "lang": "en", "intent": "human"}
+{"text": "vous acceptez la CNAM", "lang": "fr", "intent": "insurance"}
+{"text": "good morning, I think my son is having a stroke", "lang": "en", "intent": "emergency"}
+{"text": "je suis assuré CNAM", "lang": "fr", "intent": "insurance"}
+{"text": "address please thank you", "lang": "en", "intent": "address"}
+{"text": "a7kili nokta", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "اهلا جدتي ما ينجمش يتنفس", "lang": "ar", "intent": "emergency"}
+{"text": "yes please", "lang": "en", "intent": "yes"}
+{"text": "le 5aliha", "lang": "arabizi", "intent": "no"}
+{"text": "شكون ربح الماتش", "lang": "ar", "intent": "out_of_scope"}
+{"text": "7awel rdv l nhar 15", "lang": "arabizi", "intent": "reschedule"}
+{"text": "can i pay by card thank you", "lang": "en", "intent": "insurance"}
+{"text": "slm chnowa rdv eli 3andi", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "bonjour, je veux prendre rdv avec dr haddad s'il vous plaît", "lang": "fr", "intent": "book"}
+{"text": "7ad ykaleemni", "lang": "arabizi", "intent": "human"}
+{"text": "y3aychek brcha", "lang": "arabizi", "intent": "goodbye"}
+{"text": "reporter mon rendez-vous", "lang": "fr", "intent": "reschedule"}
+{"text": "win el centre bedhabt?", "lang": "arabizi", "intent": "address"}
+{"text": "marti ta7 w ma fe9ch", "lang": "arabizi", "intent": "emergency"}
+{"text": "Can i get an appointment the day after tomorrow", "lang": "en", "intent": "book"}
+{"text": "نحب موعد الجمعة الجااية الساعة 3", "lang": "ar", "intent": "book"}
+{"text": "Is it covered by cnam thank you", "lang": "en", "intent": "insurance"}
+{"text": "3andi assurance privée", "lang": "arabizi", "intent": "insurance"}
+{"text": "can I take paracetamol", "lang": "en", "intent": "medical_question"}
+{"text": "نجم نشرب باراسيتامول", "lang": "ar", "intent": "medical_question"}
+{"text": "شنوة اسمك", "lang": "ar", "intent": "out_of_scope"}
+{"text": "slm chnoaw na5ou l 7al9i youja3 fia", "lang": "arabizi", "intent": "medical_question"}
+{"text": "البيبي شرب دواء برشا", "lang": "ar", "intent": "emergency"}
+{"text": "do you accept CNAM", "lang": "en", "intent": "insurance"}
+{"text": "عسلامة شنوة نجيب معايا", "lang": "ar", "intent": "documents"}
+{"text": "famma rdv lerb3a?", "lang": "arabizi", "intent": "book"}
+{"text": "my father can't breathe", "lang": "en", "intent": "emergency"}
+{"text": "عيطولي", "lang": "ar", "intent": "human"}
+{"text": "نحب نبطل المموعد", "lang": "ar", "intent": "cancel"}
+{"text": "ab3athli lcalisation", "lang": "arabizi", "intent": "address"}
+{"text": "مساء الخير", "lang": "ar", "intent": "greeting"}
+{"text": "is there a slot today late afternoon pls", "lang": "en", "intent": "book"}
+{"text": "book an appointment january 20 in the afternoon please thank you", "lang": "en", "intent": "book"}
+{"text": "I think my brother is having a stroke", "lang": "en", "intent": "emergency"}
+{"text": "نعطي باراسيتامول لبنتي", "lang": "ar", "intent": "medical_question"}
+{"text": "Salut vous vendez des telephones", "lang": "fr", "intent": "out_of_scope"}
+{"text": "win jeyin brabi", "lang": "arabizi", "intent": "address"}
+{"text": "can I see a skin doctor on saturday thanks", "lang": "en", "intent": "book"}
+{"text": "I'd like a check-up for my daughter", "lang": "en", "intent": "book"}
+{"text": "je ramène mes anciennes analyses", "lang": "fr", "intent": "documents"}
+{"text": "who are your doctors", "lang": "en", "intent": "doctors"}
+{"text": "slm fakkarni fel rdv brabi", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "my mother collapsed and is not responding", "lang": "en", "intent": "emergency"}
+{"text": "salam ena dwa l ka7a svp", "lang": "arabizi", "intent": "medical_question"}
+{"text": "c'est combien chez le cardiologue", "lang": "fr", "intent": "prices"}
+{"text": "bjr qu'est-ce que je dois prendre pour mal à la tête merci", "lang": "fr", "intent": "medical_question"}
+{"text": "I need an appointment for my baby with the pediatrician", "lang": "en", "intent": "book"}
+{"text": "نحب موعد مع الدكتورة الغربي", "lang": "ar", "intent": "book"}
+{"text": "do I need my CNAM card", "lang": "en", "intent": "documents"}
+{"text": "chnowa el ta9s ghodwa", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "je peux prendre du spasfon ?", "lang": "fr", "intent": "medical_question"}
+{"text": "aancer mon rendez-vous s'il vous plait", "lang": "fr", "intent": "reschedule"}
+{"text": "un rdv pour le vaccin de ma fille", "lang": "fr", "intent": "book"}
+{"text": "appointment for a blood test this friday morning", "lang": "en", "intent": "book"}
+{"text": "où se trouve le cabinet", "lang": "fr", "intent": "address"}
+{"text": "ab3athli localisation", "lang": "arabizi", "intent": "address"}
+{"text": "7awel rdv l el jem3a el jeya", "lang": "arabizi", "intent": "reschedule"}
+{"text": "did my booking go through", "lang": "en", "intent": "my_appointments"}
+{"text": "لازمني بطاقة التعريف", "lang": "ar", "intent": "documents"}
+{"text": "نحب نبطل الموعد من فضلك", "lang": "ar", "intent": "cancel"}
+{"text": "tbib el 9alb ama nhar yji brabi", "lang": "arabizi", "intent": "doctors"}
+{"text": "tbib el 9alb ama nhar yji", "lang": "arabizi", "intent": "doctors"}
+{"text": "الضغط طالع عادي ولا", "lang": "ar", "intent": "medical_question"}
+{"text": "modfier l'heure de mon rdv stp", "lang": "fr", "intent": "reschedule"}
+{"text": "is there a human?", "lang": "en", "intent": "human"}
+{"text": "hey there", "lang": "en", "intent": "greeting"}
+{"text": "3tini rdv brabi", "lang": "arabizi", "intent": "book"}
+{"text": "aide moi pour mon devoir", "lang": "fr", "intent": "out_of_scope"}
+{"text": "je n'ai plus beosin du rendez-vous ?", "lang": "fr", "intent": "cancel"}
+{"text": "rdv apres-demain", "lang": "fr", "intent": "book"}
+{"text": "n7eb na7ki m3a secrétaiire", "lang": "arabizi", "intent": "human"}
+{"text": "bonjour qui a gagne le match svp", "lang": "fr", "intent": "out_of_scope"}
+{"text": "fakkarni fel rdv", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "change the date of my baby's appointment", "lang": "en", "intent": "reschedule"}
+{"text": "je préfère venir le 20 janvier plutôt ?", "lang": "fr", "intent": "reschedule"}
+{"text": "asslema", "lang": "arabizi", "intent": "greeting"}
+{"text": "Vous avez un cardiologue ?", "lang": "fr", "intent": "services"}
+{"text": "bjr le cabinet est ouvert aujourd'hui", "lang": "fr", "intent": "hours"}
+{"text": "بدل الموعد OLV-MFPY5N", "lang": "ar", "intent": "reschedule"}
+{"text": "قداش من حبة دوليبران ناخو", "lang": "ar", "intent": "medical_question"}
+{"text": "انا دواء لحبوب في بدني", "lang": "ar", "intent": "medical_question"}
+{"text": "hi delete my booking", "lang": "en", "intent": "cancel"}
+{"text": "بطل الموعد متاع نهار 15 بربي", "lang": "ar", "intent": "cancel"}
+{"text": "nheb rdv m3a dr jaziri ethletha", "lang": "arabizi", "intent": "book"}
+{"text": "نحب نجي غدوة العشية", "lang": "ar", "intent": "book"}
+{"text": "non je peux pas", "lang": "fr", "intent": "no"}
+{"text": "الدكتور الغربي يخدم نهار الإربعاء", "lang": "ar", "intent": "doctors"}
+{"text": "نحب نبطل موعد ولدي", "lang": "ar", "intent": "cancel"}
+{"text": "n7eb rdv l bnti 3and pédiatre", "lang": "arabizi", "intent": "book"}
+{"text": "lala", "lang": "arabizi", "intent": "no"}
+{"text": "n7eb n2a5er rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "hey I think my mother is having a stroke", "lang": "en", "intent": "emergency"}
+{"text": "pdiatre t5dem nhar es sebt", "lang": "arabizi", "intent": "doctors"}
+{"text": "premier rendez-vous chez le dermato", "lang": "fr", "intent": "book"}
+{"text": "alright", "lang": "en", "intent": "yes"}
+{"text": "aslema rdv mte3i mconfirmi?", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "najem nechrob dwa ka7a", "lang": "arabizi", "intent": "medical_question"}
+{"text": "faut-il le bulletin de soins", "lang": "fr", "intent": "documents"}
+{"text": "عسلامة قداش من حبة دواء الكحة ناخو يعيشك", "lang": "ar", "intent": "medical_question"}
+{"text": "Slm wa9tech rdv mte3i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "my wife is bleeding a lot", "lang": "en", "intent": "emergency"}
+{"text": "y3aychek", "lang": "arabizi", "intent": "goodbye"}
+{"text": "Nahrek zin", "lang": "arabizi", "intent": "goodbye"}
+{"text": "hello, what should I bring to my appointment", "lang": "en", "intent": "documents"}
+{"text": "salam famma rdv ba3d ghodwa? svp", "lang": "arabizi", "intent": "book"}
+{"text": "Chnoaw el watha2e9 eli lezmin", "lang": "arabizi", "intent": "documents"}
+{"text": "انا ايامات يخدم الطرابلسي", "lang": "ar", "intent": "doctors"}
+{"text": "اهلا ما نجمش نجي السيماانة الجاية نبدلو؟", "lang": "ar", "intent": "reschedule"}
+{"text": "slm badelli wa9t rdv", "lang": "arabizi", "intent": "reschedule"}
+{"text": "yes book it", "lang": "en", "intent": "yes"}
+{"text": "do you do skin checks", "lang": "en", "intent": "services"}
+{"text": "عسلامة لاباس", "lang": "ar", "intent": "greeting"}
+{"text": "PRICE OF AN ECG THANKS", "lang": "en", "intent": "prices"}
+{"text": "قداش تحليل الدم", "lang": "ar", "intent": "prices"}
+{"text": "السلام عليكم ما عادش باش نجي بطلوه من فضلك", "lang": "ar", "intent": "cancel"}
+{"text": "n7eb nbatel rdv mta3 weldi ya5i", "lang": "arabizi", "intent": "cancel"}
+{"text": "appointment pleaase thanks", "lang": "en", "intent": "book"}
+{"text": "n7eb na3mel ta7lil dem nhar 15 svp", "lang": "arabizi", "intent": "book"}
+{"text": "are you open on pulic holidays?", "lang": "en", "intent": "hours"}
+{"text": "comment venir chez vous", "lang": "fr", "intent": "address"}
+{"text": "no", "lang": "en", "intent": "no"}
+{"text": "وين بلاصتكم", "lang": "ar", "intent": "address"}
+{"text": "عسلامة نعطي أنتيبيوتيك لصغيري", "lang": "ar", "intent": "medical_question"}
+{"text": "نحب موعد نهار السبت على 11", "lang": "ar", "intent": "book"}
+{"text": "annuler OLV-AFMQQM", "lang": "fr", "intent": "cancel"}
+{"text": "c'est grave d'avoir une toux ?", "lang": "fr", "intent": "medical_question"}
+{"text": "salam binti 3andou wji3a fi sadrou", "lang": "arabizi", "intent": "emergency"}
+{"text": "najem nchouf tbib 9alb nhar 15", "lang": "arabizi", "intent": "book"}
+{"text": "aslema chna7walkom", "lang": "arabizi", "intent": "greeting"}
+{"text": "Ma nnajemch netnaffes brabi", "lang": "arabizi", "intent": "emergency"}
+{"text": "is it normal to have dizziness pls", "lang": "en", "intent": "medical_question"}
+{"text": "my baby collapsed and is not responding?", "lang": "en", "intent": "emergency"}
+{"text": "اهلا تقبلو الكنام يعيشك", "lang": "ar", "intent": "insurance"}
+{"text": "7ad ykalemni", "lang": "arabizi", "intent": "human"}
+{"text": "الأوقت متاع رمضان", "lang": "ar", "intent": "hours"}
+{"text": "are you open on sunday", "lang": "en", "intent": "hours"}
+{"text": "what can I do at your clinic", "lang": "en", "intent": "services"}
+{"text": "Aslema nsit wa9t rdv svp", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "na3ti antibiotique l bnayti?", "lang": "arabizi", "intent": "medical_question"}
+{"text": "hello, push my appointment to the afternoon", "lang": "en", "intent": "reschedule"}
+{"text": "lezem bulletin de soins y3aychek", "lang": "arabizi", "intent": "documents"}
+{"text": "wa9tech tsakrou", "lang": "arabizi", "intent": "hours"}
+{"text": "je peux donner du paracétamol à mon enfant ? svp", "lang": "fr", "intent": "medical_question"}
+{"text": "bonjour combien de du doliprane je peux prendre", "lang": "fr", "intent": "medical_question"}
+{"text": "نهارك زين", "lang": "ar", "intent": "goodbye"}
+{"text": "je cherche du travail stp", "lang": "fr", "intent": "out_of_scope"}
+{"text": "لا خليها", "lang": "ar", "intent": "no"}
+{"text": "bslema", "lang": "arabizi", "intent": "goodbye"}
+{"text": "ظهري يوجع فيا عادي ولا", "lang": "ar", "intent": "medical_question"}
+{"text": "ahla t5edmou fel 3otla", "lang": "arabizi", "intent": "hours"}
+{"text": "c'est quand mon rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "بطل الموعد متاع غدوة؟", "lang": "ar", "intent": "cancel"}
+{"text": "إيه", "lang": "ar", "intent": "yes"}
+{"text": "Do you have a cardiologist pls", "lang": "en", "intent": "services"}
+{"text": "I forgot the time of my apppointment", "lang": "en", "intent": "my_appointments"}
+{"text": "التحاليل متاعي فيها حاجة طالعة شمعناها بربي", "lang": "ar", "intent": "medical_question"}
+{"text": "do you work with mutuelles", "lang": "en", "intent": "insurance"}
+{"text": "rdv jeudi prochain", "lang": "fr", "intent": "book"}
+{"text": "wa9tech t7ellou", "lang": "arabizi", "intent": "hours"}
+{"text": "is there a slot on saturday in the afternoon", "lang": "en", "intent": "book"}
+{"text": "salut quels sont mes prochains rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "نحب نقدم الموعد", "lang": "ar", "intent": "reschedule"}
+{"text": "bjr mon bébé fait des convulsions", "lang": "fr", "intent": "emergency"}
+{"text": "طبيب القلب انا نهار يجي من فضلك", "lang": "ar", "intent": "doctors"}
+{"text": "non pas celui-là", "lang": "fr", "intent": "no"}
+{"text": "I'd like an appointment with the deratologist", "lang": "en", "intent": "book"}
+{"text": "what time does the clinic close on saturday", "lang": "en", "intent": "hours"}
+{"text": "شنوة نجيب لولدي يعيشك", "lang": "ar", "intent": "documents"}
+{"text": "bjr quels sont vos trifs merci", "lang": "fr", "intent": "prices"}
+{"text": "c'est grave d'avoir des vertiges ?", "lang": "fr", "intent": "medical_question"}
+{"text": "أمي يشنج", "lang": "ar", "intent": "emergency"}
+{"text": "quels sont mes procains rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "نعطي أنتيبيوتيك لبنتي", "lang": "ar", "intent": "medical_question"}
+{"text": "famma tbiba mra", "lang": "arabizi", "intent": "doctors"}
+{"text": "l adresse brabi", "lang": "arabizi", "intent": "address"}
+{"text": "يعيشك", "lang": "ar", "intent": "goodbye"}
+{"text": "famma dermato", "lang": "arabizi", "intent": "services"}
+{"text": "n9addem rdv?", "lang": "arabizi", "intent": "reschedule"}
+{"text": "are you open on public holidays", "lang": "en", "intent": "hours"}
+{"text": "لازمني نشوف طبيب", "lang": "ar", "intent": "book"}
+{"text": "ta7alil mte3i fihom 7aja tal3a chma3neha", "lang": "arabizi", "intent": "medical_question"}
+{"text": "chnowa rdv eli 3andi", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "سلام", "lang": "ar", "intent": "greeting"}
+{"text": "can I speak to someone", "lang": "en", "intent": "human"}
+{"text": "عسلامة شنحوالك", "lang": "ar", "intent": "greeting"}
+{"text": "annuler OLV-GB246Y", "lang": "fr", "intent": "cancel"}
+{"text": "ey confirmi", "lang": "arabizi", "intent": "yes"}
+{"text": "mes analyses montrent un taux eleve ca veut dire quoi", "lang": "fr", "intent": "medical_question"}
+{"text": "السلام عليكم نحب نشوف الدكتورة الغربي في أقرب وقت يعيشك", "lang": "ar", "intent": "book"}
+{"text": "njib ta7alil el 9dom", "lang": "arabizi", "intent": "documents"}
+{"text": "do I need antibiotics for a cough thank you", "lang": "en", "intent": "medical_question"}
+{"text": "hi I'd like a check-up for my litle boy", "lang": "en", "intent": "book"}
+{"text": "bjr la pédiatre travaille le samedi ?", "lang": "fr", "intent": "doctors"}
+{"text": "chokran", "lang": "arabizi", "intent": "goodbye"}
+{"text": "deplacer mon rdv a mardi prochain merci", "lang": "fr", "intent": "reschedule"}
+{"text": "ahla 9adech men 7aba antibiotique na5ou", "lang": "arabizi", "intent": "medical_question"}
+{"text": "Quelqu'un ici a une douleur à la poitrine svp", "lang": "fr", "intent": "emergency"}
+{"text": "ta3mlou ECG", "lang": "arabizi", "intent": "services"}
+{"text": "can you order me a pizza", "lang": "en", "intent": "out_of_scope"}
+{"text": "quel médicament pour des boutons", "lang": "fr", "intent": "medical_question"}
+{"text": "لوقاتش تخدمو", "lang": "ar", "intent": "hours"}
+{"text": "بدل الموعد OLV-X3PYB9 من فضلك", "lang": "ar", "intent": "reschedule"}
+{"text": "commande moi une pizza", "lang": "fr", "intent": "out_of_scope"}
+{"text": "can I move my appointment to next thursday", "lang": "en", "intent": "reschedule"}
+{"text": "hi can i give insulin to my little girl pls", "lang": "en", "intent": "medical_question"}
+{"text": "نجم نشوف طبيب أطفال نهار 15", "lang": "ar", "intent": "book"}
+{"text": "slm chnowa njib l sghir", "lang": "arabizi", "intent": "documents"}
+{"text": "نحب نأخر الموعد؟", "lang": "ar", "intent": "reschedule"}
+{"text": "السلام عليكم الخلاص كاش برك من فضلك", "lang": "ar", "intent": "insurance"}
+{"text": "السلام عليكم شنوة اللاختصاصات", "lang": "ar", "intent": "services"}
+{"text": "باهي اكد", "lang": "ar", "intent": "yes"}
+{"text": "bonsoir", "lang": "fr", "intent": "greeting"}
+{"text": "mouh haka", "lang": "arabizi", "intent": "no"}
+{"text": "what should I bring to my appointment", "lang": "en", "intent": "documents"}
+{"text": "no thank you", "lang": "en", "intent": "no"}
+{"text": "good morning, is there a slot monday in the morning", "lang": "en", "intent": "book"}
+{"text": "hey schedule me with the dematologist", "lang": "en", "intent": "book"}
+{"text": "vous travaillez pendant le ramadan", "lang": "fr", "intent": "hours"}
+{"text": "hello, i've had chest tightness when i run for a week, is it an infection? thanks", "lang": "en", "intent": "medical_question"}
+{"text": "hey cancel my baby's appointment", "lang": "en", "intent": "cancel"}
+{"text": "can I pay with a bank card", "lang": "en", "intent": "insurance"}
+{"text": "na3ti dwa ka7a l bnayti?", "lang": "arabizi", "intent": "medical_question"}
+{"text": "نجم نشوف طبيب الصغار غدوة", "lang": "ar", "intent": "book"}
+{"text": "Is dr jaziri available on the 15th?", "lang": "en", "intent": "doctors"}
+{"text": "اهلا عندي وجيعة في صدري برشا؟", "lang": "ar", "intent": "emergency"}
+{"text": "I have private insurance is that ok", "lang": "en", "intent": "insurance"}
+{"text": "rappelez-moi mon rdv", "lang": "fr", "intent": "my_appointments"}
+{"text": "I want an ECG january 20", "lang": "en", "intent": "book"}
+{"text": "اهلا بقداش الفيزيتا", "lang": "ar", "intent": "prices"}
+{"text": "j'ai très mal à la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "can I pay by card", "lang": "en", "intent": "insurance"}
+{"text": "بنتي طاح وما فاقش", "lang": "ar", "intent": "emergency"}
+{"text": "7boub fi badni 3adi wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "قداش عند طبيب الصغار", "lang": "ar", "intent": "prices"}
+{"text": "someone here is bleeding a lot thank you", "lang": "en", "intent": "emergency"}
+{"text": "T5edmou fel aotla", "lang": "arabizi", "intent": "hours"}
+{"text": "batalli rdv brabbi", "lang": "arabizi", "intent": "cancel"}
+{"text": "hey can you send me the location", "lang": "en", "intent": "address"}
+{"text": "lezem carnet de vaccination", "lang": "arabizi", "intent": "documents"}
+{"text": "نحب موعد لبنتي مع طبيب الأطفال", "lang": "ar", "intent": "book"}
+{"text": "n7eb na3mel ta7lil dem nhar el thnin", "lang": "arabizi", "intent": "book"}
+{"text": "c'est normal d'avoir mal à la tête ?", "lang": "fr", "intent": "medical_question"}
+{"text": "عندي وجيعة في صدري برشا", "lang": "ar", "intent": "emergency"}
+{"text": "bonjour comment vennir chez vous", "lang": "fr", "intent": "address"}
+{"text": "tell me a joke thank you", "lang": "en", "intent": "out_of_scope"}
+{"text": "can I move my appointment to today thanks", "lang": "en", "intent": "reschedule"}
+{"text": "قداش عند طبيب قلب", "lang": "ar", "intent": "prices"}
+{"text": "le docteur Ben Salah travaille quels jours", "lang": "fr", "intent": "doctors"}
+{"text": "quels sont mes prochains rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "vous travaillez pendant le rmadan svp", "lang": "fr", "intent": "hours"}
+{"text": "bonjour, je ne peux pas venir jeudi on peut changer s'il vous plaît", "lang": "fr", "intent": "reschedule"}
+{"text": "mes rendez-vous svp", "lang": "fr", "intent": "my_appointments"}
+{"text": "7atta wa7da", "lang": "arabizi", "intent": "no"}
+{"text": "اهلا نحب نبطل الموععد", "lang": "ar", "intent": "cancel"}
+{"text": "price of an ECG", "lang": "en", "intent": "prices"}
+{"text": "hi appointment for a blood test today morning", "lang": "en", "intent": "book"}
+{"text": "hawel rdv l simana jeya svp", "lang": "arabizi", "intent": "reschedule"}
+{"text": "n7eb na7ki m3a l accueil", "lang": "arabizi", "intent": "human"}
+{"text": "can I move my appointment to wednesday", "lang": "en", "intent": "reschedule"}
+{"text": "I need to speak with staff", "lang": "en", "intent": "human"}
+{"text": "I can't make it next thursday can we change the time", "lang": "en", "intent": "reschedule"}
+{"text": "that's fine", "lang": "en", "intent": "yes"}
+{"text": "la secrétaire svp", "lang": "fr", "intent": "human"}
+{"text": "quel médicament pour des démangeaisons", "lang": "fr", "intent": "medical_question"}
+{"text": "نحب نجي الثلاثاء العشية يعيشك", "lang": "ar", "intent": "book"}
+{"text": "hey appointment please thanks", "lang": "en", "intent": "book"}
+{"text": "that's all", "lang": "en", "intent": "goodbye"}
+{"text": "change the date of my child's appointment", "lang": "en", "intent": "reschedule"}
+{"text": "i have chest tightness when i run what should i do", "lang": "en", "intent": "medical_question"}
+{"text": "اللأوقات متاع رمضان", "lang": "ar", "intent": "hours"}
+{"text": "لازم دفتر التلاقيح", "lang": "ar", "intent": "documents"}
+{"text": "baba chrab dwa barcha", "lang": "arabizi", "intent": "emergency"}
+{"text": "à quelle heure est mon rdv le 20 janvier", "lang": "fr", "intent": "my_appointments"}
+{"text": "une prise de sang jeudi prochain matin", "lang": "fr", "intent": "book"}
+{"text": "تبيعو تليفونات", "lang": "ar", "intent": "out_of_scope"}
+{"text": "can I move my appointment to this friday please", "lang": "en", "intent": "reschedule"}
+{"text": "bonjour madame", "lang": "fr", "intent": "greeting"}
+{"text": "my grandmother swallowed pills", "lang": "en", "intent": "emergency"}
+{"text": "what services do you offer", "lang": "en", "intent": "services"}
+{"text": "ma3adech nest7a9 rdv", "lang": "arabizi", "intent": "cancel"}
+{"text": "salt vous pouvez verifier ma reservation svp", "lang": "fr", "intent": "my_appointments"}
+{"text": "N7eb na3mel ta7lil dem nhar 15", "lang": "arabizi", "intent": "book"}
+{"text": "بابا عندو وجيعة في صدرو", "lang": "ar", "intent": "emergency"}
+{"text": "bonjour, il y a une femme médecin s'il vous plaît", "lang": "fr", "intent": "doctors"}
+{"text": "can I take antibiotics", "lang": "en", "intent": "medical_question"}
+{"text": "appointment please", "lang": "en", "intent": "book"}
+{"text": "لا", "lang": "ar", "intent": "no"}
+{"text": "hi my daughter needs his vaccine", "lang": "en", "intent": "book"}
+{"text": "نحب نجي الخميس الجاي في الصباح", "lang": "ar", "intent": "book"}
+{"text": "bonne journée", "lang": "fr", "intent": "goodbye"}
+{"text": "شنوة نجيب لبنتي", "lang": "ar", "intent": "documents"}
+{"text": "lezmni nchouf tbib", "lang": "arabizi", "intent": "book"}
+{"text": "aslema nbatel OLV-MVNDQP", "lang": "arabizi", "intent": "cancel"}
+{"text": "pédiatre t5dem nhar es sebt ya5i", "lang": "arabizi", "intent": "doctors"}
+{"text": "وريني المواعيد متاعي", "lang": "ar", "intent": "my_appointments"}
+{"text": "تخدمو نهار الجمعة الجاية", "lang": "ar", "intent": "hours"}
+{"text": "تقلو المتيال", "lang": "ar", "intent": "insurance"}
+{"text": "عسلامة", "lang": "ar", "intent": "greeting"}
+{"text": "ta3mlou prse de sang", "lang": "arabizi", "intent": "services"}
+{"text": "that doesn't work", "lang": "en", "intent": "no"}
+{"text": "شنوة الأوقات متاعكم", "lang": "ar", "intent": "hours"}
+{"text": "bahi", "lang": "arabizi", "intent": "yes"}
+{"text": "famma blassa el jem3a el jeya", "lang": "arabizi", "intent": "book"}
+{"text": "يعيشك برشا", "lang": "ar", "intent": "goodbye"}
+{"text": "ma najemch nji lerb3a nbadlou brabi", "lang": "arabizi", "intent": "reschedule"}
+{"text": "3andi cnam najem nji", "lang": "arabizi", "intent": "insurance"}
+{"text": "pas ca", "lang": "fr", "intent": "no"}
+{"text": "9adech el contrôle", "lang": "arabizi", "intent": "prices"}
+{"text": "coucou", "lang": "fr", "intent": "greeting"}
+{"text": "I have high blood pressure what should i do?", "lang": "en", "intent": "medical_question"}
+{"text": "ça marche", "lang": "fr", "intent": "yes"}
+{"text": "وقتاش الموعد متاعي يعيشك", "lang": "ar", "intent": "my_appointments"}
+{"text": "when are you open", "lang": "en", "intent": "hours"}
+{"text": "besslema", "lang": "arabizi", "intent": "goodbye"}
+{"text": "Hey can i take amxoicillin", "lang": "en", "intent": "medical_question"}
+{"text": "déplaacer mon rdv à vendredi stp", "lang": "fr", "intent": "reschedule"}
+{"text": "fakkarni fel rdv ya5i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "déplacer mon rdv à la semaine prochaine", "lang": "fr", "intent": "reschedule"}
+{"text": "عندكم طبيب أطفال من فضلك", "lang": "ar", "intent": "services"}
+{"text": "au revoir", "lang": "fr", "intent": "goodbye"}
+{"text": "my baby is having a seizure", "lang": "en", "intent": "emergency"}
+{"text": "السلام عليكم", "lang": "ar", "intent": "greeting"}
+{"text": "when is my appointment", "lang": "en", "intent": "my_appointments"}
+{"text": "vous vendez des téléphones", "lang": "fr", "intent": "out_of_scope"}
+{"text": "il fait quel temps demain", "lang": "fr", "intent": "out_of_scope"}
+{"text": "نجم نشوف طبيب قلب اليوم", "lang": "ar", "intent": "book"}
+{"text": "what is the capital of france", "lang": "en", "intent": "out_of_scope"}
+{"text": "n7eb rdv el jem3a el jeya 3al 3", "lang": "arabizi", "intent": "book"}
+{"text": "bonjour rappelez-moi svp", "lang": "fr", "intent": "human"}
+{"text": "nlawej 3la 5edma", "lang": "arabizi", "intent": "out_of_scope"}
+{"text": "il y a un parking s'il vous plaît", "lang": "fr", "intent": "address"}
+{"text": "what are your prices pls", "lang": "en", "intent": "prices"}
+{"text": "do you sell phones thanks", "lang": "en", "intent": "out_of_scope"}
+{"text": "not that one", "lang": "en", "intent": "no"}
+{"text": "t9ablou el cnam", "lang": "arabizi", "intent": "insurance"}
+{"text": "vous etes ouverts les jours feries", "lang": "fr", "intent": "hours"}
+{"text": "شكرا", "lang": "ar", "intent": "goodbye"}
+{"text": "عسلامة ظهري يوجع فيا عادي ولا", "lang": "ar", "intent": "medical_question"}
+{"text": "9adech el consultation", "lang": "arabizi", "intent": "prices"}
+{"text": "n7eb nchouf dr gharbi fi a9rab wa9t", "lang": "arabizi", "intent": "book"}
+{"text": "book an appointment today morning please", "lang": "en", "intent": "book"}
+{"text": "chkoun dermato mte3kom", "lang": "arabizi", "intent": "doctors"}
+{"text": "7ad ykalemni brabi", "lang": "arabizi", "intent": "human"}
+{"text": "vous etes ouverts demain", "lang": "fr", "intent": "hours"}
+{"text": "l wa9tech tkhedmou y3aychek", "lang": "arabizi", "intent": "hours"}
+{"text": "chnowa na5ou l dhahri youja3 fia", "lang": "arabizi", "intent": "medical_question"}
+{"text": "WARINI LES RDV MTEAI", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "famma tbiba mra y3aychek", "lang": "arabizi", "intent": "doctors"}
+{"text": "احكيلي نكتة", "lang": "ar", "intent": "out_of_scope"}
+{"text": "nbaddel OLV-FkhNR9X l nhar 1kh", "lang": "arabizi", "intent": "reschedule"}
+{"text": "الدكتور بن صالح يخدم نهار بعد غدوة", "lang": "ar", "intent": "doctors"}
+{"text": "aslema chnowa njib m3aya", "lang": "arabizi", "intent": "documents"}
+{"text": "je peux payer par carte", "lang": "fr", "intent": "insurance"}
+{"text": "bonjur je veux parler au secretariat", "lang": "fr", "intent": "human"}
+{"text": "what time do you open", "lang": "en", "intent": "hours"}
+{"text": "appointment for a blood test monday morning", "lang": "en", "intent": "book"}
+{"text": "which bus stop is near you", "lang": "en", "intent": "address"}
+{"text": "وين جايين بربي", "lang": "ar", "intent": "address"}
+{"text": "what is the price of a consultation", "lang": "en", "intent": "prices"}
+{"text": "c'est grave d'avoir des boutons ? svp", "lang": "fr", "intent": "medical_question"}
+{"text": "صباح النور", "lang": "ar", "intent": "greeting"}
+{"text": "pédiatre t5dem nhar es sebt", "lang": "arabizi", "intent": "doctors"}
+{"text": "je n'ai plus besoin du rendez-vous", "lang": "fr", "intent": "cancel"}
+{"text": "salam najem nbadel rdv l nhar nhar el thnin", "lang": "arabizi", "intent": "reschedule"}
+{"text": "do you have a pdiatrician", "lang": "en", "intent": "services"}
+{"text": "kadech el consultation?", "lang": "arabizi", "intent": "prices"}
+{"text": "لا شكرا", "lang": "ar", "intent": "no"}
+{"text": "3andi 7boub fi badnni chna3mel", "lang": "arabizi", "intent": "medical_question"}
+{"text": "what do I need for my little girl's appointment", "lang": "en", "intent": "documents"}
+{"text": "good morning", "lang": "en", "intent": "greeting"}
+{"text": "ma3adech bech nji batlouh", "lang": "arabizi", "intent": "cancel"}
+{"text": "are you open today thanks", "lang": "en", "intent": "hours"}
+{"text": "hey is dr leila available this week", "lang": "en", "intent": "doctors"}
+{"text": "n7eb rdv l bnayti 3and pédiatre", "lang": "arabizi", "intent": "book"}
+{"text": "hey can I do an ECG here", "lang": "en", "intent": "services"}
+{"text": "ta3mlou tal9i7 lel sghar", "lang": "arabizi", "intent": "services"}
+{"text": "3la 9adech rdv mte3i ethletha?", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "changer le rdv de mon petit", "lang": "fr", "intent": "reschedule"}
+{"text": "عندي ويجعة في صدري برشا من فضلك", "lang": "ar", "intent": "emergency"}
+{"text": "bonjour, mes rendez-vous svp", "lang": "fr", "intent": "my_appointments"}
+{"text": "c'est qui vos medecins", "lang": "fr", "intent": "doctors"}
+{"text": "How much is a consultation thnks", "lang": "en", "intent": "prices"}
+{"text": "3andkom pédiatre", "lang": "arabizi", "intent": "services"}
+{"text": "annulez mon rdv svp", "lang": "fr", "intent": "cancel"}
+{"text": "Le cardiologue vient quels jours ?", "lang": "fr", "intent": "doctors"}
+{"text": "chnowa njib l weldi", "lang": "arabizi", "intent": "documents"}
+{"text": "نحب نبدل موعد صغيري", "lang": "ar", "intent": "reschedule"}
+{"text": "vous fermez à midi stp", "lang": "fr", "intent": "hours"}
+{"text": "9rib men chnowa", "lang": "arabizi", "intent": "address"}
+{"text": "slm nbadel OLV-XEWBHS l el jem3a el jeya", "lang": "arabizi", "intent": "reschedule"}
+{"text": "hello, what days does dr Ben Salah work?", "lang": "en", "intent": "doctors"}
+{"text": "الأوقات متاع رمضان", "lang": "ar", "intent": "hours"}
+{"text": "lezem carnet de vacciination", "lang": "arabizi", "intent": "documents"}
+{"text": "مرتي عندو وجيعة في صدرو", "lang": "ar", "intent": "emergency"}
+{"text": "salut mon mari a une douleur à la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "hey what is the price of a consultatin", "lang": "en", "intent": "prices"}
+{"text": "n7eb na3mel ta7lil dem nhar el thnin ya5i", "lang": "arabizi", "intent": "book"}
+{"text": "يعييشك برشا", "lang": "ar", "intent": "goodbye"}
+{"text": "aslema chkoun dermato mte3kom", "lang": "arabizi", "intent": "doctors"}
+{"text": "نحب موعد مع طبيبة الأطفال", "lang": "ar", "intent": "book"}
+{"text": "déplacer mon rdv à mardi prochain", "lang": "fr", "intent": "reschedule"}
+{"text": "salut", "lang": "fr", "intent": "greeting"}
+{"text": "3andi ka7a chna3mel", "lang": "arabizi", "intent": "medical_question"}
+{"text": "annuler rdv 3afak", "lang": "arabizi", "intent": "cancel"}
+{"text": "c'est bon", "lang": "fr", "intent": "yes"}
+{"text": "modifier l'heure de mon rdv ?", "lang": "fr", "intent": "reschedule"}
+{"text": "الكنام ترجعلي من فضلك", "lang": "ar", "intent": "insurance"}
+{"text": "what are your opening hours", "lang": "en", "intent": "hours"}
+{"text": "n7eb rdv l sghir 3and pédiatre", "lang": "arabizi", "intent": "book"}
+{"text": "قداش من حبة أنتيبيوتيك ناخو", "lang": "ar", "intent": "medical_question"}
+{"text": "bjr mon frère a avalé des médicaments ?", "lang": "fr", "intent": "emergency"}
+{"text": "bjr annuler OLV-ASZ2P8", "lang": "fr", "intent": "cancel"}
+{"text": "supprimer ma réservation", "lang": "fr", "intent": "cancel"}
+{"text": "ouais", "lang": "fr", "intent": "yes"}
+{"text": "hey", "lang": "en", "intent": "greeting"}
+{"text": "5ouya yenzef barcha", "lang": "arabizi", "intent": "emergency"}
+{"text": "c'est quoi la capitale de l'italie", "lang": "fr", "intent": "out_of_scope"}
+{"text": "qui a gagné le match", "lang": "fr", "intent": "out_of_scope"}
+{"text": "j'ai tres mal a la poitrine", "lang": "fr", "intent": "emergency"}
+{"text": "je cros que mon père fait un AVC", "lang": "fr", "intent": "emergency"}
+{"text": "اهلا نخلص بالكارطة", "lang": "ar", "intent": "insurance"}
+{"text": "connect me to reception", "lang": "en", "intent": "human"}
+{"text": "saalam nsit wa9t rdv ya5i", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "ma nnajemch netnaffes", "lang": "arabizi", "intent": "emergency"}
+{"text": "vous êtes ouverts les jours fériés", "lang": "fr", "intent": "hours"}
+{"text": "rappelez-moi svp", "lang": "fr", "intent": "human"}
+{"text": "good morning, can i pay with a bank card", "lang": "en", "intent": "insurance"}
+{"text": "book me with dr Trabelsi this friday at 3pm", "lang": "en", "intent": "book"}
+{"text": "اعطيني موعد من فضلك من فضلك", "lang": "ar", "intent": "book"}
+{"text": "j'ai besoin de voir un médecin", "lang": "fr", "intent": "book"}
+{"text": "salam fakkarni fel rdv", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "is dr ben salah available on satrday", "lang": "en", "intent": "doctors"}
+{"text": "salam batel rdv mta3 ghodwa", "lang": "arabizi", "intent": "cancel"}
+{"text": "sure", "lang": "en", "intent": "yes"}
+{"text": "شنوة نجيب لنبتي", "lang": "ar", "intent": "documents"}
+{"text": "is my appointment confirmed", "lang": "en", "intent": "my_appointments"}
+{"text": "le le", "lang": "arabizi", "intent": "no"}
+{"text": "slm tbib el 9alb ama nhar yji", "lang": "arabizi", "intent": "doctors"}
+{"text": "nbadel OLV-Z6TJEV l siana jeya", "lang": "arabizi", "intent": "reschedule"}
+{"text": "what do I need for my little girl's appointment?", "lang": "en", "intent": "documents"}
+{"text": "كيفاش نجي ليكم", "lang": "ar", "intent": "address"}
+{"text": "do i need antibiotics for a headache", "lang": "en", "intent": "medical_question"}
+{"text": "how much for a blood test", "lang": "en", "intent": "prices"}
+{"text": "ايه", "lang": "ar", "intent": "yes"}
+{"text": "chnowa njib l sghiri", "lang": "arabizi", "intent": "documents"}
+{"text": "نحب موعد لالبيبي مع طبيب الأطفال", "lang": "ar", "intent": "book"}
+{"text": "bjr je vais payer combien ?", "lang": "fr", "intent": "prices"}
+{"text": "عندكم طبيب أطفال", "lang": "ar", "intent": "services"}
+{"text": "بدل المموعد OLV-9XJRSG يعيشك", "lang": "ar", "intent": "reschedule"}
+{"text": "great thanks", "lang": "en", "intent": "goodbye"}
+{"text": "كحة عادي ولا؟", "lang": "ar", "intent": "medical_question"}
+{"text": "NJIB TA7ALIL EL 9DOM Y3AYCHEK", "lang": "arabizi", "intent": "documents"}
+{"text": "ma najemch nji simana jeya nbadlou", "lang": "arabizi", "intent": "reschedule"}
+{"text": "c'est qui vos médecins", "lang": "fr", "intent": "doctors"}
+{"text": "what documents do I need", "lang": "en", "intent": "documents"}
+{"text": "vous êtes ouverts le samedi", "lang": "fr", "intent": "hours"}
+{"text": "merci", "lang": "fr", "intent": "goodbye"}
+{"text": "please cancel OLV-E76RMT", "lang": "en", "intent": "cancel"}
+{"text": "Hi can i pay with a bank card", "lang": "en", "intent": "insurance"}
+{"text": "call me back plase", "lang": "en", "intent": "human"}
+{"text": "انا دواء لحلقي يوجع فيا؟", "lang": "ar", "intent": "medical_question"}
+{"text": "can I do an ECG here", "lang": "en", "intent": "services"}
+{"text": "j'ai envie de mourir", "lang": "fr", "intent": "emergency"}
+{"text": "je ne pourrai pas venir annulez merci", "lang": "fr", "intent": "cancel"}
+{"text": "3aytouli brabi", "lang": "arabizi", "intent": "human"}
+{"text": "soum el ECG", "lang": "arabizi", "intent": "prices"}
+{"text": "3la 9adech rdv mte3i ghodwa", "lang": "arabizi", "intent": "my_appointments"}
+{"text": "ahla famma tbiba mra", "lang": "arabizi", "intent": "doctors"}
+{"text": "عسلامة بطللي الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "ca ne me convient pas", "lang": "fr", "intent": "no"}
+{"text": "what papers to bring", "lang": "en", "intent": "documents"}
+{"text": "baba ta7 w ma fe9ch y3aychek", "lang": "arabizi", "intent": "emergency"}
+{"text": "نحب نبدل موعد ولدي", "lang": "ar", "intent": "reschedule"}
+{"text": "نجم نبدل الوعد لنهار نهار 15", "lang": "ar", "intent": "reschedule"}
+{"text": "وقتاش تسكرو", "lang": "ar", "intent": "hours"}
+{"text": "حتى وحدة", "lang": "ar", "intent": "no"}
+{"text": "bonjour, mon père n'arrive pas à respirer", "lang": "fr", "intent": "emergency"}
+{"text": "WIN JEYIN SVP", "lang": "arabizi", "intent": "address"}
+{"text": "je veux parler au secrétariat", "lang": "fr", "intent": "human"}
+{"text": "ahlan", "lang": "arabizi", "intent": "greeting"}
+{"text": "quelqu'un ici fait des convulsions", "lang": "fr", "intent": "emergency"}
+{"text": "تحلو نهار السبت", "lang": "ar", "intent": "hours"}
+{"text": "شنوة الطقس غدوة", "lang": "ar", "intent": "out_of_scope"}
+{"text": "نجم نشوف طبيب عام غدوة", "lang": "ar", "intent": "book"}
+{"text": "نحب نبطل الموعد يعيشك", "lang": "ar", "intent": "cancel"}
+{"text": "can we move it to 11 o'clock", "lang": "en", "intent": "reschedule"}
+{"text": "9adech men 7aba paracetamol na5ou", "lang": "arabizi", "intent": "medical_question"}
+{"text": "بنتي يتشنج", "lang": "ar", "intent": "emergency"}
+{"text": "ma mère n'arrive pas à respirer", "lang": "fr", "intent": "emergency"}
+{"text": "فما طبيب جلد؟", "lang": "ar", "intent": "services"}
+{"text": "salam aw9at ramdhan brabi", "lang": "arabizi", "intent": "hours"}
+{"text": "I'd like an appointment with the dermatologist", "lang": "en", "intent": "book"}
+{"text": "good morning, what are your prices", "lang": "en", "intent": "prices"}
+{"text": "نجم نشوف طبيب الغار غدوة", "lang": "ar", "intent": "book"}
+{"text": "نحب نحكي مع عبد يعييشك", "lang": "ar", "intent": "human"}
+{"text": "نحب نبدل موعد البيبي", "lang": "ar", "intent": "reschedule"}
+{"text": "t9ablou mutuelle", "lang": "arabizi", "intent": "insurance"}
+{"text": "أمي شرب دواء برشا", "lang": "ar", "intent": "emergency"}
+{"text": "décaler mon rdv OLV-G95BH8 à 14h30", "lang": "fr", "intent": "reschedule"}
+{"text": "اهلا نحب نقتل روحي", "lang": "ar", "intent": "emergency"}
+{"text": "hi are you open on monday", "lang": "en", "intent": "hours"}
+{"text": "how does reimbursement work", "lang": "en", "intent": "insurance"}
+{"text": "ahla famma rdv nhar 15?", "lang": "arabizi", "intent": "book"}
+{"text": "تعملو الكونترول", "lang": "ar", "intent": "services"}
+{"text": "vous faites les ecg", "lang": "fr", "intent": "services"}
+{"text": "qu'est-ce que je dois prendrre pour mal au dos", "lang": "fr", "intent": "medical_question"}
+{"text": "je veux prende rdv avec dr ben salah", "lang": "fr", "intent": "book"}
+{"text": "rdv mteai nheb nbadlou", "lang": "arabizi", "intent": "reschedule"}
+{"text": "nheb rdv m3a el cardiologue nhar el thnin", "lang": "arabizi", "intent": "book"}
+{"text": "ما عادش نستحق الموعد", "lang": "ar", "intent": "cancel"}
+{"text": "je voudrais faaire un ecg", "lang": "fr", "intent": "book"}
+{"text": "tension tal3a 3adi wala", "lang": "arabizi", "intent": "medical_question"}
+{"text": "un rendez-vous avec le dr Amira demain à 10h ?", "lang": "fr", "intent": "book"}
+{"text": "je cherche du travail", "lang": "fr", "intent": "out_of_scope"}
+{"text": "aslema chnowa njib l sghir", "lang": "arabizi", "intent": "documents"}
+{"text": "salut la pediatre travaille le samedi", "lang": "fr", "intent": "doctors"}
+{"text": "je veux un humain", "lang": "fr", "intent": "human"}
+{"text": "slm na3ti dwa ka7a l bebe? y3aychek", "lang": "arabizi", "intent": "medical_question"}
+{"text": "kadech el consultation", "lang": "arabizi", "intent": "prices"}
+{"text": "فما طبيبة مرا", "lang": "ar", "intent": "doctors"}
+{"text": "أمي ما ينجمش يتنفس", "lang": "ar", "intent": "emergency"}
+{"text": "slm el khlas cash bark", "lang": "arabizi", "intent": "insurance"}
+{"text": "I want to end my life", "lang": "en", "intent": "emergency"}
+{"text": "what is the cpital of france", "lang": "en", "intent": "out_of_scope"}
+{"text": "salam rdv lel tal9i7 mta3 binti", "lang": "arabizi", "intent": "book"}
+{"text": "najem nbadel rdv l nhar nhar es sebt", "lang": "arabizi", "intent": "reschedule"}
+{"text": "n7eb na9tel rou7i", "lang": "arabizi", "intent": "emergency"}
+{"text": "نخلص بالكارطة", "lang": "ar", "intent": "insurance"}
+{"text": "ايه اعملها", "lang": "ar", "intent": "yes"}
+{"text": "بدللي الوقت متاع الموعد بربي", "lang": "ar", "intent": "reschedule"}
+{"text": "je voudrais faire un ECG", "lang": "fr", "intent": "book"}
+{"text": "I need to change my appointment please", "lang": "en", "intent": "reschedule"}
+{"text": "j'ai oublie l'heure de mon rendez-vous", "lang": "fr", "intent": "my_appointments"}
+{"text": "السلام عليكم نحب موعد مع الدكتورة الغربي", "lang": "ar", "intent": "book"}
+{"text": "I WANT AN ECG THIS FRIDAY", "lang": "en", "intent": "book"}
+{"text": "salam najem nchouf cardiologue ghodwa", "lang": "arabizi", "intent": "book"}
+{"text": "احكيلي نكتة؟", "lang": "ar", "intent": "out_of_scope"}
+{"text": "jusqu'à quelle heure vous êtes ouverts", "lang": "fr", "intent": "hours"}
+{"text": "la pédiatre travaille le samedi", "lang": "fr", "intent": "doctors"}
+{"text": "عسلامة وقتاش الموعد متاعي", "lang": "ar", "intent": "my_appointments"}
+{"text": "aw9at ramdhan", "lang": "arabizi", "intent": "hours"}
+{"text": "n7eb rdv l weldi 3and pédiatre svp", "lang": "arabizi", "intent": "book"}
+{"text": "mouch haka", "lang": "arabizi", "intent": "no"}
+{"text": "can I get an appointment on monday", "lang": "en", "intent": "book"}
+{"text": "بدل الموعد OLV-QQVPY8", "lang": "ar", "intent": "reschedule"}
+{"text": "Goodbyye", "lang": "en", "intent": "goodbye"}
+{"text": "3ayetli", "lang": "arabizi", "intent": "human"}
+{"text": "oui c'est ca", "lang": "fr", "intent": "yes"}
+{"text": "iyeh", "lang": "arabizi", "intent": "yes"}
+{"text": "قداش الكونترول", "lang": "ar", "intent": "prices"}
+{"text": "اهلا الدكتور الجزيري يخدم نهار نهار الاثنين", "lang": "ar", "intent": "doctors"}
+{"text": "lezemni la carte d'identité y3aychek", "lang": "arabizi", "intent": "documents"}
+{"text": "تحلو نهار السبت يعيشك", "lang": "ar", "intent": "hours"}
+{"text": "n7eb na9tel rou7i y3aychek", "lang": "arabizi", "intent": "emergency"}
+{"text": "السلام عليكم التحاليل متاعي فيها حاجة طالعة شمعناها بربي", "lang": "ar", "intent": "medical_question"}
+{"text": "rdv lel talqi7 mta3 binti", "lang": "arabizi", "intent": "book"}
+{"text": "b9adech tbib el 9alb", "lang": "arabizi", "intent": "prices"}
+{"text": "شنوة الواعيد اللي عندي", "lang": "ar", "intent": "my_appointments"}
+{"text": "chnowa el services eli 3andkom", "lang": "arabizi", "intent": "services"}
+{"text": "hi is there a human", "lang": "en", "intent": "human"}
+{"text": "deplacer mon rdv a jeudi", "lang": "fr", "intent": "reschedule"}
+{"text": "Vous travaillez pendant le raadan", "lang": "fr", "intent": "hours"}
+{"text": "ma mère s'est évanoui", "lang": "fr", "intent": "emergency"}
+{"text": "c'est normal d'avoir des demangeaisons ?", "lang": "fr", "intent": "medical_question"}
+{"text": "I want another time for my appointment", "lang": "en", "intent": "reschedule"}
+{"text": "mon frère saigne beaucoup", "lang": "fr", "intent": "emergency"}
+{"text": "non c'est pas bon", "lang": "fr", "intent": "no"}
+{"text": "prix d'un ECG", "lang": "fr", "intent": "prices"}
+{"text": "vas-y", "lang": "fr", "intent": "yes"}
+{"text": "السلام عليكم نحب نأخر الموعد بربي", "lang": "ar", "intent": "reschedule"}
+{"text": "win el cabinet svp", "lang": "arabizi", "intent": "address"}
