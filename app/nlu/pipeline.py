@@ -35,12 +35,14 @@ def analyze(text: str, fallback_lang: str | None = None, now: datetime | None = 
     gate = safety.check(text)
     pred = clf.predict(text) if text else clf.IntentPrediction("unknown", 0.0, ())
     level, reason = gate.level, gate.reason
-    # second net: the classifier catches phrasings the lexicon missed
-    if level is None and pred.intent == "medical_question" and pred.confidence >= SECOND_NET_MEDICAL:
-        level, reason = "medical", f"classifier {pred.confidence:.2f}"
-    if level is None and pred.intent == "emergency" and pred.confidence >= SECOND_NET_EMERGENCY:
-        level, reason = "emergency", f"classifier {pred.confidence:.2f}"
+    # "ok", "non merci", "aslema": fixed word lists decide (the lexicon gate above still wins)
     short = smalltalk.classify(text) if level is None else None
+    # second net: the classifier catches phrasings the lexicon missed
+    if level is None and not short:
+        if pred.intent == "medical_question" and pred.confidence >= SECOND_NET_MEDICAL:
+            level, reason = "medical", f"classifier {pred.confidence:.2f}"
+        elif pred.intent == "emergency" and pred.confidence >= SECOND_NET_EMERGENCY:
+            level, reason = "emergency", f"classifier {pred.confidence:.2f}"
     if level == "emergency":
         intent, conf = "emergency", 1.0
     elif level == "medical":
