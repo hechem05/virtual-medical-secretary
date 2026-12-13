@@ -28,8 +28,8 @@ the bot cannot invent facts or medical advice.
 You need **Python 3.11** and nothing else.
 
 ```powershell
-git clone https://github.com/hechem05/<repo>.git
-cd <repo>
+git clone https://github.com/hechem05/virtual-medical-secretary.git
+cd virtual-medical-secretary
 py -3.11 -m venv .venv                 # macOS/Linux: python3.11 -m venv .venv
 .\.venv\Scripts\activate               # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
