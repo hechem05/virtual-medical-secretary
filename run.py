@@ -16,7 +16,29 @@ ROOT = Path(__file__).resolve().parent
 FROZEN = "2027-01-11T08:00"
 
 
+def _use_project_python() -> None:
+    """`python run.py` from any Python: if the packages are missing here but the project's .venv exists,
+    re-run with the .venv Python; otherwise say exactly what to install."""
+    try:
+        import fastapi, sqlalchemy, streamlit, sklearn  # noqa: F401,E401
+        return
+    except ImportError as exc:
+        missing = exc.name
+    venv_py = ROOT / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+    if venv_py.exists() and Path(sys.executable).resolve() != venv_py.resolve():
+        print(f"(using the project's environment: {venv_py})")
+        child = subprocess.Popen([str(venv_py), str(ROOT / "run.py"), *sys.argv[1:]])
+        try:
+            sys.exit(child.wait())
+        except KeyboardInterrupt:  # Ctrl+C reaches the child too; let it stop its servers
+            sys.exit(child.wait())
+    sys.exit(f"Missing package '{missing}'. Install the requirements first:\n"
+             f"  py -3.11 -m venv .venv\n  .venv\\Scripts\\python -m pip install -r requirements.txt\n"
+             f"then run:  python run.py --frozen")
+
+
 def main() -> None:
+    _use_project_python()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--demo", action="store_true", help="rebuild the demo database first")
     ap.add_argument("--frozen", action="store_true", help=f"freeze the clinic clock at {FROZEN}")
