@@ -34,3 +34,7 @@ def frozen(moment: datetime):
         yield
     finally:
         freeze(previous)
+
+
+def is_frozen() -> bool:
+    return _frozen is not None
