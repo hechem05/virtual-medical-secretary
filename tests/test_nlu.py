@@ -57,6 +57,10 @@ def test_dates_and_times(text, expected):
         assert getattr(e, k) == v, (k, e.as_dict())
 
 
+def test_tbib_3am_is_not_3_am():
+    assert extract("tbib 3am ghodwa").at_time is None
+
+
 def test_three_years_old_is_not_a_time():
     assert extract("ma fille a 3 ans").at_time is None
 
@@ -65,7 +69,7 @@ def test_three_years_old_is_not_a_time():
     ("rdv avec Dr Ben Salah", "ben_salah", None, None), ("tbib el 9alb", None, "cardiology", None),
     ("ECG please", None, "cardiology", "ecg"), ("prise de sang samedi", None, "nursing", "blood_sample"),
     ("vaccin pour ma fille", None, "paediatrics", "child_checkup"), ("طبيب الأطفال", None, "paediatrics", None),
-    ("dermato", None, "dermatology", None),
+    ("dermato", None, "dermatology", None), ("n7eb rdv m3a tbib 3am", None, "general", None),
 ])
 def test_doctor_specialty_service(text, provider, specialty, service):
     e = extract(text)

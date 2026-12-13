@@ -189,3 +189,13 @@ def test_not_logged_in(db):
     r = Chat(db, None).say("je veux un rendez-vous demain")
     assert "connectez" in r.text
     assert Chat(db, None).say("quelle est votre adresse").action == "answer_faq"
+
+
+def test_short_answer_keeps_conversation_language(db, make_patient):
+    user, _ = make_patient()
+    c = Chat(db, user)
+    assert c.say("n7eb rdv m3a tbib 3am ghodwa sbe7").lang == "arabizi"
+    r = c.say("1")
+    assert r.lang == "arabizi" and "استشارة" not in r.text       # French medical words, Latin script
+    r = c.say("oui")
+    assert r.action == "booked" and r.lang == "arabizi"

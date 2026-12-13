@@ -457,7 +457,12 @@ def _with_target(state: dict, nlu: NLUResult, ctx: Ctx, op: str, a: engine.Appoi
 # ======================================================================= main entry
 def respond(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
     state.setdefault("misunderstood", 0)
-    state["lang"] = nlu.lang
+    # A one- or two-word answer ("oui", "ok", "2", "merci") says little about the language: keep the
+    # conversation's language instead of switching ("ey" → "oui" from a button must not flip to French).
+    short = len(nlu.text.split()) <= 2 and (nlu.intent in ("yes", "no", "greeting", "goodbye")
+                                            or bare_ordinal(nlu.text) is not None)
+    if not (short and state.get("lang")):
+        state["lang"] = nlu.lang
     lang = state["lang"]
     e = nlu.entities
 

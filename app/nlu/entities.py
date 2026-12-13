@@ -100,7 +100,7 @@ _PROVIDER_SETS = {k: PhraseSet(v, max_gap=0) for k, v in PROVIDERS.items()}
 
 SPECIALTIES = {
     "general": ["generaliste", "generalist", "general practitioner", "gp", "medecin general", "medecine generale",
-                "general medicine", "family doctor", "medecin de famille", "general doctor", "tbib aam", "tbib general",
+                "general medicine", "family doctor", "medecin de famille", "general doctor", "tbib aam", "tbib 3am", "tbib el 3am", "docteur 3am", "tbib general",
                 "tbib generaliste", "medecin traitant", "طبيب عام", "طب عام", "طبيب عائله", "generale"],
     "paediatrics": ["pediatre", "pediatrician", "paediatrician", "pediatrie", "paediatrics", "pediatrics",
                     "pediatric", "children doctor", "childrens doctor", "child doctor", "doctor for children",
@@ -177,7 +177,8 @@ _DAY_MONTH = re.compile(rf"\b(\d{{1,2}})(?:er|st|nd|rd|th)?\s+(?:de\s+)?({_MONTH
 _MONTH_DAY = re.compile(rf"\b({_MONTH_ALT})\s+(\d{{1,2}})(?:st|nd|rd|th)?\b")
 _DAY_ONLY = re.compile(r"\b(?:le|the|on the|nhar|el|يوم|نهار)\s+(\d{1,2})(?:er|st|nd|rd|th)?\b(?!\s*[h:]|\s*(?:am|pm))")
 _TIME_HM = re.compile(r"\b([01]?\d|2[0-3])\s*(?:h|:|heures?|hrs?)\s*([0-5]\d)?\b")
-_TIME_AMPM = re.compile(r"\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(am|pm)\b")
+# "tbib 3am" = general practitioner in Arabizi, not 3 a.m.
+_TIME_AMPM = re.compile(r"(?<!tbib )(?<!tbib el )(?<!docteur )\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(am|pm)\b")
 _TIME_PREP = re.compile(
     r"(?:\b(?:at|a|vers|around|aal|3al|3la|fel|f|m3a|maa|mea)|على|الساعه|مع|في|ع)\s*([01]?\d|2[0-3])"
     r"(?:\s*[h:]([0-5]\d)?)?\b(?!\s*[/\-.]\d)(?!\s*(?:ans|years|an|sna|snin|عام|سنين|سنه))")

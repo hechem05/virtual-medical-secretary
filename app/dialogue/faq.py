@@ -29,12 +29,17 @@ def _days_list(days: list[int], lang: str) -> str:
     return ", ".join(names[:-1]) + f" {_AND[lang]} " + names[-1]
 
 
+def _latin(lang: str) -> str:
+    """Arabizi readers write in Latin letters and use French medical words ("rdv chez le pédiatre")."""
+    return "fr" if lang == "arabizi" else text_lang(lang)
+
+
 def specialty_name(c: Clinic, key: str, lang: str) -> str:
-    return c.specialties[key][text_lang(lang)]
+    return c.specialties[key][_latin(lang)]
 
 
 def service_name(c: Clinic, code: str, lang: str) -> str:
-    return c.services[code].names[text_lang(lang)]
+    return c.services[code].names[_latin(lang)]
 
 
 def doctor_name(p: Provider, lang: str) -> str:

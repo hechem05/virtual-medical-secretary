@@ -63,6 +63,13 @@ def _day_appointments(day: date, provider_key: str | None = None) -> list[dict]:
         return out
 
 
+def _with_patient(t: Ticket) -> dict:
+    d = ticket_out(t, staff=True)
+    d["patient_name"] = f"{t.user.first_name} {t.user.last_name}" if t.user else "(visitor — no account)"
+    d["phone"] = format_phone(t.user.phone) if t.user and t.user.phone else None
+    return d
+
+
 # ====================================================================== dashboard
 @router.get("/dashboard")
 def dashboard(user: User = Depends(staff_only)):
@@ -76,7 +83,7 @@ def dashboard(user: User = Depends(staff_only)):
         if user.role == "doctor":
             tq = tq.where(or_(Ticket.assigned_to_id == user.id, Ticket.kind == "emergency"))
         open_t = list(s.execute(tq).scalars())
-        emergencies = [ticket_out(t, staff=True) for t in tickets.open_emergencies(s)]
+        emergencies = [_with_patient(t) for t in tickets.open_emergencies(s)]
         week_end = datetime.combine(today + timedelta(days=7), datetime.min.time())
         upcoming_week = s.execute(select(func.count()).select_from(Appointment).where(
             Appointment.start >= now, Appointment.start < week_end, Appointment.status == "booked")).scalar_one()
