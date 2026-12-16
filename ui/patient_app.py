@@ -194,8 +194,13 @@ def chat_panel(logged_in: bool) -> None:
     if text:
         ss.chat.append({"role": "user", "text": text})
         try:
-            r = call("POST", "/chat", json={"text": text, "conversation_id": ss.conv_id,
-                                            "lang": ss.ui_lang if not ss.chat[:-1] else None})
+            with st.chat_message("user"):
+                st.markdown(text)
+            with st.spinner({"en": "Reading your message…", "fr": "Je lis votre message…",
+                             "ar": "قاعدة نقرا في رسالتك…"}.get(ss.ui_lang, "…")):
+                # the local language model answers in 1–2 s (≈ 1 min for its very first load)
+                r = call("POST", "/chat", json={"text": text, "conversation_id": ss.conv_id,
+                                                "lang": ss.ui_lang if not ss.chat[:-1] else None}, timeout=120)
             ss.conv_id = r["conversation_id"]
             ss.chat.append({"role": "assistant", "text": r["text"], "emergency": r["action"] == "emergency",
                             "suggestions": r.get("suggestions", [])})

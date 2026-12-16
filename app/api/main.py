@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import threading
 from contextlib import asynccontextmanager
 from datetime import datetime
 
@@ -13,6 +14,8 @@ from app.core import clock
 from app.core.clinic import WEEKDAYS, get_clinic
 from app.db.base import get_db
 from app.db.seed import sync_providers
+from app.nlu import llm
+
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
@@ -21,6 +24,7 @@ async def lifespan(_app: FastAPI):
     db = get_db()
     db.create_all()
     sync_providers(db)
+    threading.Thread(target=llm.warm_up, daemon=True).start()  # first model load takes ~1 min
     yield
 
 
@@ -39,7 +43,7 @@ app.include_router(staff.admin)
 
 @app.get("/health")
 def health():
-    return {"ok": True, "now": clock.now().isoformat(), "frozen": clock.is_frozen()}
+    return {"ok": True, "now": clock.now().isoformat(), "frozen": clock.is_frozen(), **llm.status()}
 
 
 @app.get("/clinic")

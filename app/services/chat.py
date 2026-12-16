@@ -14,6 +14,7 @@ from sqlalchemy import select
 from app.core import clock
 from app.db.base import Database, get_db
 from app.db.models import ChatMessage, Conversation, Patient, User
+from app.dialogue import writer
 from app.dialogue.manager import Ctx, PersonRef, Reply, new_state, respond
 from app.nlu.pipeline import analyze
 from app.services import tickets
@@ -55,9 +56,15 @@ def handle_message(text: str, user: User | None, *, conversation_id: int | None 
         state = json.loads(conv.state) if conv else new_state(lang_hint)
         conv_id = conv.id if conv else None
     fallback = state.get("lang") or lang_hint or (user.preferred_lang if user else None) or "fr"
-    nlu = analyze(text, fallback_lang=fallback)
+    context = {"stage": state.get("stage"), "flow": state.get("flow"), "last_bot": state.get("last_bot")}
+    nlu = analyze(text, fallback_lang=fallback, context=context)
     ctx = Ctx(user=user, people=people_for(db, user), db=db)
     reply = respond(state, nlu, ctx)
+    history = state.get("history", [])
+    reply.text = writer.write(reply.text, reply.action, reply.lang, text, history)  # natural wording (en/fr)
+    state["history"] = (history + [{"role": "patient", "text": text[:300]},
+                                   {"role": "bot", "text": reply.text[:300]}])[-8:]
+    state["last_bot"] = reply.text[:400]  # lets the language model read the next message in context
     now = clock.now()
     with db.write() as s:
         if conv_id is None:

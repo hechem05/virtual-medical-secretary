@@ -26,8 +26,11 @@ l'ordre où ils ont été obtenus, et le §6 explique chaque évolution.
 Choix de conception :
 - **Gratuit et local.** Tout tourne sur le portable : scikit-learn, SQLite, FastAPI, Streamlit. Aucune
   API payante, et aucun texte de patient ne quitte la machine.
-- **Aucun modèle génératif dans la boucle.** Chaque réponse vient d'un modèle de texte rédigé ; le bot
-  ne peut donc pas inventer un prix, un médecin ou un conseil médical.
+- **Les faits ne viennent jamais d'un modèle génératif.** Chaque réponse est d'abord construite à
+  partir d'un modèle de texte rempli avec les données du centre. Dans la version évaluée (§6), c'est la
+  réponse envoyée. L'IA locale optionnelle ajoutée ensuite (§12) peut reformuler les réponses en anglais
+  et en français, mais un contrôle rejette toute formulation qui change un nombre, et les textes de
+  sécurité ne sont jamais reformulés.
 - **La sécurité d'abord.** Un filtre de sécurité déterministe passe avant tout le reste, et le
   classifieur sert de second filet derrière lui.
 - **Rien ne change sans un « oui ».** Chaque réservation, déplacement ou annulation est confirmé sur un
@@ -362,3 +365,61 @@ par liquide chaud. Elle a aussi corrigé deux fausses alertes : « suivi de » l
 - Tarifs CNAM des consultations par spécialité (ordre de grandeur des tarifs fictifs) : https://www.tuniscope.com/article/444799/actualites/societe/cnam-en-tunisie-voici-les-tarifs-officiels-des-consultations-medicales-selon-les-specialites-032714
 - Numéro du SAMU en Tunisie : 190.
 - Cahier des charges : *Doctoline × Academic AI PEP — Projet 06, Secrétaire médicale virtuelle*.
+
+## 12. Mise à niveau IA locale (ajoutée après le gel de l'évaluation)
+
+**Pourquoi.** En testant le prototype comme un patient, on a vu que la version règles + modèles de
+texte gérait bien une demande isolée, mais mal la conversation elle-même. Elle comprenait « quels sont
+les créneaux disponibles ? » comme « montrez mes rendez-vous ». Elle répétait la même liste après
+« bonjour ». Elle perdait la spécialité après « un autre créneau ? ». Et elle répondait « Désolé, je
+n'ai pas compris » à « j'ai une question médicale ».
+
+**Ce qui a été ajouté.** Un modèle de langage gratuit et local (Ollama, `qwen2.5:7b`, 4,7 Go) qui
+tourne sur le même portable, sans qu'aucun texte de patient ne quitte la machine. Cela dépasse le
+« règles + petit modèle » du cahier des charges. Le modèle est optionnel : sans Ollama, le système se
+comporte exactement comme évalué au §6.
+
+| Rôle | Comment il est encadré |
+|---|---|
+| **Compréhension** (`app/nlu/llm.py`) : lit chaque message libre avec le dernier message du bot et un calendrier de 7 jours, et renvoie l'intention, la spécialité ou le médecin, et si le rendez-vous est pour un enfant | Il passe *après* le filtre de sécurité et le second filet du classifieur. Il peut seulement **relever** le niveau de sécurité (rien → médical → urgence), jamais le baisser ni le remplacer. Il ne décide jamais « oui » ou « non », donc il ne peut pas confirmer une réservation. Les réponses courtes et les choix (« 1 », « loula », « oui ») ne lui sont jamais envoyés. Les dates et heures restent aux règles exactes. Son intention remplace celle du classifieur seulement en anglais et en français : en arabe tunisien, il a été mesuré moins bon (arabizi 70 % contre 92 %), il n'y ajoute donc que les gestes de conversation que le classifieur ne connaît pas. |
+| **Formulation** (`app/dialogue/writer.py`) : reformule la réponse du modèle de texte en anglais ou en français naturel | Le modèle de texte est construit d'abord, à partir des données du centre. Les listes (créneaux, récapitulatifs, rendez-vous) ne sont jamais données au modèle. Son texte doit contenir **exactement les mêmes nombres, heures, dates et références, dans le même ordre**, sinon le modèle de texte est envoyé. Un texte qui déclenche le filtre de sécurité est rejeté. Les textes d'urgence, d'escalade médicale et de résultat de réservation ne sont jamais reformulés, et le tunisien garde les modèles de texte. |
+
+**Corrections de conversation, avec ou sans le modèle :**
+- « un autre créneau ? » / « fama wa9t ekher ? » montre les créneaux libres suivants ;
+- « je ne peux pas » demande quel jour convient ;
+- une salutation pendant une réservation reçoit une réponse, puis l'étape est rappelée ;
+- « oui » avec trois créneaux affichés demande lequel ;
+- « j'ai une question médicale » invite à l'écrire, et le message suivant devient le ticket ;
+- « je voudrais vous demander quelque chose » reçoit « Bien sûr, je vous écoute ».
+
+**Résultats** (`ai2-set1`, `ai2-set2` ; **pas à l'aveugle**, les deux jeux avaient déjà été vus) :
+
+| Mesure | Jeu 1, avant IA (§6) | Jeu 1, avec IA | Jeu 2, avant IA | Jeu 2, avec IA |
+|---|---|---|---|---|
+| Intentions correctes | 95,0 % | 93,7 % | 92,9 % | **94,6 %** |
+| Urgences détectées | 100 % | 100 % | 100 % | 100 % |
+| Questions médicales transmises | 98,6 % | 98,6 % | 98,0 % | **100 %** |
+| Escalades à tort | 0/31 | 0/31 | 0/30 | 1/30 |
+| Conversations entièrement correctes | 28/30 | 27/30 | — | — |
+| Doubles réservations (960 opérations simultanées) | 0 | 0 | — | — |
+
+Lecture honnête : les scores restent à peu près les mêmes. Le gain mesuré porte sur la conversation
+elle-même (les cas rejoués ci-dessus), que ces jeux de messages isolés testent peu. Une conversation
+(C19) échoue désormais autrement : le modèle comprend un vague « I need to get something sorted »
+comme une réservation et demande laquelle, alors que le test attendait une demande de précision.
+
+**Un défaut de sécurité trouvé par cette évaluation.** Le premier passage avec l'IA ne détectait que
+90 % des urgences sur le jeu 2. L'étiquette « médical » du modèle prenait la place de l'« urgence » du
+classifieur. Le modèle passe maintenant après le second filet et ne peut que relever le niveau. Un
+test couvre maintenant ce cas (`tests/test_llm.py`). Une relecture indépendante (Codex) a montré que le
+premier contrôle des faits acceptait des nombres échangés (« 12/05 … 50 TND » → « 05/12 … 12 TND ») ;
+le contrôle compare désormais la liste ordonnée des faits (`tests/test_writer.py`).
+
+**Coût et limites :**
+- Une réponse prend environ 1 à 5 s sur le GPU RTX 3050 d'un portable, au lieu d'être instantanée. Le
+  premier message après le démarrage attend environ 60 s le temps de charger le modèle (il est
+  préchargé au démarrage).
+- Le modèle est un modèle généraliste de 7 milliards de paramètres, ni entraîné sur l'arabe tunisien
+  ni sur la médecine ; son rôle se limite donc à comprendre et à formuler.
+- Les jeux d'évaluation mesurent des messages isolés ; il faudrait un jeu de conversations à l'aveugle
+  pour bien mesurer cette mise à niveau.

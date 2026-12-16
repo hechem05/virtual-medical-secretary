@@ -104,6 +104,10 @@ def page_dashboard(clinic: dict) -> None:
     d = call("GET", "/staff/dashboard")
     now = datetime.fromisoformat(d["now"])
     st.markdown(f"#### {now:%A %d %B %Y · %H:%M}")
+    ai = call("GET", "/health").get("llm", "off")
+    st.caption({"ready": "🧠 Compréhension IA locale / local AI understanding: **active**",
+                "off": "🧠 Compréhension IA désactivée / local AI off — règles + classifieur",
+                }.get(ai, f"🧠 IA locale indisponible / local AI unavailable ({ai}) — règles + classifieur utilisés"))
     t = d["today"]
     c = st.columns(6)
     en = ss.lang == "en"

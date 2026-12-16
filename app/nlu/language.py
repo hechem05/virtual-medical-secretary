@@ -33,7 +33,10 @@ el w ya barcha behi bahi mrigel mriguel aslema asslema slm salam ahla ahlan tbib
 sghir sghira nhar jem3a jom3a sbe7 sba7 la3chiya 3chiya nchouf nji najem nejem ken kifech kifach 3lech mouch mech
 mch chay 7aja haja lezem yezzi sa7a ya3tik ya3tek bslama nbatel nbadel maw3ed mou3ed rani raw nheb n7ebbou
 3aychek yaychek aychek wala walla bech ba7dha 9bal ba3dha el youm tawa taw daba chkoun win wa9t 7ata kima ama
-louta fou9 chwaya chouaya brabi y3aychek inchallah nchallah lebes labes chbik chbih ya5i ye5i 5ater khater""")
+louta fou9 chwaya chouaya brabi y3aychek inchallah nchallah lebes labes chbik chbih ya5i ye5i 5ater khater
+tahki ta7ki tehki te7ki n7ki nahki arbi 3arbi tounsi tensi tfhem tefhem tefhemni tfhemni fhemt fhemtni chkounek
+chnoua chkoun enti inti ya5ou t3awenni t3awni najemch nnajemch nejjemch tnajem tnajjem ynasbni ynasbounich
+mayjinich ekher o5rin okhrin waket wakt aw9at""")
 
 
 def detect(text: str, fallback: str | None = None) -> str:

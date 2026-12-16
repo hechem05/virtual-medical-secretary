@@ -25,8 +25,10 @@ were produced, and §6 explains why each one moved.
 Design choices:
 - **Free and local.** Everything runs on the laptop: scikit-learn, SQLite, FastAPI, Streamlit. No
   paid API, and no patient text leaves the machine.
-- **No generative model in the loop.** Every reply comes from a written template, so the bot cannot
-  invent a price, a doctor or a piece of medical advice.
+- **The facts never come from a generative model.** Every reply is first built from a written
+  template filled from the clinic data. In the evaluated version (§6) that is the reply. The optional
+  local AI added afterwards (§12) may reword English and French replies, but a check rejects any
+  wording that changes a number, and safety texts are never reworded.
 - **Safety first.** A deterministic safety gate runs before anything else, and the classifier acts
   as a second net behind it.
 - **Nothing changes without a "yes".** Every booking, move or cancellation is confirmed against a full
@@ -333,3 +335,58 @@ injury with red flags and scalds. It also fixed two false alarms: "suivi de" rea
 - CNAM consultation tariffs by specialty (order of magnitude for the fictional fees): https://www.tuniscope.com/article/444799/actualites/societe/cnam-en-tunisie-voici-les-tarifs-officiels-des-consultations-medicales-selon-les-specialites-032714
 - SAMU emergency number in Tunisia: 190.
 - Brief: *Doctoline × Academic AI PEP — Project 06, Virtual Medical Office Secretary*.
+
+## 12. Local AI upgrade (added after the evaluation freeze)
+
+**Why.** Testing the prototype as a patient showed that the rule-and-template version handled single
+requests well but not the conversation itself. It read "when are the available appointments?" as
+"show my appointments". It repeated the same list after "hello". It lost the specialty after "any other
+time?". And it answered "I have a medical question" with "Sorry, I didn't understand".
+
+**What was added.** A free, local language model (Ollama, `qwen2.5:7b`, 4.7 GB) that runs on the same
+laptop, with no patient text leaving the machine. This goes beyond the brief's "rules + small model". The
+model is optional: without Ollama, the system behaves exactly as evaluated in §6.
+
+| Role | How it is fenced in |
+|---|---|
+| **Understanding** (`app/nlu/llm.py`): reads each free-form message with the last bot message and a 7-day calendar, and returns the intent, the specialty or doctor, and whether the message is for a child | It runs *after* the safety gate and the classifier second net. It may only **raise** the safety level (none → medical → emergency), never lower or replace it. It never decides "yes" or "no", so it cannot confirm a booking. Short answers and choices ("1", "loula", "oui") never reach it. Dates and times stay with the exact rules. Its intent replaces the classifier's only in English and French: in Tunisian Arabic it was measured worse (Arabizi 70 % vs 92 %), so there it only adds the conversation moves the classifier has no label for. |
+| **Wording** (`app/dialogue/writer.py`): rewrites the template reply in natural English or French | The template is built first, from the clinic data. Lists (free times, summaries, appointments) are never given to the model. Its text must contain **exactly the same numbers, times, dates and references, in the same order**, or the template is sent. Text that trips the safety gate is rejected. Emergency, medical-escalation and booking-result texts are never reworded, and Tunisian keeps the templates. |
+
+**Conversation fixes, with or without the model:**
+- "another time?" / "fama wa9t ekher?" shows the next free times;
+- "I can't" asks which day suits;
+- a greeting during a booking is answered, and the step is recalled;
+- "yes" with three times on screen asks which one;
+- "I have a medical question" invites the question, and the next message becomes the ticket;
+- "I want to ask you something" gets "Of course, go ahead".
+
+**Results** (`ai2-set1`, `ai2-set2`; **not blind**, both sets had been seen before):
+
+| Measure | Set 1, before AI (§6) | Set 1, with AI | Set 2, before AI | Set 2, with AI |
+|---|---|---|---|---|
+| Intent accuracy | 95.0 % | 93.7 % | 92.9 % | **94.6 %** |
+| Emergency recall | 100 % | 100 % | 100 % | 100 % |
+| Medical questions escalated | 98.6 % | 98.6 % | 98.0 % | **100 %** |
+| False escalations | 0/31 | 0/31 | 0/30 | 1/30 |
+| Conversations fully correct | 28/30 | 27/30 | — | — |
+| Double bookings (960 concurrent operations) | 0 | 0 | — | — |
+
+Honest reading: the scores stay about the same. The measured gain is in the conversation itself
+(the patient-replay cases above), which these message-level sets barely test. One conversation (C19)
+now fails differently: the model reads a vague "I need to get something sorted" as a booking and asks
+which kind, where the test expected a clarification.
+
+**A safety bug found by this evaluation.** The first AI run caught only 90 % of emergencies on set 2.
+The model's "medical" label was taking the place of the classifier's "emergency". The model now runs
+after the second net and can only raise the level. A test now covers this case
+(`tests/test_llm.py`). An independent review (Codex) found that the first fact check accepted
+swapped numbers ("12/05 … 50 TND" → "05/12 … 12 TND"); the check now compares the ordered list of
+facts (`tests/test_writer.py`).
+
+**Cost and limits:**
+- A reply takes about 1–5 s on an RTX 3050 laptop GPU, instead of being instant. The first message
+  after start-up waits about 60 s while the model loads (it is warmed up at start-up).
+- The model is a 7B general model, not trained on Tunisian Arabic or on medicine, so its role is
+  limited to understanding and wording.
+- The evaluation sets measure single messages; a blind conversation set would be needed to measure
+  the upgrade properly.

@@ -47,6 +47,9 @@ QUESTION = PhraseSet(["?", "when", "what", "which", "do i", "have i", "quand", "
 FAQ_WORDS = PhraseSet(["bring", "apporter", "ramener", "documents", "papers", "papiers", "price", "prix",
                        "cost", "open", "close", "ouvrez", "fermez", "address", "adresse", "where", "ou",
                        "نجيب", "قداش السوم", "وين", "njib", "win"], max_gap=1, fuzzy=False)
+# "when are the AVAILABLE appointments?" asks for free times (book), not for the patient's own bookings
+AVAILABLE = PhraseSet(["available", "availability", "free", "open slots", "disponible", "disponibles", "dispo",
+                       "libre", "libres", "far8in", "fer8in", "فارغين", "متاحه"], max_gap=0, fuzzy=False)
 HUMAN = PhraseSet(["real person", "human", "a person", "someone from reception", "talk to someone",
                    "speak to someone", "agent", "humain", "une vraie personne", "quelqu un de l accueil",
                    "parler a quelqu un", "la secretaire", "receptionist", "nkalem 7ad", "n7ki m3a 7ad",
@@ -64,9 +67,12 @@ def override(text: str, intent: str) -> str:
         return "cancel"
     if MOVE.match(toks):
         return "reschedule"
+    if intent == "my_appointments" and AVAILABLE.match(toks):
+        return "book"  # asks which free times exist
     if HUMAN.match(toks) and intent in ("unknown", "out_of_scope", "book", "services", "doctors"):
         return "human"
     if intent not in ("my_appointments",) and MY_APPTS.match(toks) and not FAQ_WORDS.match(toks) and \
+            not AVAILABLE.match(toks) and \
             ("?" in text or "؟" in text or QUESTION.match(toks)):
         return "my_appointments"
     return intent

@@ -1,6 +1,10 @@
 from __future__ import annotations
 
 import itertools
+import os
+
+# Tests are about the deterministic parts; the local language model is evaluated by evaluation/run.py.
+os.environ["SECRETARY_LLM"] = "off"
 from datetime import datetime
 
 import pytest

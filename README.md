@@ -13,8 +13,14 @@ The assistant works in **English, French and Tunisian Arabic** (Arabic script an
 - it never gives medical advice: medical questions go to the medical team as a ticket;
 - in an emergency it tells the patient to call SAMU 190 and raises a red alert on every staff screen.
 
-Everything runs locally and free: no paid API and no LLM. Replies come from reviewed templates, so
-the bot cannot invent facts or medical advice.
+Everything runs locally and free: no paid API, and no patient text leaves the machine.
+
+**Local AI (optional, on by default).** If [Ollama](https://ollama.com) is running with the free
+`qwen2.5:7b` model, the assistant uses it to understand free-form messages and to word its English and
+French replies naturally. Facts (times, prices, references) still come from the clinic data, and a check
+rejects any AI wording that changes a number. Emergency and medical-safety texts keep their fixed,
+reviewed wording, and the AI can only add an escalation, never remove one. Without Ollama the
+assistant runs exactly as before (rules + classifier + templates). Details: report §12.
 
 📄 Documentation:
 - Technical report: [EN](docs/report_en.md) · [FR](docs/report_fr.md)
@@ -34,6 +40,16 @@ py -3.11 -m venv .venv                 # macOS/Linux: python3.11 -m venv .venv
 .\.venv\Scripts\activate               # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+Optional local AI (about 4.7 GB to download once; a GPU helps but is not required):
+
+```powershell
+# install Ollama from https://ollama.com/download, then:
+ollama pull qwen2.5:7b
+```
+
+`run.py` uses it automatically when Ollama is running. To turn it off: set `SECRETARY_LLM=off`.
+The staff dashboard shows whether the local AI is active.
 
 ## Run
 
@@ -113,5 +129,8 @@ Prototype de **secrétaire médicale virtuelle** pour un centre médical **ficti
 répond aux questions pratiques, prend, déplace et annule les rendez-vous après confirmation, ne donne
 jamais d'avis médical (la question part à l'équipe médicale) et, en cas d'urgence, demande d'appeler le
 **SAMU 190**. Il comprend le français, l'anglais et l'arabe tunisien (écriture arabe et arabizi).
+Option : avec Ollama et le modèle gratuit `qwen2.5:7b` (`ollama pull qwen2.5:7b`), une IA locale
+comprend les messages libres et formule les réponses en français et en anglais ; les faits viennent
+toujours des données du centre.
 Installation et lancement : voir ci-dessus (`python run.py --frozen`). Documentation en français :
 [rapport technique](docs/report_fr.md) et [guide d'utilisation](docs/user_guide_fr.md).

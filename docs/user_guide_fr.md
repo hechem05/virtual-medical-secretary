@@ -73,6 +73,13 @@ Bon à savoir :
   réponse arrive dans **✉️ Messages**, en général sous un jour ouvré.
 - Si vous décrivez une **urgence**, l'assistant vous demande d'**appeler immédiatement le SAMU 190**
   et prévient le centre. N'attendez pas de réponse dans le chat.
+- Vous pouvez d'abord dire « j'ai une question médicale » : l'assistant vous invite à l'écrire, et
+  votre message suivant part aux médecins.
+- Si les créneaux proposés ne vous conviennent pas, dites « un autre créneau ? » / « fama wa9t ekher ? »
+  pour voir les suivants, ou « je ne peux pas » puis le jour qui vous arrange.
+- **IA locale.** Quand l'ordinateur du centre fait tourner l'IA locale (Ollama), l'assistant comprend
+  des formulations plus libres et répond plus naturellement en français et en anglais. Une réponse peut
+  prendre 1 à 5 secondes. Les horaires, prix et références viennent toujours des données du centre.
 
 ### Les autres pages
 - **📅 Mes rendez-vous :** rendez-vous à venir et passés. **Annuler** est possible jusqu'à 2 heures

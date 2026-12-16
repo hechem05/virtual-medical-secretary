@@ -32,11 +32,36 @@ from app.dialogue import faq
 from app.dialogue.templates import t
 from app.nlu import smalltalk
 from app.nlu.entities import Entities, bare_ordinal
-from app.nlu.lexicon import msg_tokens
+from app.nlu.lexicon import PhraseSet, msg_tokens
 from app.nlu.pipeline import NLUResult
 from app.nlu.safety import BOOKING_CUES
 
 SPECIALTY_MENU = {1: "general", 2: "paediatrics", 3: "cardiology", 4: "dermatology", 5: "nursing"}
+
+# Word lists that keep these paths working without the language model (it adds the same intents)
+MORE_TIMES = PhraseSet([
+    "another time", "other time", "other times", "another slot", "other slots", "other options", "anything else",
+    "something else", "any other", "later", "earlier", "different time", "more times", "next ones",
+    "autre heure", "autre creneau", "autres creneaux", "d autres", "un autre", "plus tard", "plus tot",
+    "autre chose", "waket ekher", "wa9t ekher", "wakt ekher", "aw9at okhrin", "aw9at o5rin", "wa9t a5er",
+    "ekher", "okhra", "o5ra", "o5rin", "وقت آخر", "وقت اخر", "اوقات اخرى", "أوقات أخرى", "وقت اخر", "غيرهم",
+], max_gap=1, fuzzy=False)
+CANT = PhraseSet([
+    "i cant", "i can not", "cant make", "doesnt suit", "dont suit", "none of these", "none of them",
+    "not good for me", "busy then", "je ne peux pas", "je peux pas", "aucun", "ca ne me convient pas",
+    "pas possible", "ma najemch", "ma nnajemch", "ma ynasbounich", "ma ynasbnich", "mch ynasbni",
+    "ما نجمش", "ما يناسبونيش", "ما يناسبنيش",
+], max_gap=1, fuzzy=False)
+MEDICAL_INTRO = PhraseSet([
+    "medical question", "health question", "question for the doctor", "ask the doctor", "ask a doctor",
+    "question medicale", "question pour le medecin", "demander au medecin", "so2el tebbi", "sou2el tebbi",
+    "nes2el tbib", "nes2el el tbib", "سؤال طبي", "نسأل الطبيب", "نسال الطبيب",
+], max_gap=2, fuzzy=False)
+WANTS_TO_ASK = PhraseSet([
+    "ask you a question", "ask you something", "have a question", "got a question", "can i ask",
+    "une question", "vous demander", "te demander", "nes2lek", "n7eb nes2lek", "3andi so2el", "3andi sou2el",
+    "عندي سؤال", "نحب نسألك", "نحب نسالك",
+], max_gap=2, fuzzy=False)
 
 
 @dataclass
@@ -258,6 +283,34 @@ def _providers(slots: dict) -> list[str] | None:
     return [p.key for p in clinic.providers.values() if p.specialty == sp] if sp else None
 
 
+def _more_times(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
+    """"Another time?" / "fama wa9t ekher?" — the next free times after the ones already shown."""
+    lang, slots = state["lang"], state["slots"]
+    shown = {(p["provider_key"], p["start"]) for p in state.get("shown", [])}
+    db = ctx.db or get_db()
+    clinic = get_clinic()
+    with db.session() as s:
+        found = search(s, clinic, _service_for(slots), provider_keys=_providers(slots),
+                       patient_id=slots.get("patient_id"), limit=len(shown) + 3, **_search_args(slots))
+        found = [x for x in found if (x.provider_key, x.start.isoformat()) not in shown][:3]
+        if not found and _search_args(slots):  # nothing more that day: look at the following days
+            last = max((datetime.fromisoformat(st) for _, st in shown), default=None)
+            widened = {k: v for k, v in _search_args(slots).items() if k not in ("from_day", "to_day")}
+            more = search(s, clinic, _service_for(slots), provider_keys=_providers(slots),
+                          patient_id=slots.get("patient_id"), limit=len(shown) + 3,
+                          from_day=(last.date() if last else None), **widened)
+            found = [x for x in more if (x.provider_key, x.start.isoformat()) not in shown][:3]
+    if not found:
+        state["stage"] = "ask_when"
+        return _reply(state, t("no_more_times", lang), "ask_missing_info", nlu)
+    state["proposals"] = [{"provider_key": x.provider_key, "start": x.start.isoformat()} for x in found]
+    state["shown"] = state.get("shown", []) + state["proposals"]
+    state["stage"] = "choose_slot"
+    options = "\n".join(_slot_line(i, x.provider_key, x.start, lang) for i, x in enumerate(found, 1))
+    return _reply(state, t("more_times", lang, options=options), "propose_slots", nlu,
+                  suggestions=[str(i) for i in range(1, len(found) + 1)], data={"proposals": state["proposals"]})
+
+
 def _propose(state: dict, nlu: NLUResult, ctx: Ctx, prefix: str = "", exclude_ref: str | None = None) -> Reply:
     lang, slots = state["lang"], state["slots"]
     db = ctx.db or get_db()
@@ -302,6 +355,7 @@ def _propose(state: dict, nlu: NLUResult, ctx: Ctx, prefix: str = "", exclude_re
         state["stage"] = "no_slots"
         return _reply(state, prefix + "\n".join(notes + [t("no_slots", lang)]), "propose_slots", nlu)
     state["proposals"] = [{"provider_key": x.provider_key, "start": x.start.isoformat()} for x in found]
+    state["shown"] = list(state["proposals"])  # a new search: "another time?" starts after these
     state["stage"] = "choose_slot"
     options = "\n".join(_slot_line(i, x.provider_key, x.start, lang) for i, x in enumerate(found, 1))
     qualifier = ""
@@ -576,6 +630,18 @@ def _handle_stage(state: dict, nlu: NLUResult, ctx: Ctx, stage: str) -> Reply | 
         if _yes(nlu) and len(props) == 1:
             p = props[0]
             return _ask_confirm(state, nlu, ctx, p["provider_key"], datetime.fromisoformat(p["start"]))
+        if _yes(nlu) and len(props) > 1 and not _when_slots(e):
+            follow = _reprompt(state, nlu, ctx)
+            return _reply(state, t("which_one", lang) + "\n" + follow.text, "propose_slots", nlu,
+                          suggestions=follow.suggestions)
+        new_info = bool(_when_slots(e) or e.provider_key or e.specialty or e.service)
+        if not new_info and (nlu.intent == "more_options" or MORE_TIMES.match(msg_tokens(nlu.text))):
+            return _more_times(state, nlu, ctx)
+        if not new_info and (nlu.intent == "cant" or CANT.match(msg_tokens(nlu.text))):
+            state["stage"] = "ask_when"
+            return _reply(state, t("which_time_suits", lang), "ask_missing_info", nlu)
+        if not new_info and nlu.intent == "book":  # "I want an appointment" while the times are on screen
+            return _reprompt(state, nlu, ctx)
         if _refines_booking(nlu) and not switching:
             if state["flow"] == "book":
                 _merge_what(state["slots"], e)
@@ -590,12 +656,21 @@ def _handle_stage(state: dict, nlu: NLUResult, ctx: Ctx, stage: str) -> Reply | 
             return _propose(state, nlu, ctx)
         if _no(nlu):
             state["stage"] = "ask_when"
-            return _reply(state, {"en": "No problem — which day or time would suit you better?",
-                                  "fr": "Pas de souci — quel jour ou quelle heure vous conviendrait mieux ?",
-                                  "ar": "ما فماش مشكل — أنهو نهار ولا وقت يناسبك خير؟",
-                                  "arabizi": "Ma famma mochkla — anehou nhar wala wa9t ynasbek 5ir?"}[lang],
-                          "ask_missing_info", nlu)
+            return _reply(state, t("which_time_suits", lang), "ask_missing_info", nlu)
         return None
+
+    if stage == "await_medical":
+        # the patient was invited to write their medical question: this message is it
+        state["stage"] = None
+        if _no(nlu) or nlu.intent in ("goodbye",):
+            return _reply(state, t("anything_else", lang), "no_change", nlu)
+        if switching or (nlu.intent in ("book", "reschedule", "cancel", "my_appointments")
+                         and nlu.confidence >= 0.8 and len(nlu.text.split()) <= 6):
+            return None
+        state["stage"] = "offer_booking"
+        return _reply(state, t("medical_escalated", lang) + "\n" + t("offer_booking_after_medical", lang),
+                      "escalated_medical", nlu, tickets=[("medical", "patient asked a medical question")],
+                      suggestions=["yes", "no"])
 
     if stage == "ask_when":
         if _when_slots(e) or e.provider_key:
@@ -609,7 +684,7 @@ def _handle_stage(state: dict, nlu: NLUResult, ctx: Ctx, stage: str) -> Reply | 
         return None
 
     if stage == "ask_specialty":
-        k = bare_ordinal(nlu.text) or (int(nlu.text.strip()) if nlu.text.strip() in ("4", "5") else None)
+        k = _ordinal(nlu) or (int(nlu.text.strip()) if nlu.text.strip() in ("4", "5") else None)
         if k in SPECIALTY_MENU:
             state["slots"]["specialty"] = SPECIALTY_MENU[k]
             return _advance_booking(state, nlu, ctx)
@@ -713,6 +788,25 @@ def _reprompt(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
 def _handle_intent(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
     lang, e, intent = state["lang"], nlu.entities, nlu.intent
     in_flow = bool(state.get("flow") and state.get("stage"))
+    toks = msg_tokens(nlu.text)
+
+    # "I have a medical question" (the question itself is not written yet): invite it, the next message
+    # becomes the ticket for the doctors
+    if intent == "medical_intro" or MEDICAL_INTRO.match(toks):
+        state["misunderstood"] = 0
+        _reset_flow(state)
+        state["stage"] = "await_medical"
+        return _reply(state, t("medical_invite", lang), "ask_missing_info", nlu)
+
+    # "I want to ask you something" / "j'ai une question"
+    if intent == "wants_to_ask" or (WANTS_TO_ASK.match(toks) and intent in ("unknown", "out_of_scope",
+                                                                             "about_assistant")):
+        state["misunderstood"] = 0
+        if in_flow:
+            follow = _reprompt(state, nlu, ctx)
+            return _reply(state, t("go_ahead", lang) + "\n\n" + follow.text, "clarify", nlu,
+                          suggestions=follow.suggestions)
+        return _reply(state, t("go_ahead", lang), "clarify", nlu)
 
     if intent in faq.FAQ_INTENTS:
         state["misunderstood"] = 0
@@ -753,8 +847,17 @@ def _handle_intent(state: dict, nlu: NLUResult, ctx: Ctx) -> Reply:
     if intent == "greeting":
         if in_flow:
             follow = _reprompt(state, nlu, ctx)
-            return _reply(state, follow.text, follow.action, nlu, suggestions=follow.suggestions)
+            return _reply(state, t("hello_again", lang) + "\n" + follow.text, follow.action, nlu,
+                          suggestions=follow.suggestions)
         return _reply(state, t("greet", lang), "greeting", nlu)
+
+    if intent == "about_assistant":  # "tahki arbi?", "tu me comprends ?", "who are you?"
+        state["misunderstood"] = 0
+        if in_flow:
+            follow = _reprompt(state, nlu, ctx)
+            return _reply(state, t("about_me", lang) + "\n\n" + follow.text, "answer_faq", nlu,
+                          suggestions=follow.suggestions)
+        return _reply(state, t("about_me", lang) + "\n\n" + t("anything_else", lang), "answer_faq", nlu)
 
     if intent == "goodbye":
         _reset_flow(state)

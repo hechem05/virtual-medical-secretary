@@ -71,6 +71,13 @@ Good to know:
   within one working day.
 - If you describe an **emergency**, the assistant tells you to **call SAMU 190 immediately** and
   alerts the clinic. Do not wait for a reply in the chat.
+- You can say "I have a medical question" first: the assistant invites you to write it, and your next
+  message goes to the doctors.
+- If the proposed times don't suit you, say "another time?" / "fama wa9t ekher?" for the next free
+  times, or "I can't" and then the day you prefer.
+- **Local AI.** When the clinic computer runs the local AI (Ollama), the assistant understands looser
+  wording and answers more naturally in English and French. A reply can take 1 to 5 seconds. Times,
+  prices and references always come from the clinic's data.
 
 ### The other pages
 - **📅 My appointments:** upcoming and past appointments. **Cancel** is available until 2 hours before.

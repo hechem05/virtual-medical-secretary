@@ -62,6 +62,65 @@ T: dict[str, dict[str, str]] = {
         "ar": "نجم نعاونك كان في حاجات المركز: المعلومات، وحجز ولا تبديل ولا تبطيل المواعيد.",
         "arabizi": "Najem n3awnek ken fi 7ajet el centre: el ma3loumet, w 7jez wala tabdil wala tabtil el rdv.",
     },
+    "more_times": {
+        "en": "Sure, here are other free times:\n{options}\nReply with the number, or tell me a day or time that suits you.",
+        "fr": "Bien sûr, voici d'autres créneaux libres :\n{options}\nRépondez par le numéro, ou dites-moi le jour ou l'heure qui vous convient.",
+        "ar": "باهي، هاذم أوقات أخرى فارغين:\n{options}\nجاوبني بالرقم، ولا قلي النهار ولا الوقت اللي يناسبك.",
+        "arabizi": "Behi, hedhom aw9at o5rin far8in:\n{options}\nJewebni bel numéro, wala 9olli el nhar wala el wa9t eli ynasbek.",
+    },
+    "no_more_times": {
+        "en": "There are no other free times for that request. Which day or time would suit you? You can also ask for another doctor.",
+        "fr": "Il n'y a pas d'autre créneau libre pour cette demande. Quel jour ou quelle heure vous conviendrait ? Vous pouvez aussi demander un autre médecin.",
+        "ar": "ما فماش أوقات أخرى فارغين للطلب هذا. أنهو نهار ولا وقت يناسبك؟ تنجم زادة تطلب طبيب آخر.",
+        "arabizi": "Ma famech aw9at o5rin far8in lel talab hedha. Anehou nhar wala wa9t ynasbek? Tnajem zeda tetlob tbib ekher.",
+    },
+    "hello_again": {
+        "en": "Hello! We were choosing your appointment.",
+        "fr": "Bonjour ! Nous étions en train de choisir votre rendez-vous.",
+        "ar": "عسلامة! كنا قاعدين نختارو الموعد متاعك.",
+        "arabizi": "Aslema! Konna 9a3din nekhtarou el rdv mte3ek.",
+    },
+    "which_one": {
+        "en": "Gladly! Which of these times would you like?",
+        "fr": "Avec plaisir ! Lequel de ces créneaux voulez-vous ?",
+        "ar": "بكل فرحة! أنهو وقت فيهم تحب؟",
+        "arabizi": "B kol far7a! Anehou wa9t fihom t7eb?",
+    },
+    "which_time_suits": {
+        "en": "No problem. Which day or time would suit you better?",
+        "fr": "Pas de souci. Quel jour ou quelle heure vous conviendrait mieux ?",
+        "ar": "ما فماش مشكل. أنهو نهار ولا وقت يناسبك خير؟",
+        "arabizi": "Ma famma mochkla. Anehou nhar wala wa9t ynasbek 5ir?",
+    },
+    "medical_invite": {
+        "en": "Of course. Please write your question here: I'll send it to our doctors, and you'll get their answer in your Messages, usually within one working day. If it's urgent, call SAMU 190.",
+        "fr": "Bien sûr. Écrivez votre question ici : je la transmets à nos médecins, et vous recevrez leur réponse dans vos Messages, en général sous un jour ouvré. Si c'est urgent, appelez le SAMU au 190.",
+        "ar": "أكيد. اكتب سؤالك هنا: نبعثو للأطباء متاعنا، وتوصلك الإجابة في الرسائل، عادة في نهار خدمة. كان الحالة مستعجلة، اطلب السامو 190.",
+        "arabizi": "Akid. Ekteb so2lek houni: nab3athou lel atebba mte3na, w twaslek el ijeba fel Messages, 3adatan f nhar 5edma. Ken el 7ala mesta3jla, otlob el SAMU 190.",
+    },
+    "go_ahead": {
+        "en": "Of course, go ahead. What would you like to know?",
+        "fr": "Bien sûr, je vous écoute. Que voulez-vous savoir ?",
+        "ar": "أكيد، تفضل. شنوة تحب تعرف؟",
+        "arabizi": "Akid, tfadhel. Chnowa t7eb ta3ref?",
+    },
+    "about_me": {
+        "en": "Yes, I understand you. I'm the virtual secretary of Centre Médical Les Oliviers, and I speak English, "
+              "French and Tunisian Arabic (in Arabic letters or in Arabizi). I can answer questions about the clinic "
+              "and book, move or cancel your appointments. I can't give medical advice: those questions go to our "
+              "doctors.",
+        "fr": "Oui, je vous comprends. Je suis la secrétaire virtuelle du Centre Médical Les Oliviers, et je parle "
+              "français, anglais et arabe tunisien (en lettres arabes ou en arabizi). Je réponds aux questions sur le "
+              "centre et je peux prendre, déplacer ou annuler vos rendez-vous. Je ne donne pas d'avis médical : ces "
+              "questions sont transmises à nos médecins.",
+        "ar": "إيه، نفهمك. أنا السكرتيرة الافتراضية متاع مركز الزيتون الطبي، ونحكي بالتونسي (بالحروف العربية ولا "
+              "بالأرابيزي) وبالفرنسي وبالإنجليزي. نجاوب على أسئلتك على المركز ونجم نحجزلك، نبدلك ولا نبطللك موعد. "
+              "ما نجمش نعطي نصائح طبية: الأسئلة هاذي نبعثها للأطباء.",
+        "arabizi": "Ey, nefhmek. Ana el secrétaire virtuelle mta3 Centre Médical Les Oliviers, w na7ki tounsi "
+                   "(bel 7rouf el 3arbi wala bel arabizi), français w anglais. Njaweb 3la as2eltek 3al centre w najem "
+                   "n7jezlek, nbadellek wala nbatellek rdv. Ma najemch na3ti nase2e7 tebbiya: el as2la hedhi "
+                   "nab3athha lel atebba.",
+    },
     "handoff": {
         "en": "I've passed your request to our reception team. They'll reply in your Messages or call you during opening hours.",
         "fr": "J'ai transmis votre demande à l'accueil. On vous répondra dans vos Messages ou par téléphone pendant les heures d'ouverture.",
