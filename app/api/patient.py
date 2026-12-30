@@ -50,6 +50,7 @@ class BookIn(BaseModel):
 class ChatIn(BaseModel):
     text: str = Field(min_length=1, max_length=1000)
     conversation_id: int | None = None
+    new_conversation: bool = False
     lang: Literal["en", "fr", "ar", "arabizi"] | None = None
 
 
@@ -208,7 +209,8 @@ def new_message(body: MessageIn, user: User = Depends(patient_only)):
 def chat(body: ChatIn, user: User | None = Depends(optional_user)):
     if user is not None and user.role != "patient":
         user = None  # staff test the assistant as an anonymous visitor
-    conv_id, reply = handle_message(body.text, user, conversation_id=body.conversation_id, lang_hint=body.lang)
+    conv_id, reply = handle_message(body.text, user, conversation_id=body.conversation_id, lang_hint=body.lang,
+                                    new_conversation=body.new_conversation)
     return reply_dict(conv_id, reply)
 
 
@@ -216,7 +218,7 @@ def chat(body: ChatIn, user: User | None = Depends(optional_user)):
 def chat_history(user: User = Depends(patient_only)):
     with get_db().session() as s:
         conv = s.execute(select(Conversation).where(Conversation.user_id == user.id)
-                         .order_by(Conversation.last_activity_at.desc()).limit(1)).scalar_one_or_none()
+                         .order_by(Conversation.last_activity_at.desc(), Conversation.id.desc()).limit(1)).scalar_one_or_none()
         if conv is None:
             return {"conversation_id": None, "messages": []}
         msgs = s.execute(select(ChatMessage).where(ChatMessage.conversation_id == conv.id).order_by(ChatMessage.id)

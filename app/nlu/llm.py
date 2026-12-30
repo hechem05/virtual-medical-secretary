@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import threading
 import time as _time
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
@@ -31,7 +32,7 @@ log = logging.getLogger(__name__)
 
 URL = os.environ.get("SECRETARY_LLM_URL", "http://127.0.0.1:11434")
 MODEL = os.environ.get("SECRETARY_LLM_MODEL", "qwen2.5:7b")
-TIMEOUT_S = float(os.environ.get("SECRETARY_LLM_TIMEOUT", "40"))
+TIMEOUT_S = float(os.environ.get("SECRETARY_LLM_TIMEOUT", "15"))  # then the classifier answers instead
 RETRY_AFTER_S = 60          # after a failure, don't try again for a minute (keeps replies fast)
 
 INTENTS = ["greeting", "goodbye", "yes", "no", "hours", "address", "services", "doctors", "prices",
@@ -39,7 +40,12 @@ INTENTS = ["greeting", "goodbye", "yes", "no", "hours", "address", "services", "
            "about_assistant", "medical_intro", "wants_to_ask", "more_options", "cant", "out_of_scope", "unclear"]
 _WEEKDAYS_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
-_state = {"down_until": 0.0}
+# one set of options for every understanding call *and* the warm-up: a different num_ctx makes Ollama
+# reload the whole model (about a minute), which is what used to block the first patient message
+OPTIONS = {"temperature": 0, "num_predict": 60, "num_ctx": 2048}
+
+_state = {"down_until": 0.0, "loading": False}
+_load_lock = threading.Lock()
 
 
 def enabled() -> bool:
@@ -48,9 +54,7 @@ def enabled() -> bool:
 
 def available() -> bool:
     """Is the model reachable right now? Cheap: answers from memory for a minute after a failure."""
-    if not enabled() or _time.monotonic() < _state["down_until"]:
-        return False
-    return True
+    return enabled() and not _state["loading"] and _time.monotonic() >= _state["down_until"]
 
 
 def status() -> dict:
@@ -59,7 +63,8 @@ def status() -> dict:
     try:
         r = httpx.get(f"{URL}/api/tags", timeout=2)
         names = [m["name"] for m in r.json().get("models", [])]
-        return {"llm": "ready" if MODEL in names else "model missing", "model": MODEL}
+        state = "model missing" if MODEL not in names else "loading" if _state["loading"] else "ready"
+        return {"llm": state, "model": MODEL}
     except (httpx.HTTPError, ValueError):
         return {"llm": "ollama not running", "model": MODEL}
 
@@ -193,7 +198,7 @@ def understand(text: str, context: dict | None = None) -> Parse | None:
     if not text or not available():
         return None
     body = {"model": MODEL, "stream": False, "format": "json", "keep_alive": "30m",
-            "options": {"temperature": 0, "num_predict": 60, "num_ctx": 2048},
+            "options": OPTIONS,
             "messages": [{"role": "system", "content": _system_prompt()},
                          {"role": "user", "content": _user_prompt(text, context)}]}
     t0 = _time.monotonic()
@@ -204,6 +209,11 @@ def understand(text: str, context: dict | None = None) -> Parse | None:
             p = _clean(json.loads(r.json()["message"]["content"]))
             p.seconds = _time.monotonic() - t0
             return p
+        except httpx.TimeoutException:
+            # too slow, usually because Ollama unloaded the model: answer without it and load it meanwhile
+            log.warning("LLM call timed out after %.0f s", TIMEOUT_S)
+            threading.Thread(target=warm_up, daemon=True).start()
+            return None
         except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
             log.warning("LLM call failed (attempt %s): %s", attempt, exc)
     _state["down_until"] = _time.monotonic() + RETRY_AFTER_S
@@ -211,9 +221,20 @@ def understand(text: str, context: dict | None = None) -> Parse | None:
 
 
 def warm_up() -> None:
-    """Load the model into memory in the background at start-up (the first load takes ~1 minute)."""
-    if enabled():
-        try:
-            httpx.post(f"{URL}/api/generate", json={"model": MODEL, "keep_alive": "30m"}, timeout=180)
-        except httpx.HTTPError:
-            pass
+    """Load the model into memory (the first load takes ~1 minute). Until it is loaded, `available()` is
+    False, so patients get the classifier's answer at once instead of waiting."""
+    if not enabled() or not _load_lock.acquire(blocking=False):
+        return  # off, or already loading
+    _state["loading"] = True
+    try:
+        r = httpx.post(f"{URL}/api/chat", timeout=180, json={
+            "model": MODEL, "stream": False, "keep_alive": "30m", "options": {**OPTIONS, "num_predict": 1},
+            "messages": [{"role": "system", "content": _system_prompt()}, {"role": "user", "content": "hello"}]})
+        r.raise_for_status()
+        _state["down_until"] = 0.0
+    except httpx.HTTPError as exc:
+        log.warning("LLM warm-up failed: %s", exc)
+        _state["down_until"] = _time.monotonic() + RETRY_AFTER_S
+    finally:
+        _state["loading"] = False
+        _load_lock.release()

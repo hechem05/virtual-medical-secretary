@@ -106,6 +106,7 @@ def page_dashboard(clinic: dict) -> None:
     st.markdown(f"#### {now:%A %d %B %Y · %H:%M}")
     ai = call("GET", "/health").get("llm", "off")
     st.caption({"ready": "🧠 Compréhension IA locale / local AI understanding: **active**",
+                "loading": "🧠 IA locale en cours de chargement (≈ 1 min) / local AI loading — règles + classifieur",
                 "off": "🧠 Compréhension IA désactivée / local AI off — règles + classifieur",
                 }.get(ai, f"🧠 IA locale indisponible / local AI unavailable ({ai}) — règles + classifieur utilisés"))
     t = d["today"]

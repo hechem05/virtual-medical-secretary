@@ -83,3 +83,42 @@ def test_model_down_falls_back_to_the_classifier(monkeypatch):
 def test_available_appointments_is_not_my_appointments():
     # without the model (tests run with SECRETARY_LLM=off): the rule must not read this as "my bookings"
     assert analyze("when are the available appointments i can take").intent != "my_appointments"
+
+
+def test_warm_up_loads_the_model_with_the_settings_real_messages_use(monkeypatch):
+    """A different num_ctx makes Ollama reload the model: the first patient message then waited over a minute."""
+    from types import SimpleNamespace
+
+    from app.nlu import llm
+    sent, seen = [], []
+
+    def post(url, json, timeout):
+        sent.append(json)
+        seen.append(llm.available())
+        return SimpleNamespace(raise_for_status=lambda: None,
+                               json=lambda: {"message": {"content": '{"intent":"hours"}'}})
+
+    monkeypatch.setenv("SECRETARY_LLM", "ollama")
+    monkeypatch.setattr(llm, "_state", {"down_until": 0.0, "loading": False})
+    monkeypatch.setattr(llm.httpx, "post", post)
+    llm.warm_up()
+    assert seen == [False]  # while loading, patients get the classifier's answer at once
+    assert llm.understand("when are you open?").intent == "hours"
+    assert sent[0]["options"]["num_ctx"] == sent[1]["options"]["num_ctx"]
+    assert sent[0]["messages"][0] == sent[1]["messages"][0]
+
+
+def test_slow_model_answers_without_it_and_does_not_wait_twice(monkeypatch):
+    from app.nlu import llm
+    calls, loads = [], []
+
+    def post(url, json, timeout):
+        calls.append(url)
+        raise llm.httpx.ReadTimeout("slow")
+
+    monkeypatch.setenv("SECRETARY_LLM", "ollama")
+    monkeypatch.setattr(llm, "_state", {"down_until": 0.0, "loading": False})
+    monkeypatch.setattr(llm.httpx, "post", post)
+    monkeypatch.setattr(llm, "warm_up", lambda: loads.append(1))
+    assert llm.understand("when are you open?") is None
+    assert len(calls) == 1

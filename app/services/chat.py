@@ -37,7 +37,7 @@ def _active_conversation(s, user_id: int | None, conversation_id: int | None) ->
             return None
     elif user_id is not None:
         conv = s.execute(select(Conversation).where(Conversation.user_id == user_id)
-                         .order_by(Conversation.last_activity_at.desc()).limit(1)).scalar_one_or_none()
+                         .order_by(Conversation.last_activity_at.desc(), Conversation.id.desc()).limit(1)).scalar_one_or_none()
     else:
         return None
     if conv is not None and clock.now() - conv.last_activity_at > IDLE:
@@ -46,13 +46,17 @@ def _active_conversation(s, user_id: int | None, conversation_id: int | None) ->
 
 
 def handle_message(text: str, user: User | None, *, conversation_id: int | None = None,
-                   lang_hint: str | None = None, db: Database | None = None) -> tuple[int, Reply]:
-    """Process one patient message. Returns (conversation_id, reply)."""
+                   lang_hint: str | None = None, db: Database | None = None,
+                   new_conversation: bool = False) -> tuple[int, Reply]:
+    """Process one patient message. Returns (conversation_id, reply).
+
+    Without a conversation_id a logged-in patient resumes their latest conversation, unless
+    new_conversation is set (the "New conversation" button)."""
     db = db or get_db()
     text = (text or "").strip()[:1000]
     uid = user.id if user else None
     with db.session() as s:
-        conv = _active_conversation(s, uid, conversation_id)
+        conv = None if new_conversation else _active_conversation(s, uid, conversation_id)
         state = json.loads(conv.state) if conv else new_state(lang_hint)
         conv_id = conv.id if conv else None
     fallback = state.get("lang") or lang_hint or (user.preferred_lang if user else None) or "fr"

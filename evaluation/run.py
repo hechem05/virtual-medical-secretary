@@ -378,6 +378,8 @@ def main() -> None:
     args = ap.parse_args()
     global HELD
     HELD = ROOT / "data" / args.data
+    from app.nlu import llm
+    llm.warm_up()  # loaded before the first message, so no message is scored without it by accident
     OUT.mkdir(parents=True, exist_ok=True)
     res = {"tag": args.tag, "run_at": datetime.now().isoformat(timespec="seconds"), "commit": _git(),
            "data": args.data, "training_sha": _training_sha()}

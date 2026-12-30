@@ -124,6 +124,7 @@ ss.setdefault("token", None)
 ss.setdefault("user", None)
 ss.setdefault("conv_id", None)
 ss.setdefault("chat", [])
+ss.setdefault("fresh_chat", False)
 ss.setdefault("pending_phone", None)
 
 # ------------------------------------------------------------------ header
@@ -159,9 +160,9 @@ def chat_panel(logged_in: bool) -> None:
     c1, c2 = st.columns([5, 1])
     c1.caption(T("chat_intro"))
     if c2.button(T("new_chat"), use_container_width=True):
-        ss.chat, ss.conv_id = [], None
+        ss.chat, ss.conv_id, ss.fresh_chat = [], None, True
         st.rerun()
-    if logged_in and not ss.chat:
+    if logged_in and not ss.chat and not ss.fresh_chat:  # after "New conversation", don't bring the old one back
         try:
             h = call("GET", "/chat/history")
             ss.conv_id = h["conversation_id"]
@@ -200,8 +201,9 @@ def chat_panel(logged_in: bool) -> None:
                              "ar": "قاعدة نقرا في رسالتك…"}.get(ss.ui_lang, "…")):
                 # the local language model answers in 1–2 s (≈ 1 min for its very first load)
                 r = call("POST", "/chat", json={"text": text, "conversation_id": ss.conv_id,
+                                                "new_conversation": ss.fresh_chat,
                                                 "lang": ss.ui_lang if not ss.chat[:-1] else None}, timeout=120)
-            ss.conv_id = r["conversation_id"]
+            ss.conv_id, ss.fresh_chat = r["conversation_id"], False
             ss.chat.append({"role": "assistant", "text": r["text"], "emergency": r["action"] == "emergency",
                             "suggestions": r.get("suggestions", [])})
         except ApiError as e:
@@ -238,7 +240,7 @@ def logged_out() -> None:
                     ss.token, ss.user = r["token"], r["user"]
                     ss.ui_lang = r["user"]["preferred_lang"] if r["user"]["preferred_lang"] in ("en", "fr", "ar") \
                         else ("ar" if r["user"]["preferred_lang"] == "arabizi" else ss.ui_lang)
-                    ss.chat, ss.conv_id = [], None
+                    ss.chat, ss.conv_id, ss.fresh_chat = [], None, False
                     st.rerun()
             except ApiError as e:
                 if isinstance(e.detail, dict) and e.detail.get("code") == "verify_phone":
@@ -496,7 +498,7 @@ def logged_in() -> None:
         st.divider()
         st.caption(f"📞 {clinic['phone']}  \n🚑 SAMU **190**")
         if st.button(T("logout")):
-            for k in ("token", "user", "chat", "conv_id", "slots"):
+            for k in ("token", "user", "chat", "conv_id", "fresh_chat", "slots"):
                 ss.pop(k, None)
             st.rerun()
     if page == "nav_chat":

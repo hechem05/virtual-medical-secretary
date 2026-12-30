@@ -104,6 +104,18 @@ def test_chat_booking_and_patient_privacy(client, db):
     assert any(m["kind"] == "confirmation" for m in client.get("/auth/demo-sms", params={"phone": "22123999"}).json())
 
 
+def test_new_conversation_does_not_resume_the_old_one(client, db):
+    h = _register(client, "22123777")
+    first = client.post("/chat", headers=h, json={"text": "rdv généraliste demain matin"}).json()
+    # no id: the patient resumes where they were; with the button: a new conversation, old booking forgotten
+    assert client.post("/chat", headers=h, json={"text": "bonjour"}).json()["conversation_id"] == \
+        first["conversation_id"]
+    new = client.post("/chat", headers=h, json={"text": "1", "new_conversation": True}).json()
+    assert new["conversation_id"] != first["conversation_id"]
+    assert new["action"] != "ask_confirmation"
+    assert client.get("/chat/history", headers=h).json()["conversation_id"] == new["conversation_id"]
+
+
 def test_emergency_ticket_reaches_staff_dashboard(client, db):
     h = _register(client)
     r = client.post("/chat", headers=h, json={"text": "j'ai une douleur thoracique très forte"}).json()
