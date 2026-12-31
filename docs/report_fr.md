@@ -1,6 +1,6 @@
 # Secrétaire médicale virtuelle — Rapport technique
 
-Doctoline × Academic AI PEP — Projet 06 · Auteur : Hechem Thlija · Version 1.0 (janvier 2027)
+Doctoline × Academic AI PEP — Projet 06 · Auteurs : Hechem Thlija et Yassine Maoua · Version 1.0 (janvier 2027)
 *Prototype — usage médical interdit. Le centre, le personnel et les patients sont fictifs.*
 
 ---

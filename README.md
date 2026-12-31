@@ -3,6 +3,8 @@
 Doctoline × Academic AI PEP — **Project 06**. A chat secretary for a **fictional** Tunisian medical
 centre, *Centre Médical Les Oliviers*, plus a staff back-office.
 
+**Authors:** Hechem Thlija ([@hechem05](https://github.com/hechem05)) and Yassine Maoua ([@yyass05](https://github.com/yyass05))
+
 > **Prototype — not for medical use.** The clinic, doctors, patients and prices are invented.
 > In a real emergency call **SAMU 190**.
 
@@ -23,6 +25,7 @@ reviewed wording, and the AI can only add an escalation, never remove one. Witho
 assistant runs exactly as before (rules + classifier + templates). Details: report §12.
 
 📄 Documentation:
+- Project report, short version to print: [PDF](docs/Project_Report.pdf) · [Word](docs/Project_Report.docx)
 - Technical report: [EN](docs/report_en.md) · [FR](docs/report_fr.md)
 - User guide: [EN](docs/user_guide_en.md) · [FR](docs/user_guide_fr.md)
 - [Demo script](docs/demo_script.md) · [Demo accounts](docs/DEMO_ACCOUNTS.md) · [Specification](docs/SPEC.md)

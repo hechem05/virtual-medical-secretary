@@ -1,6 +1,6 @@
 # Virtual Medical Office Secretary — Technical report
 
-Doctoline × Academic AI PEP — Project 06 · Author: Hechem Thlija · Version 1.0 (January 2027)
+Doctoline × Academic AI PEP — Project 06 · Authors: Hechem Thlija and Yassine Maoua · Version 1.0 (January 2027)
 *Prototype — not for medical use. The clinic, staff and patients are fictional.*
 
 ---
